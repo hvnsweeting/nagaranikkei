@@ -1,5 +1,65 @@
 [
   {
+    "japanese_title": "11月29日（日）資本性のある社債発行 26年は2倍の1.6兆円、三菱商事がウズベクからタングステン調達",
+    "english_translation": "Sunday, November 29: Issuance of equity-like corporate bonds to double to 1.6 trillion yen in 2026; Mitsubishi Corporation procures tungsten from Uzbekistan.",
+    "published_at": "2026-11-29 07:50:00",
+    "audio_url": "https://traffic.megaphone.fm/NRBC9301103856.mp3",
+    "chunks": [
+      {
+        "japanese": "11月29日（日）",
+        "romaji": "jūichigatsu nijūkyū-nichi (nichiyōbi)",
+        "meaning": "Sunday, November 29"
+      },
+      {
+        "japanese": "資本性のある",
+        "romaji": "shihonsei no aru",
+        "meaning": "equity-like / having capital characteristics"
+      },
+      {
+        "japanese": "社債発行",
+        "romaji": "shasai hakkō",
+        "meaning": "corporate bond issuance"
+      },
+      {
+        "japanese": "26年は",
+        "romaji": "nijūroku-nen wa",
+        "meaning": "in 2026"
+      },
+      {
+        "japanese": "2倍の",
+        "romaji": "ni-bai no",
+        "meaning": "double / two-fold"
+      },
+      {
+        "japanese": "1.6兆円",
+        "romaji": "ichi-ten-roku chō-en",
+        "meaning": "1.6 trillion yen"
+      },
+      {
+        "japanese": "三菱商事が",
+        "romaji": "Mitsubishi Shōji ga",
+        "meaning": "Mitsubishi Corporation [subject]"
+      },
+      {
+        "japanese": "ウズベクから",
+        "romaji": "Uzubeku kara",
+        "meaning": "from Uzbekistan"
+      },
+      {
+        "japanese": "タングステン",
+        "romaji": "tangusuten",
+        "meaning": "tungsten"
+      },
+      {
+        "japanese": "調達",
+        "romaji": "chōtatsu",
+        "meaning": "procurement / sourcing"
+      }
+    ],
+    "is_mock": false,
+    "translation_model": "gemini-3.5-flash"
+  },
+  {
     "japanese_title": "11月28日（土）企業年金が初の資産超過、住宅資金の贈与税非課税",
     "english_translation": "Saturday, November 28: Corporate pensions reach a surplus of assets for the first time; gift tax exemption for housing funds",
     "published_at": "2026-11-28 07:50:00",
@@ -6544,66 +6604,6 @@
         "japanese": "最大20店に",
         "romaji": "saidai nijūten ni",
         "meaning": "to a maximum of 20 stores"
-      }
-    ],
-    "is_mock": false,
-    "translation_model": "gemini-3.5-flash"
-  },
-  {
-    "japanese_title": "8月30日（日） 自衛隊情報基盤にIOWN導入、福島第1廃炉にフィジカルAI",
-    "english_translation": "August 30 (Sun): Introduction of IOWN to Self-Defense Forces' information infrastructure, Physical AI for Fukushima Daiichi decommissioning",
-    "published_at": "2026-08-30 07:50:00",
-    "audio_url": "https://traffic.megaphone.fm/NRBC4864693208.mp3",
-    "chunks": [
-      {
-        "japanese": "8月30日（日）",
-        "romaji": "hachigatsu sanjūnichi (nichiyōbi)",
-        "meaning": "August 30th (Sunday)"
-      },
-      {
-        "japanese": "自衛隊",
-        "romaji": "jieitai",
-        "meaning": "Self-Defense Forces (JSDF)"
-      },
-      {
-        "japanese": "情報基盤",
-        "romaji": "jōhō kiban",
-        "meaning": "information infrastructure"
-      },
-      {
-        "japanese": "に",
-        "romaji": "ni",
-        "meaning": "to / in (particle)"
-      },
-      {
-        "japanese": "IOWN",
-        "romaji": "aion",
-        "meaning": "IOWN (Innovative Optical and Wireless Network)"
-      },
-      {
-        "japanese": "導入",
-        "romaji": "dōnyū",
-        "meaning": "introduction / implementation"
-      },
-      {
-        "japanese": "福島第1",
-        "romaji": "fukushima daiichi",
-        "meaning": "Fukushima Daiichi (Nuclear Power Plant)"
-      },
-      {
-        "japanese": "廃炉",
-        "romaji": "hairo",
-        "meaning": "decommissioning (of a nuclear reactor)"
-      },
-      {
-        "japanese": "に",
-        "romaji": "ni",
-        "meaning": "to / for (particle)"
-      },
-      {
-        "japanese": "フィジカルAI",
-        "romaji": "fijikaru ēai",
-        "meaning": "physical AI"
       }
     ],
     "is_mock": false,
