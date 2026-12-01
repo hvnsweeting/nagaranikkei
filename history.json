@@ -1,5 +1,70 @@
 [
   {
+    "japanese_title": "12月1日（火）JR東日本 インド高速鉄道に新幹線「E5系」譲渡へ、核融合発電 商用化へ日本連合 関電・三菱重など57社が国産供給網",
+    "english_translation": "December 1st (Tue): JR East to transfer 'E5 Series' Shinkansen to India's high-speed rail; Japanese alliance of 57 companies including Kansai Electric Power and Mitsubishi Heavy Industries to form a domestic supply chain toward commercialization of nuclear fusion power.",
+    "published_at": "2026-12-01 06:30:00",
+    "audio_url": "https://traffic.megaphone.fm/NRBC9082269925.mp3",
+    "chunks": [
+      {
+        "japanese": "12月1日（火）",
+        "romaji": "Jūnigatsu Tsuitachi (Ka)",
+        "meaning": "December 1st (Tuesday)"
+      },
+      {
+        "japanese": "JR東日本",
+        "romaji": "JR Higashi Nihon",
+        "meaning": "JR East (East Japan Railway Company)"
+      },
+      {
+        "japanese": "インド高速鉄道に",
+        "romaji": "Indo Kōsoku Tetsudō ni",
+        "meaning": "to India's high-speed railway"
+      },
+      {
+        "japanese": "新幹線「E5系」",
+        "romaji": "Shinkansen \"Ī-go-kei\"",
+        "meaning": "Shinkansen 'E5 Series'"
+      },
+      {
+        "japanese": "譲渡へ",
+        "romaji": "jōto e",
+        "meaning": "heading toward transfer/handover"
+      },
+      {
+        "japanese": "核融合発電",
+        "romaji": "kakuyūgō hatsuden",
+        "meaning": "nuclear fusion power generation"
+      },
+      {
+        "japanese": "商用化へ",
+        "romaji": "shōyōka e",
+        "meaning": "toward commercialization"
+      },
+      {
+        "japanese": "日本連合",
+        "romaji": "Nihon Rengō",
+        "meaning": "Japan alliance / Japanese consortium"
+      },
+      {
+        "japanese": "関電・三菱重など",
+        "romaji": "Kanden, Mitsubishi Jū nado",
+        "meaning": "Kansai Electric Power, Mitsubishi Heavy Industries, etc."
+      },
+      {
+        "japanese": "57社が",
+        "romaji": "gojūnanasha ga",
+        "meaning": "57 companies (subject marker)"
+      },
+      {
+        "japanese": "国産供給網",
+        "romaji": "kokusan kyōkyūmō",
+        "meaning": "domestic supply chain"
+      }
+    ],
+    "is_mock": false,
+    "translation_model": "gemini-3.5-flash"
+  },
+  {
     "japanese_title": "11月30日（月）高市内閣支持2ポイント低下60%、中国からの輸入年30兆円へ拡大",
     "english_translation": "November 30th (Monday): Takaichi Cabinet support falls 2 points to 60%; Imports from China expand to 30 trillion yen annually.",
     "published_at": "2026-11-30 06:30:00",
@@ -6538,70 +6603,5 @@
     ],
     "is_mock": false,
     "translation_model": "gemini-2.5-flash"
-  },
-  {
-    "japanese_title": "9月1日（火）過去最大の概算要求143兆円 市場は警戒解かず、ホンダ・日産 ガラス細工の協業合意",
-    "english_translation": "September 1 (Tue): Record-high budget request of 143 trillion yen; Markets remain vigilant; Honda and Nissan's fragile collaboration agreement",
-    "published_at": "2026-09-01 06:30:00",
-    "audio_url": "https://traffic.megaphone.fm/NRBC6081606200.mp3",
-    "chunks": [
-      {
-        "japanese": "9月1日（火）",
-        "romaji": "kugatsu tsuitachi (ka)",
-        "meaning": "September 1st (Tuesday)"
-      },
-      {
-        "japanese": "過去最大",
-        "romaji": "kako saidai",
-        "meaning": "largest-ever / record-high"
-      },
-      {
-        "japanese": "の",
-        "romaji": "no",
-        "meaning": "of (possessive particle)"
-      },
-      {
-        "japanese": "概算要求",
-        "romaji": "gaisan yōkyū",
-        "meaning": "budget request / rough estimate request"
-      },
-      {
-        "japanese": "143兆円",
-        "romaji": "hyakuyonjūsanchō en",
-        "meaning": "143 trillion yen"
-      },
-      {
-        "japanese": "市場",
-        "romaji": "shijō",
-        "meaning": "the market"
-      },
-      {
-        "japanese": "は",
-        "romaji": "wa",
-        "meaning": "as for (topic marker particle)"
-      },
-      {
-        "japanese": "警戒解かず",
-        "romaji": "keikai tokazu",
-        "meaning": "not lowering guard / remaining vigilant"
-      },
-      {
-        "japanese": "ホンダ・日産",
-        "romaji": "Honda Nissan",
-        "meaning": "Honda and Nissan"
-      },
-      {
-        "japanese": "ガラス細工の",
-        "romaji": "garasuzaiku no",
-        "meaning": "fragile / delicate (literally 'glasswork')"
-      },
-      {
-        "japanese": "協業合意",
-        "romaji": "kyōgyō gōi",
-        "meaning": "collaboration agreement / partnership agreement"
-      }
-    ],
-    "is_mock": false,
-    "translation_model": "gemini-3.5-flash"
   }
 ]
