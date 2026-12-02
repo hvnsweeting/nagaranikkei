@@ -1,5 +1,90 @@
 [
   {
+    "japanese_title": "12月2日（水）「マンジャロ」出荷一部制限へ、26年ヒット商品番付 横綱は｢ちいかわ｣｢ホルムズ値上げ｣",
+    "english_translation": "December 2nd (Wednesday) \"Mounjaro\" shipments to be partially restricted, 2026 hit product rankings Yokozuna are \"Chiikawa\" and \"Hormuz price hikes\"",
+    "published_at": "2026-12-02 06:30:00",
+    "audio_url": "https://traffic.megaphone.fm/NRBC2037141079.mp3",
+    "chunks": [
+      {
+        "japanese": "12月2日",
+        "romaji": "juunigatsu futsuka",
+        "meaning": "December 2nd"
+      },
+      {
+        "japanese": "（水）",
+        "romaji": "sui",
+        "meaning": "(Wednesday)"
+      },
+      {
+        "japanese": "「マンジャロ」",
+        "romaji": "manjaro",
+        "meaning": "\"Mounjaro\" (a brand name drug)"
+      },
+      {
+        "japanese": "出荷",
+        "romaji": "shukka",
+        "meaning": "shipment"
+      },
+      {
+        "japanese": "一部",
+        "romaji": "ichibu",
+        "meaning": "partially / a part"
+      },
+      {
+        "japanese": "制限へ",
+        "romaji": "seigen e",
+        "meaning": "toward restriction"
+      },
+      {
+        "japanese": "、",
+        "romaji": ",",
+        "meaning": ","
+      },
+      {
+        "japanese": "26年",
+        "romaji": "nijuu-rokunen",
+        "meaning": "2026 / year 26"
+      },
+      {
+        "japanese": "ヒット商品",
+        "romaji": "hitto shouhin",
+        "meaning": "hit product"
+      },
+      {
+        "japanese": "番付",
+        "romaji": "banzuke",
+        "meaning": "ranking (like sumo rankings)"
+      },
+      {
+        "japanese": "横綱",
+        "romaji": "yokozuna",
+        "meaning": "Yokozuna (grand champion / top rank)"
+      },
+      {
+        "japanese": "は",
+        "romaji": "wa",
+        "meaning": "topic marker"
+      },
+      {
+        "japanese": "｢ちいかわ｣",
+        "romaji": "\"Chiikawa\"",
+        "meaning": "\"Chiikawa\" (popular cartoon character)"
+      },
+      {
+        "japanese": "｢ホルムズ",
+        "romaji": "\"Horumuzu",
+        "meaning": "\"Hormuz"
+      },
+      {
+        "japanese": "値上げ｣",
+        "romaji": "neage\"",
+        "meaning": "price hike\""
+      }
+    ],
+    "is_mock": false,
+    "translation_model": "gemini-2.5-flash"
+  },
+  {
     "japanese_title": "12月1日（火）JR東日本 インド高速鉄道に新幹線「E5系」譲渡へ、核融合発電 商用化へ日本連合 関電・三菱重など57社が国産供給網",
     "english_translation": "December 1st (Tue): JR East to transfer 'E5 Series' Shinkansen to India's high-speed rail; Japanese alliance of 57 companies including Kansai Electric Power and Mitsubishi Heavy Industries to form a domestic supply chain toward commercialization of nuclear fusion power.",
     "published_at": "2026-12-01 06:30:00",
@@ -6488,120 +6573,5 @@
     ],
     "is_mock": false,
     "translation_model": "gemini-3.5-flash"
-  },
-  {
-    "japanese_title": "9月2日（水）長期金利3% 30年ぶり高さ 日米利上げ観測・財政不安で上昇、核ごみ処分地調査 茨城・常陸大宮市長「前向きに検討」",
-    "english_translation": "September 2nd (Wednesday): Long-term interest rates hit 3%, a 30-year high, rising due to Japan-US interest rate hike speculation and fiscal concerns. Regarding the nuclear waste disposal site survey, the Mayor of Hitachiomiya, Ibaraki, stated, \"We will consider it positively.\"",
-    "published_at": "2026-09-02 06:30:00",
-    "audio_url": "https://traffic.megaphone.fm/NRBC9915039054.mp3",
-    "chunks": [
-      {
-        "japanese": "9月2日（水）",
-        "romaji": "Kugatsu futsuka (Sui)",
-        "meaning": "September 2nd (Wednesday)"
-      },
-      {
-        "japanese": "長期金利",
-        "romaji": "Chōki kinri",
-        "meaning": "Long-term interest rates"
-      },
-      {
-        "japanese": "3%",
-        "romaji": "San pāsento",
-        "meaning": "3%"
-      },
-      {
-        "japanese": "30年ぶり",
-        "romaji": "San jū nen-buri",
-        "meaning": "For the first time in 30 years / A 30-year record"
-      },
-      {
-        "japanese": "高さ",
-        "romaji": "takasa",
-        "meaning": "Height / High level"
-      },
-      {
-        "japanese": "日米",
-        "romaji": "Nichibei",
-        "meaning": "Japan-U.S. / Japan and America"
-      },
-      {
-        "japanese": "利上げ観測",
-        "romaji": "riage kansoku",
-        "meaning": "Interest rate hike speculation"
-      },
-      {
-        "japanese": "・",
-        "romaji": "・",
-        "meaning": "・ (separator, indicating a list item)"
-      },
-      {
-        "japanese": "財政不安",
-        "romaji": "zaisei fuan",
-        "meaning": "Fiscal concerns / Financial anxiety"
-      },
-      {
-        "japanese": "で",
-        "romaji": "de",
-        "meaning": "due to / because of"
-      },
-      {
-        "japanese": "上昇",
-        "romaji": "jōshō",
-        "meaning": "Rise / Increase"
-      },
-      {
-        "japanese": "、",
-        "romaji": ",",
-        "meaning": ","
-      },
-      {
-        "japanese": "核ごみ",
-        "romaji": "kaku gomi",
-        "meaning": "Nuclear waste"
-      },
-      {
-        "japanese": "処分地",
-        "romaji": "shobunchi",
-        "meaning": "Disposal site"
-      },
-      {
-        "japanese": "調査",
-        "romaji": "chōsa",
-        "meaning": "Survey / Investigation"
-      },
-      {
-        "japanese": "茨城",
-        "romaji": "Ibaraki",
-        "meaning": "Ibaraki (prefecture name)"
-      },
-      {
-        "japanese": "・",
-        "romaji": "・",
-        "meaning": "・ (separator)"
-      },
-      {
-        "japanese": "常陸大宮",
-        "romaji": "Hitachiōmiya",
-        "meaning": "Hitachiomiya (city name)"
-      },
-      {
-        "japanese": "市長",
-        "romaji": "shichō",
-        "meaning": "Mayor"
-      },
-      {
-        "japanese": "「前向きに",
-        "romaji": "Maemuki ni",
-        "meaning": "\"Positively / In a forward-looking manner"
-      },
-      {
-        "japanese": "検討」",
-        "romaji": "kentō\"",
-        "meaning": "Consider / Examine\""
-      }
-    ],
-    "is_mock": false,
-    "translation_model": "gemini-2.5-flash"
   }
 ]
