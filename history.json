@@ -1,5 +1,100 @@
 [
   {
+    "japanese_title": "12月3日（木）トヨタが手元資金5割圧縮 企業「眠る180兆円」を投資や株主還元に、ウォーレン・バフェット氏死去 96歳",
+    "english_translation": "December 3rd (Thu): Toyota reduces cash on hand by 50%. Corporations to channel 'sleeping 180 trillion yen' into investment and shareholder returns. Warren Buffett passes away at 96.",
+    "published_at": "2026-12-03 06:30:00",
+    "audio_url": "https://traffic.megaphone.fm/NRBC3464607992.mp3",
+    "chunks": [
+      {
+        "japanese": "12月3日",
+        "romaji": "jūnigatsu mika",
+        "meaning": "December 3rd"
+      },
+      {
+        "japanese": "（木）",
+        "romaji": "moku",
+        "meaning": "(Thursday)"
+      },
+      {
+        "japanese": "トヨタが",
+        "romaji": "Toyota ga",
+        "meaning": "Toyota (subject marker)"
+      },
+      {
+        "japanese": "手元資金",
+        "romaji": "temoto shikin",
+        "meaning": "funds on hand / cash reserves"
+      },
+      {
+        "japanese": "5割",
+        "romaji": "go-wari",
+        "meaning": "50% / 5 wari"
+      },
+      {
+        "japanese": "圧縮",
+        "romaji": "asshuku",
+        "meaning": "reduction / compression"
+      },
+      {
+        "japanese": "企業",
+        "romaji": "kigyō",
+        "meaning": "corporations / companies"
+      },
+      {
+        "japanese": "「",
+        "romaji": "\"",
+        "meaning": "\""
+      },
+      {
+        "japanese": "眠る",
+        "romaji": "nemuru",
+        "meaning": "sleeping / dormant"
+      },
+      {
+        "japanese": "180兆円",
+        "romaji": "hyaku-hachijū chō en",
+        "meaning": "180 trillion yen"
+      },
+      {
+        "japanese": "」を",
+        "romaji": "o",
+        "meaning": "(object marker)"
+      },
+      {
+        "japanese": "投資や",
+        "romaji": "tōshi ya",
+        "meaning": "investment and"
+      },
+      {
+        "japanese": "株主還元に",
+        "romaji": "kabunushi kangen ni",
+        "meaning": "toward shareholder returns"
+      },
+      {
+        "japanese": "、",
+        "romaji": ",",
+        "meaning": ","
+      },
+      {
+        "japanese": "ウォーレン・バフェット氏",
+        "romaji": "Wōren Bafetto shi",
+        "meaning": "Mr. Warren Buffett"
+      },
+      {
+        "japanese": "死去",
+        "romaji": "shikyo",
+        "meaning": "death / passes away"
+      },
+      {
+        "japanese": "96歳",
+        "romaji": "kyūjūroku-sai",
+        "meaning": "96 years old"
+      }
+    ],
+    "is_mock": false,
+    "translation_model": "gemini-2.5-flash"
+  },
+  {
     "japanese_title": "12月2日（水）「マンジャロ」出荷一部制限へ、26年ヒット商品番付 横綱は｢ちいかわ｣｢ホルムズ値上げ｣",
     "english_translation": "December 2nd (Wednesday) \"Mounjaro\" shipments to be partially restricted, 2026 hit product rankings Yokozuna are \"Chiikawa\" and \"Hormuz price hikes\"",
     "published_at": "2026-12-02 06:30:00",
@@ -6519,56 +6614,6 @@
         "japanese": "カジ",
         "romaji": "kaji",
         "meaning": "steering / rudder (meaning 'steering towards' or 'changing course')"
-      }
-    ],
-    "is_mock": false,
-    "translation_model": "gemini-3.5-flash"
-  },
-  {
-    "japanese_title": "9月3日（木）丸紅と講談社など 取次介さず書籍追加配送 、ジャパネット ツインバードへのTOB取り下げ",
-    "english_translation": "September 3rd (Thursday): Marubeni, Kodansha, and others to deliver additional books bypassing distributors; Japanet withdraws TOB for Twinbird",
-    "published_at": "2026-09-03 06:30:00",
-    "audio_url": "https://traffic.megaphone.fm/NRBC3252918837.mp3",
-    "chunks": [
-      {
-        "japanese": "9月3日（木）",
-        "romaji": "kugatsu mikka (moku)",
-        "meaning": "September 3rd (Thursday)"
-      },
-      {
-        "japanese": "丸紅と",
-        "romaji": "marubeni to",
-        "meaning": "Marubeni and"
-      },
-      {
-        "japanese": "講談社など",
-        "romaji": "kōdansha nado",
-        "meaning": "Kodansha and others"
-      },
-      {
-        "japanese": "取次介さず",
-        "romaji": "toritsugi kaisazu",
-        "meaning": "without going through book distributors"
-      },
-      {
-        "japanese": "書籍追加配送",
-        "romaji": "shoseki tsuika haisō",
-        "meaning": "additional book delivery"
-      },
-      {
-        "japanese": "ジャパネット",
-        "romaji": "japanetto",
-        "meaning": "Japanet"
-      },
-      {
-        "japanese": "ツインバードへの",
-        "romaji": "tsuinbādo e no",
-        "meaning": "to/targeting Twinbird"
-      },
-      {
-        "japanese": "TOB取り下げ",
-        "romaji": "tī-ō-bī torisage",
-        "meaning": "withdrawal of TOB (Takeover Bid)"
       }
     ],
     "is_mock": false,
