@@ -1,5 +1,70 @@
 [
   {
+    "japanese_title": "12月4日（金）政府投資案件の建設「AI活用」要件 4.8万人分を省力化、株主提案のハードル高く NTTは2.7万倍の1350億円必要",
+    "english_translation": "Dec 4 (Fri): Government Investment Project Construction Requires 'AI Utilization' to Save Labor for 48,000 People; Shareholder Proposal Hurdles Are High; NTT Needs 135 Billion Yen, a 27,000-Fold Increase",
+    "published_at": "2026-12-04 06:30:00",
+    "audio_url": "https://traffic.megaphone.fm/NRBC7085510431.mp3",
+    "chunks": [
+      {
+        "japanese": "12月4日（金）",
+        "romaji": "juunigatsu yokka (kin)",
+        "meaning": "December 4th (Friday)"
+      },
+      {
+        "japanese": "政府投資案件の",
+        "romaji": "seifu toushi anken no",
+        "meaning": "government investment project's"
+      },
+      {
+        "japanese": "建設",
+        "romaji": "kensetsu",
+        "meaning": "construction"
+      },
+      {
+        "japanese": "「AI活用」要件",
+        "romaji": "\"AI katsuyou\" youken",
+        "meaning": "\"AI utilization\" requirement"
+      },
+      {
+        "japanese": "4.8万人分を",
+        "romaji": "yon-ten-hachiman-nin-bun o",
+        "meaning": "equivalent to 48,000 people's work"
+      },
+      {
+        "japanese": "省力化",
+        "romaji": "shouryokuka",
+        "meaning": "labor-saving / streamlining"
+      },
+      {
+        "japanese": "株主提案の",
+        "romaji": "kabunushi teian no",
+        "meaning": "shareholder proposals'"
+      },
+      {
+        "japanese": "ハードル高く",
+        "romaji": "haaduru takaku",
+        "meaning": "hurdles are high"
+      },
+      {
+        "japanese": "NTTは",
+        "romaji": "NTT wa",
+        "meaning": "as for NTT"
+      },
+      {
+        "japanese": "2.7万倍の",
+        "romaji": "ni-ten-nanaman-bai no",
+        "meaning": "27,000-fold / 27,000 times"
+      },
+      {
+        "japanese": "1350億円必要",
+        "romaji": "sen-sanbyaku-gojuukoku-en hitsuyou",
+        "meaning": "135 billion yen needed"
+      }
+    ],
+    "is_mock": false,
+    "translation_model": "gemini-3.5-flash"
+  },
+  {
     "japanese_title": "12月3日（木）トヨタが手元資金5割圧縮 企業「眠る180兆円」を投資や株主還元に、ウォーレン・バフェット氏死去 96歳",
     "english_translation": "December 3rd (Thu): Toyota reduces cash on hand by 50%. Corporations to channel 'sleeping 180 trillion yen' into investment and shareholder returns. Warren Buffett passes away at 96.",
     "published_at": "2026-12-03 06:30:00",
@@ -6569,51 +6634,6 @@
         "japanese": "〜with NIKKEI",
         "romaji": "uizu nikkei",
         "meaning": "~ with NIKKEI"
-      }
-    ],
-    "is_mock": false,
-    "translation_model": "gemini-3.5-flash"
-  },
-  {
-    "japanese_title": "9月4日（金）大和ハウス 新築戸建て受注絞り込み、新生バークシャー 積極投資にカジ",
-    "english_translation": "September 4th (Friday) Daiwa House narrows down orders for newly built detached houses; the reborn Berkshire steers towards active investment",
-    "published_at": "2026-09-04 06:30:00",
-    "audio_url": "https://traffic.megaphone.fm/NRBC9984190961.mp3",
-    "chunks": [
-      {
-        "japanese": "9月4日（金）",
-        "romaji": "kugatsu yokka (kin'yōbi)",
-        "meaning": "September 4th (Friday)"
-      },
-      {
-        "japanese": "大和ハウス",
-        "romaji": "Daiwa Hausu",
-        "meaning": "Daiwa House (a major Japanese homebuilder)"
-      },
-      {
-        "japanese": "新築戸建て",
-        "romaji": "shinchiku kodate",
-        "meaning": "newly built detached houses"
-      },
-      {
-        "japanese": "受注絞り込み",
-        "romaji": "juchū shiborikomi",
-        "meaning": "narrowing down/limiting order acceptance"
-      },
-      {
-        "japanese": "新生バークシャー",
-        "romaji": "shinsei Bākushā",
-        "meaning": "the reborn Berkshire (referring to Berkshire Hathaway)"
-      },
-      {
-        "japanese": "積極投資に",
-        "romaji": "sekkyoku tōshi ni",
-        "meaning": "towards active/aggressive investment"
-      },
-      {
-        "japanese": "カジ",
-        "romaji": "kaji",
-        "meaning": "steering / rudder (meaning 'steering towards' or 'changing course')"
       }
     ],
     "is_mock": false,
