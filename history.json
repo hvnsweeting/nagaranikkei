@@ -1,5 +1,80 @@
 [
   {
+    "japanese_title": "12月5日（土）キオクシア 最大2.2兆円の自社株買い、楽天証券が顧客への被害補償を検討",
+    "english_translation": "Dec 5 (Sat): Kioxia's share buyback of up to 2.2 trillion yen; Rakuten Securities considers compensating affected customers",
+    "published_at": "2026-12-05 07:50:00",
+    "audio_url": "https://traffic.megaphone.fm/NRBC3160486946.mp3",
+    "chunks": [
+      {
+        "japanese": "12月5日（土）",
+        "romaji": "jūni-gatsu go-nichi (doyōbi)",
+        "meaning": "December 5th (Saturday)"
+      },
+      {
+        "japanese": "キオクシア",
+        "romaji": "Kiokushia",
+        "meaning": "Kioxia (semiconductor company)"
+      },
+      {
+        "japanese": "最大",
+        "romaji": "saidai",
+        "meaning": "up to / maximum"
+      },
+      {
+        "japanese": "2.2兆円",
+        "romaji": "ni-ten-ni chō-en",
+        "meaning": "2.2 trillion yen"
+      },
+      {
+        "japanese": "の",
+        "romaji": "no",
+        "meaning": "of (possessive/modifying particle)"
+      },
+      {
+        "japanese": "自社株買い",
+        "romaji": "jishakabugai",
+        "meaning": "share buyback / stock repurchase"
+      },
+      {
+        "japanese": "楽天証券",
+        "romaji": "Rakuten Shōken",
+        "meaning": "Rakuten Securities"
+      },
+      {
+        "japanese": "が",
+        "romaji": "ga",
+        "meaning": "subject marker"
+      },
+      {
+        "japanese": "顧客",
+        "romaji": "kokyaku",
+        "meaning": "customers / clients"
+      },
+      {
+        "japanese": "への",
+        "romaji": "e no",
+        "meaning": "for / to"
+      },
+      {
+        "japanese": "被害補償",
+        "romaji": "higai hoshō",
+        "meaning": "compensation for damages"
+      },
+      {
+        "japanese": "を",
+        "romaji": "o",
+        "meaning": "object marker"
+      },
+      {
+        "japanese": "検討",
+        "romaji": "kentō",
+        "meaning": "considering / reviewing"
+      }
+    ],
+    "is_mock": false,
+    "translation_model": "gemini-3.5-flash"
+  },
+  {
     "japanese_title": "12月4日（金）政府投資案件の建設「AI活用」要件 4.8万人分を省力化、株主提案のハードル高く NTTは2.7万倍の1350億円必要",
     "english_translation": "Dec 4 (Fri): Government Investment Project Construction Requires 'AI Utilization' to Save Labor for 48,000 People; Shareholder Proposal Hurdles Are High; NTT Needs 135 Billion Yen, a 27,000-Fold Increase",
     "published_at": "2026-12-04 06:30:00",
@@ -6584,56 +6659,6 @@
         "japanese": "開発へ",
         "romaji": "kaihatsu he",
         "meaning": "towards development / to develop"
-      }
-    ],
-    "is_mock": false,
-    "translation_model": "gemini-3.5-flash"
-  },
-  {
-    "japanese_title": "9月4日（金）国のお金を考えよう、にじむ高市カラー〜with NIKKEI",
-    "english_translation": "September 4th (Friday): Let's think about the nation's money; Takaichi's personal style stands out ~ with NIKKEI",
-    "published_at": "2026-09-04 17:45:00",
-    "audio_url": "https://traffic.megaphone.fm/NRBC5506377434.mp3",
-    "chunks": [
-      {
-        "japanese": "9月4日（金）",
-        "romaji": "kugatsu yokka (kin'yōbi)",
-        "meaning": "September 4th (Friday)"
-      },
-      {
-        "japanese": "国の",
-        "romaji": "kuni no",
-        "meaning": "the nation's / country's"
-      },
-      {
-        "japanese": "お金",
-        "romaji": "okane",
-        "meaning": "money / wealth"
-      },
-      {
-        "japanese": "を",
-        "romaji": "o",
-        "meaning": "[object marker]"
-      },
-      {
-        "japanese": "考えよう",
-        "romaji": "kangaeyō",
-        "meaning": "let's think about"
-      },
-      {
-        "japanese": "にじむ",
-        "romaji": "nijimu",
-        "meaning": "to show through / to reveal itself / to ooze"
-      },
-      {
-        "japanese": "高市カラー",
-        "romaji": "takaichi karā",
-        "meaning": "Takaichi's color (referring to politician Sanae Takaichi's characteristic style/policies)"
-      },
-      {
-        "japanese": "〜with NIKKEI",
-        "romaji": "uizu nikkei",
-        "meaning": "~ with NIKKEI"
       }
     ],
     "is_mock": false,
