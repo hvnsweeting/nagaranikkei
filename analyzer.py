@@ -36,15 +36,15 @@ def try_models_recursively(
     model = models[0]
     print(f"Attempting translation with model: {model}...")
 
-    prompt = f"""You are a Japanese learning assistant. I will provide a Japanese podcast title. 
+    prompt = f"""You are a Japanese learning assistant. I will provide a Japanese podcast title.
 1. Translate the full title to English.
-2. Break the title down word by word or phrase by phrase. For each chunk, provide the Japanese text, Romaji reading, and English meaning.
+2. Break the title down word by word or phrase by phrase. For each chunk, provide the Japanese text, Hiragana kana reading, Romaji reading, and English meaning.
 
 Output strictly in the following JSON format:
 {{
   "english_translation": "Full english translation of the title",
   "chunks": [
-    {{"japanese": "...", "romaji": "...", "meaning": "..."}}
+    {{"japanese": "...", "kana": "...", "romaji": "...", "meaning": "..."}}
   ]
 }}
 
@@ -75,9 +75,10 @@ Title: {title}"""
             if english and chunks:
                 cleaned_chunks = [
                     Chunk(
-                        japanese=JapaneseText(str(c.get("japanese", ""))),
-                        romaji=str(c.get("romaji", "")),
-                        meaning=EnglishText(str(c.get("meaning", ""))),
+                        japanese=JapaneseText(str(c.get("japanese") or "")),
+                        romaji=str(c.get("romaji") or ""),
+                        meaning=EnglishText(str(c.get("meaning") or "")),
+                        kana=str(c.get("kana") or ""),
                     )
                     for c in chunks
                 ]

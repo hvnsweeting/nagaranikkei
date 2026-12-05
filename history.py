@@ -22,9 +22,10 @@ def load_history() -> History:
                 for item in data:
                     chunks = [
                         Chunk(
-                            japanese=JapaneseText(str(c.get("japanese", ""))),
-                            romaji=str(c.get("romaji", "")),
-                            meaning=EnglishText(str(c.get("meaning", ""))),
+                            japanese=JapaneseText(str(c.get("japanese") or "")),
+                            romaji=str(c.get("romaji") or ""),
+                            meaning=EnglishText(str(c.get("meaning") or "")),
+                            kana=str(c.get("kana") or ""),
                         )
                         for c in item.get("chunks", [])
                     ]

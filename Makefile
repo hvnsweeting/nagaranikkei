@@ -5,18 +5,20 @@ help: ## Show this help
 
 test: ## Run test suite
 	python test_build.py
+	python test_furigana.py
 
 test-v: ## Run test suite (verbose)
 	python test_build.py -v
+	python test_furigana.py -v
 
 build: ## Run the static site generator
 	python build.py
 
 lint: ## Run mypy strict type checking
-	mypy --strict build.py test_build.py parser.py history.py models.py utils.py analyzer.py templates.py rss_generator.py
+	mypy --strict build.py test_build.py test_furigana.py furigana.py parser.py history.py models.py utils.py analyzer.py templates.py rss_generator.py
 
 format: ## Run black code formatter
-	black build.py test_build.py parser.py history.py models.py utils.py analyzer.py templates.py rss_generator.py
+	black build.py test_build.py test_furigana.py furigana.py parser.py history.py models.py utils.py analyzer.py templates.py rss_generator.py
 
 secrets: ## Run gitleaks secrets scan
 	gitleaks detect --no-git --source . --verbose --redact

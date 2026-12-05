@@ -19,6 +19,7 @@ class Chunk:
     japanese: JapaneseText
     romaji: str
     meaning: EnglishText
+    kana: str = ""
 
 
 @dataclass(frozen=True)
