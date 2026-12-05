@@ -229,7 +229,7 @@ class TestBuild(unittest.TestCase):
         card_html = format_episode_card(ep)
         jp_title = ep.japanese_title
         en_trans = ep.english_translation
-        page_title = f"ながら日経 Tracker • {jp_title}"
+        page_title = f"Nihongo con Teppei Tracker • {jp_title}"
         page_desc = f"English Translation: {en_trans}"
         og_page_url = f"{BASE_URL}/2026-05-31.html"
 
@@ -301,8 +301,8 @@ class TestBuild(unittest.TestCase):
         # Verify both formats fall back to a safe URL and do not contain javascript:
         self.assertNotIn("javascript:alert('xss')", card_html)
         self.assertNotIn("javascript:alert('xss')", rss_item_xml)
-        self.assertIn("https://www.radionikkei.jp/nagara/", card_html)
-        self.assertIn("https://www.radionikkei.jp/nagara/", rss_item_xml)
+        self.assertIn("https://nihongoconteppei.com/", card_html)
+        self.assertIn("https://nihongoconteppei.com/", rss_item_xml)
 
 
 if __name__ == "__main__":

@@ -2,7 +2,8 @@ from dataclasses import dataclass
 from typing import Any, Final, NewType, Union
 
 # Project Configuration Constants
-RSS_URL: Final[str] = "https://feeds.megaphone.fm/nagara"
+RSS_URL: Final[str] = "https://nihongoconteppei.com/feed/podcast"
+PODCAST_SITE_URL: Final[str] = "https://nihongoconteppei.com/"
 HISTORY_FILE: Final[str] = "history.json"
 DIST_DIR: Final[str] = "dist"
 BASE_URL: Final[str] = "https://hvnsweeting.github.io/nagaranikkei"

@@ -1,5 +1,5 @@
 import html
-from models import Chunk, Episode, BASE_URL
+from models import Chunk, Episode, BASE_URL, PODCAST_SITE_URL
 from utils import sanitize_audio_url
 
 
@@ -70,9 +70,9 @@ def render_rss_content(items_xml: str) -> str:
     return f"""<?xml version="1.0" encoding="UTF-8" ?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel>
-  <title>ながら日経 Vocabulary Tracker</title>
-  <link>https://www.radionikkei.jp/nagara/</link>
-  <description>Daily Japanese learning chunks, romaji, and translations from the latest Nagara Nikkei podcast titles.</description>
+  <title>Nihongo con Teppei Vocabulary Tracker</title>
+  <link>{html.escape(PODCAST_SITE_URL)}</link>
+  <description>Daily Japanese learning chunks, romaji, and translations from the latest Nihongo con Teppei podcast titles.</description>
   <language>en-us</language>
 {items_xml}
 </channel>

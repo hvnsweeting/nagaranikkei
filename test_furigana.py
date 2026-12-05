@@ -273,6 +273,8 @@ class TestSplitTitleWithChunks(unittest.TestCase):
             return
         with open(history_path, "r", encoding="utf-8") as f:
             episodes = json.load(f)
+        if not episodes:
+            return
         total_chunks = 0
         matched_chunks = 0
         for ep in episodes:

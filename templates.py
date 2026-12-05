@@ -137,8 +137,8 @@ def format_episode_card(ep: Episode) -> str:
 
 def render_html_content(
     cards_html: str,
-    title: str = "ながら日経 Podcast Tracker",
-    description: str = "Daily Japanese learning chunks, romaji, and translations from the latest Nagara Nikkei podcast titles.",
+    title: str = "Nihongo con Teppei Podcast Tracker",
+    description: str = "Daily Japanese learning chunks, kana ruby, romaji, and translations from the latest Nihongo con Teppei podcast titles.",
     og_url: str = "https://hvnsweeting.github.io/nagaranikkei/",
 ) -> str:
     """Pure formatter that produces the full-page static index.html dashboard template."""
@@ -670,7 +670,7 @@ def render_html_content(
     <div class="container">
       <div class="top-bar">
         <a href="index.html" class="logo-link">
-          ながら日経 Tracker
+          Nihongo con Teppei Tracker
         </a>
         <div class="top-bar-actions">
           <button id="furigana-toggle-btn" class="furigana-toggle-btn active" type="button" aria-pressed="true" title="Toggle kana ruby over kanji">

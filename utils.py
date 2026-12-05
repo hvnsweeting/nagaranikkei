@@ -2,6 +2,7 @@ import os
 import email.utils
 from datetime import datetime, timezone, timedelta
 from typing import Optional
+from models import PODCAST_SITE_URL
 
 
 def read_from_env_file(key: str) -> Optional[str]:
@@ -48,11 +49,11 @@ def clean_json_text(text: str) -> str:
 def sanitize_audio_url(url: Optional[str]) -> str:
     """Pure function that ensures the URL strictly uses http:// or https:// to prevent XSS."""
     if not url:
-        return "https://www.radionikkei.jp/nagara/"
+        return PODCAST_SITE_URL
     trimmed = url.strip()
     if trimmed.startswith("http://") or trimmed.startswith("https://"):
         return trimmed
-    return "https://www.radionikkei.jp/nagara/"
+    return PODCAST_SITE_URL
 
 
 def parse_date(pub_date_str: str) -> str:

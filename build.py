@@ -81,7 +81,7 @@ def main() -> None:
     print(f"Fetching RSS from {RSS_URL}...")
     try:
         req = urllib.request.Request(RSS_URL, headers={"User-Agent": "Mozilla/5.0"})
-        with urllib.request.urlopen(req, timeout=15) as response:
+        with urllib.request.urlopen(req, timeout=30) as response:
             xml_data = response.read()
     except Exception as e:
         print(f"Failed to fetch RSS: {e}")
@@ -187,8 +187,8 @@ def main() -> None:
         f.write(
             render_html_content(
                 cards_html,
-                title="ながら日経 Podcast Tracker",
-                description="Daily Japanese learning chunks, romaji, and translations from the latest Nagara Nikkei podcast titles.",
+                title="Nihongo con Teppei Podcast Tracker",
+                description="Daily Japanese learning chunks, kana ruby, romaji, and translations from the latest Nihongo con Teppei podcast titles.",
                 og_url=f"{BASE_URL}/",
             )
         )
@@ -205,7 +205,7 @@ def main() -> None:
             # Dynamic social media preview metadata (Telegram, Discord, Twitter/X, etc.)
             jp_title = ep.japanese_title
             en_trans = ep.english_translation
-            page_title = f"ながら日経 Tracker • {jp_title}"
+            page_title = f"Nihongo con Teppei Tracker • {jp_title}"
             page_desc = f"English Translation: {en_trans}"
             og_page_url = f"{BASE_URL}/{date_formatted}.html"
 
