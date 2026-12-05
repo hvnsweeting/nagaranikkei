@@ -11,6 +11,7 @@ from build import (
     parse_xml_to_episodes_metadata,
     format_chunk_html,
     format_episode_card,
+    format_interactive_title_html,
     render_html_content,
     render_rss_content,
     format_rss_item,
@@ -21,7 +22,6 @@ from build import (
     BASE_URL,
 )
 from models import JapaneseText, EnglishText, JSTDateTime, AudioURL
-
 
 EXPECT_DIR = "test/expect"
 UPDATE_EXPECT = os.environ.get("UPDATE_EXPECT") == "1"
@@ -249,6 +249,41 @@ class TestBuild(unittest.TestCase):
         items_xml = "\n".join(format_rss_item(ep) for ep in self.mock_history)
         actual_xml = render_rss_content(items_xml)
         self.assert_expect("rss.xml", actual_xml)
+
+    def test_interactive_title_ruby_and_xss_escaping(self) -> None:
+        ep = Episode(
+            japanese_title=JapaneseText("日経平均は<script>alert(1)</script>反落、"),
+            english_translation=EnglishText("Test"),
+            published_at=JSTDateTime("2026-05-31 15:30:00"),
+            audio_url=AudioURL("https://feeds.megaphone.fm/nagara-sample"),
+            chunks=[
+                Chunk(
+                    japanese=JapaneseText("日経平均"),
+                    romaji="nikkei heikin",
+                    meaning=EnglishText('Nikkei "avg" & <tag>'),
+                ),
+                Chunk(
+                    japanese=JapaneseText("反落"),
+                    romaji="hanraku",
+                    meaning=EnglishText("decline"),
+                ),
+                Chunk(
+                    japanese=JapaneseText("、"),
+                    romaji=",",
+                    meaning=EnglishText(","),
+                ),
+            ],
+            is_mock=False,
+            translation_model="mock",
+        )
+        rendered = format_interactive_title_html(ep)
+        self.assertIn("<ruby>日経平均<rt>にっけいへいきん</rt></ruby>", rendered)
+        self.assertIn("<ruby>反落<rt>はんらく</rt></ruby>", rendered)
+        self.assertIn('class="w"', rendered)
+        self.assertNotIn('data-jp="、"', rendered)
+        self.assertNotIn("<script>", rendered)
+        self.assertIn("&lt;script&gt;", rendered)
+        self.assertIn("Nikkei &quot;avg&quot; &amp; &lt;tag&gt;", rendered)
 
     def test_malicious_audio_url_sanitization(self) -> None:
         malicious_episode = Episode(

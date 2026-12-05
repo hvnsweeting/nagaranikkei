@@ -18,11 +18,12 @@
     <meta property="twitter:title" content="ながら日経 Podcast Tracker" />
     <meta property="twitter:description" content="Daily Japanese learning chunks, romaji, and translations from the latest Nagara Nikkei podcast titles." />
     <style>
-      @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap');
+      @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Noto+Sans+JP:wght@400;600&display=swap');
 
       :root {
         --bg-color: #0f172a;
         --card-bg: #1e293b;
+        --popup-bg: #243247;
         --text-main: #f8fafc;
         --text-muted: #94a3b8;
         --accent: #38bdf8;
@@ -32,7 +33,7 @@
       body {
         background-color: var(--bg-color);
         color: var(--text-main);
-        font-family: 'Inter', system-ui, -apple-system, sans-serif;
+        font-family: 'Inter', 'Hiragino Kaku Gothic ProN', 'Yu Gothic', 'Noto Sans CJK JP', 'Noto Sans JP', system-ui, -apple-system, sans-serif;
         margin: 0;
         padding: 0;
         line-height: 1.6;
@@ -42,9 +43,16 @@
         display: flex;
         justify-content: space-between;
         align-items: center;
+        gap: 12px;
+        flex-wrap: wrap;
         margin-bottom: 40px;
         padding-bottom: 20px;
         border-bottom: 1px solid var(--border-color);
+      }
+      .top-bar-actions {
+        display: flex;
+        align-items: center;
+        gap: 10px;
       }
       .logo-link {
         text-decoration: none;
@@ -55,6 +63,27 @@
       }
       .logo-link:hover {
         color: var(--accent);
+      }
+      .furigana-toggle-btn {
+        background: var(--card-bg);
+        border: 1px solid var(--border-color);
+        color: var(--text-muted);
+        font-size: 0.85rem;
+        padding: 8px 12px;
+        border-radius: 8px;
+        cursor: pointer;
+        font-family: inherit;
+        font-weight: 600;
+        transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+      }
+      .furigana-toggle-btn.active {
+        border-color: var(--accent);
+        background: var(--accent-glow);
+        color: var(--accent);
+      }
+      .furigana-toggle-btn:hover {
+        border-color: var(--accent);
+        color: var(--text-main);
       }
       .saved-words-btn {
         background: var(--card-bg);
@@ -197,6 +226,37 @@
         margin: 0 0 10px 0;
         font-weight: 600;
         letter-spacing: 0.5px;
+        line-height: 2.15;
+      }
+      .w {
+        cursor: pointer;
+        border-radius: 5px;
+        padding: 1px 2px;
+        transition: background-color 0.12s ease;
+        touch-action: manipulation;
+        -webkit-tap-highlight-color: transparent;
+      }
+      .w:hover {
+        background-color: var(--accent-glow);
+      }
+      .w.active {
+        background-color: var(--accent-glow);
+        outline: 1px solid var(--accent);
+      }
+      .w.saved {
+        border-bottom: 2px solid #eab308;
+      }
+      rt {
+        font-size: 0.5em;
+        color: var(--accent);
+        font-weight: 400;
+        user-select: none;
+      }
+      body.no-furigana rt {
+        display: none;
+      }
+      body.no-furigana #dict-popup rt {
+        display: revert;
       }
       .english-title {
         font-size: 1.1rem;
@@ -275,6 +335,7 @@
         font-size: 1.25rem;
         font-weight: 600;
         color: inherit;
+        line-height: 1.9;
       }
       .chunk-ro {
         font-size: 0.85rem;
@@ -312,6 +373,86 @@
       .listen-badge:disabled {
         opacity: 0.7;
         cursor: not-allowed;
+      }
+      .dict-popup {
+        box-sizing: border-box;
+        position: absolute;
+        z-index: 100;
+        width: 330px;
+        max-width: calc(100vw - 24px);
+        background: var(--popup-bg);
+        border: 1px solid var(--accent);
+        border-radius: 12px;
+        padding: 16px;
+        box-shadow: 0 14px 36px rgba(0, 0, 0, 0.55);
+      }
+      .dict-popup[hidden] {
+        display: none;
+      }
+      .dict-popup.sheet {
+        position: fixed;
+        left: 10px;
+        right: 10px;
+        bottom: 12px;
+        top: auto;
+        width: auto;
+        max-width: none;
+        max-height: 55vh;
+        overflow-y: auto;
+      }
+      .dict-head {
+        display: flex;
+        align-items: baseline;
+        gap: 10px;
+        flex-wrap: wrap;
+      }
+      .dict-hw {
+        font-size: 1.45rem;
+        font-weight: 600;
+        line-height: 1.8;
+      }
+      .dict-kana {
+        font-size: 0.95rem;
+        color: var(--accent);
+      }
+      .dict-ro {
+        font-size: 0.85rem;
+        color: var(--text-muted);
+        margin-top: 2px;
+      }
+      .dict-en {
+        font-size: 1rem;
+        color: var(--text-main);
+        margin: 10px 0 14px;
+        line-height: 1.5;
+      }
+      .dict-foot {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        flex-wrap: wrap;
+      }
+      .dict-btn {
+        background: var(--card-bg);
+        border: 1px solid var(--border-color);
+        color: var(--text-main);
+        border-radius: 8px;
+        padding: 6px 10px;
+        font-size: 0.85rem;
+        font-family: inherit;
+        cursor: pointer;
+        text-decoration: none;
+        display: inline-flex;
+        align-items: center;
+        gap: 4px;
+      }
+      .dict-btn:hover {
+        border-color: var(--accent);
+        color: var(--accent);
+      }
+      .dict-btn.saved {
+        border-color: #eab308;
+        color: #eab308;
       }
       .empty-state {
         text-align: center;
@@ -387,13 +528,18 @@
         <a href="index.html" class="logo-link">
           ながら日経 Tracker
         </a>
-        <a href="learning-words.html" class="saved-words-btn">
-          ⭐ Saved Words <span class="badge" id="saved-words-count">0</span>
-        </a>
+        <div class="top-bar-actions">
+          <button id="furigana-toggle-btn" class="furigana-toggle-btn active" type="button" aria-pressed="true" title="Toggle kana ruby over kanji">
+            あ Furigana
+          </button>
+          <a href="learning-words.html" class="saved-words-btn">
+            ⭐ Saved Words <span class="badge" id="saved-words-count">0</span>
+          </a>
+        </div>
       </div>
 
       <header style="text-align: center; margin-bottom: 50px;">
-        <p class="subtitle">Daily Japanese learning through podcast titles</p>
+        <p class="subtitle">Daily Japanese learning through podcast titles — tap any word for dictionary</p>
       </header>
 
       <main>
@@ -409,7 +555,7 @@
               </a>
             </div>
             <h2 class="japanese-title">
-              日経平均は反落、米ハイテク安で売り優勢
+              <span class="w" role="button" tabindex="0" data-jp="日経平均" data-kana="にっけいへいきん" data-ro="nikkei heikin" data-en="Nikkei average" data-url="2026-05-31.html" data-title="日経平均は反落、米ハイテク安で売り優勢"><ruby>日経平均<rt>にっけいへいきん</rt></ruby></span><span class="w" role="button" tabindex="0" data-jp="は" data-kana="わ" data-ro="wa" data-en="is (particle)" data-url="2026-05-31.html" data-title="日経平均は反落、米ハイテク安で売り優勢">は</span><span class="w" role="button" tabindex="0" data-jp="反落" data-kana="はんらく" data-ro="hanraku" data-en="fell back / declined" data-url="2026-05-31.html" data-title="日経平均は反落、米ハイテク安で売り優勢"><ruby>反落<rt>はんらく</rt></ruby></span>、米ハイテク安で売り優勢
               <button onclick="speakTitle(this)" data-title="日経平均は反落、米ハイテク安で売り優勢" class="listen-badge" title="Read title aloud">
                 🔊
               </button>
@@ -422,13 +568,13 @@
               <div class="chunk">
                 <dt>
                   <a href="https://jisho.org/search/%E6%97%A5%E7%B5%8C%E5%B9%B3%E5%9D%87" target="_blank" rel="noopener noreferrer" class="chunk-jp-link">
-                    <span class="chunk-jp">日経平均</span>
+                    <span class="chunk-jp"><ruby>日経平均<rt>にっけいへいきん</rt></ruby></span>
                   </a>
                   <span class="chunk-ro">nikkei heikin</span>
                 </dt>
                 <dd class="chunk-en">Nikkei average</dd>
                 <div>
-                  <button class="save-word-btn" onclick="toggleSaveWord(this)" data-jp="日経平均" data-ro="nikkei heikin" data-en="Nikkei average" data-url="2026-05-31.html" data-title="日経平均は反落、米ハイテク安で売り優勢" title="Save to learning list" aria-label="Save to learning list">
+                  <button class="save-word-btn" onclick="toggleSaveWord(this)" data-jp="日経平均" data-kana="にっけいへいきん" data-ro="nikkei heikin" data-en="Nikkei average" data-url="2026-05-31.html" data-title="日経平均は反落、米ハイテク安で売り優勢" title="Save to learning list" aria-label="Save to learning list">
                     ☆
                   </button>
                 </div>
@@ -442,7 +588,7 @@
                 </dt>
                 <dd class="chunk-en">is (particle)</dd>
                 <div>
-                  <button class="save-word-btn" onclick="toggleSaveWord(this)" data-jp="は" data-ro="wa" data-en="is (particle)" data-url="2026-05-31.html" data-title="日経平均は反落、米ハイテク安で売り優勢" title="Save to learning list" aria-label="Save to learning list">
+                  <button class="save-word-btn" onclick="toggleSaveWord(this)" data-jp="は" data-kana="わ" data-ro="wa" data-en="is (particle)" data-url="2026-05-31.html" data-title="日経平均は反落、米ハイテク安で売り優勢" title="Save to learning list" aria-label="Save to learning list">
                     ☆
                   </button>
                 </div>
@@ -450,13 +596,13 @@
               <div class="chunk">
                 <dt>
                   <a href="https://jisho.org/search/%E5%8F%8D%E8%90%BD" target="_blank" rel="noopener noreferrer" class="chunk-jp-link">
-                    <span class="chunk-jp">反落</span>
+                    <span class="chunk-jp"><ruby>反落<rt>はんらく</rt></ruby></span>
                   </a>
                   <span class="chunk-ro">hanraku</span>
                 </dt>
                 <dd class="chunk-en">fell back / declined</dd>
                 <div>
-                  <button class="save-word-btn" onclick="toggleSaveWord(this)" data-jp="反落" data-ro="hanraku" data-en="fell back / declined" data-url="2026-05-31.html" data-title="日経平均は反落、米ハイテク安で売り優勢" title="Save to learning list" aria-label="Save to learning list">
+                  <button class="save-word-btn" onclick="toggleSaveWord(this)" data-jp="反落" data-kana="はんらく" data-ro="hanraku" data-en="fell back / declined" data-url="2026-05-31.html" data-title="日経平均は反落、米ハイテク安で売り優勢" title="Save to learning list" aria-label="Save to learning list">
                     ☆
                   </button>
                 </div>
@@ -477,37 +623,63 @@
       </footer>
     </div>
 
+    <div id="dict-popup" class="dict-popup" role="dialog" aria-label="Word dictionary" hidden></div>
+
     <script>
-      function speakTitle(btn) {
-        const text = btn.getAttribute('data-title');
-        if ('speechSynthesis' in window) {
-          window.speechSynthesis.cancel();
-          const utterance = new SpeechSynthesisUtterance(text);
-          const voices = window.speechSynthesis.getVoices();
-          const jaVoice = voices.find(voice => voice.lang.startsWith('ja'));
-          if (jaVoice) {
-            utterance.voice = jaVoice;
-          }
-          utterance.lang = 'ja-JP';
-          
-          const originalText = btn.innerHTML;
-          btn.innerHTML = '🔊 Speaking...';
-          btn.disabled = true;
-          
-          utterance.onend = () => {
-            btn.innerHTML = originalText;
-            btn.disabled = false;
-          };
-          
-          utterance.onerror = () => {
-            btn.innerHTML = originalText;
-            btn.disabled = false;
-          };
-          
-          window.speechSynthesis.speak(utterance);
-        } else {
-          alert('Text-to-speech is not supported in this browser.');
+      function readSavedWords() {
+        try {
+          const parsed = JSON.parse(localStorage.getItem('learning_words') || '[]');
+          if (!Array.isArray(parsed)) return [];
+          return parsed.filter(item => item && typeof item === 'object' && typeof item.japanese === 'string');
+        } catch (_err) {
+          return [];
         }
+      }
+
+      function writeSavedWords(words) {
+        try {
+          localStorage.setItem('learning_words', JSON.stringify(words));
+          return true;
+        } catch (_err) {
+          return false;
+        }
+      }
+
+      function speakJapaneseText(text, btn) {
+        if (!('speechSynthesis' in window)) {
+          alert('Text-to-speech is not supported in this browser.');
+          return;
+        }
+        window.speechSynthesis.cancel();
+        const utterance = new SpeechSynthesisUtterance(text);
+        const voices = window.speechSynthesis.getVoices();
+        const jaVoice = voices.find(voice => voice.lang.startsWith('ja'));
+        if (jaVoice) {
+          utterance.voice = jaVoice;
+        }
+        utterance.lang = 'ja-JP';
+
+        if (!btn) {
+          window.speechSynthesis.speak(utterance);
+          return;
+        }
+        const originalText = btn.textContent;
+        btn.textContent = '🔊 Speaking...';
+        btn.disabled = true;
+
+        const restore = () => {
+          btn.textContent = originalText;
+          btn.disabled = false;
+        };
+        utterance.onend = restore;
+        utterance.onerror = restore;
+
+        window.speechSynthesis.speak(utterance);
+      }
+
+      function speakTitle(btn) {
+        const text = btn.getAttribute('data-title') || '';
+        speakJapaneseText(text, btn);
       }
 
       function toggleChunks(btn) {
@@ -515,69 +687,323 @@
         const container = card.querySelector('.chunks-container');
         if (container) {
           const isCollapsed = container.classList.toggle('collapsed');
-          btn.setAttribute('aria-expanded', !isCollapsed);
+          btn.setAttribute('aria-expanded', String(!isCollapsed));
           const count = btn.getAttribute('data-count');
-          btn.innerHTML = isCollapsed ? `📖 Show Vocabulary Chunks (${count})` : `📘 Hide Vocabulary Chunks`;
+          btn.textContent = isCollapsed ? `📖 Show Vocabulary Chunks (${count})` : `📘 Hide Vocabulary Chunks`;
         }
+      }
+
+      function toggleWordInStorage(wordData) {
+        const saved = readSavedWords();
+        const index = saved.findIndex(item => item.japanese === wordData.japanese);
+        let isNowSaved = false;
+
+        if (index > -1) {
+          saved.splice(index, 1);
+          isNowSaved = false;
+        } else {
+          saved.push({
+            japanese: wordData.japanese,
+            kana: wordData.kana || '',
+            romaji: wordData.romaji || '',
+            meaning: wordData.meaning || '',
+            post_url: wordData.post_url || '',
+            post_title: wordData.post_title || '',
+            saved_at: new Date().toISOString()
+          });
+          isNowSaved = true;
+        }
+
+        if (!writeSavedWords(saved)) {
+          syncSavedWordButtons();
+          return null;
+        }
+        syncSavedWordButtons();
+        return isNowSaved;
       }
 
       function toggleSaveWord(btn) {
-        const jp = btn.getAttribute('data-jp');
-        const ro = btn.getAttribute('data-ro');
-        const en = btn.getAttribute('data-en');
-        const url = btn.getAttribute('data-url');
-        const title = btn.getAttribute('data-title');
-        
-        let saved = JSON.parse(localStorage.getItem('learning_words') || '[]');
-        const index = saved.findIndex(item => item.japanese === jp);
-        
-        if (index > -1) {
-          saved.splice(index, 1);
-          btn.classList.remove('saved');
-          btn.innerHTML = '☆';
-          btn.title = 'Save to learning list';
-        } else {
-          saved.push({
-            japanese: jp,
-            romaji: ro,
-            meaning: en,
-            post_url: url,
-            post_title: title,
-            saved_at: new Date().toISOString()
-          });
-          btn.classList.add('saved');
-          btn.innerHTML = '★';
-          btn.title = 'Saved';
-        }
-        
-        localStorage.setItem('learning_words', JSON.stringify(saved));
-        syncSavedWordButtons();
+        toggleWordInStorage({
+          japanese: btn.getAttribute('data-jp') || '',
+          kana: btn.getAttribute('data-kana') || '',
+          romaji: btn.getAttribute('data-ro') || '',
+          meaning: btn.getAttribute('data-en') || '',
+          post_url: btn.getAttribute('data-url') || '',
+          post_title: btn.getAttribute('data-title') || ''
+        });
       }
 
       function syncSavedWordButtons() {
-        const saved = JSON.parse(localStorage.getItem('learning_words') || '[]');
+        const saved = readSavedWords();
         const savedJps = new Set(saved.map(item => item.japanese));
-        
+
         document.querySelectorAll('.save-word-btn').forEach(btn => {
           const jp = btn.getAttribute('data-jp');
           if (savedJps.has(jp)) {
             btn.classList.add('saved');
-            btn.innerHTML = '★';
+            btn.textContent = '★';
             btn.title = 'Saved';
           } else {
             btn.classList.remove('saved');
-            btn.innerHTML = '☆';
+            btn.textContent = '☆';
             btn.title = 'Save to learning list';
           }
         });
-        
+
+        document.querySelectorAll('.w').forEach(span => {
+          const jp = span.getAttribute('data-jp');
+          span.classList.toggle('saved', savedJps.has(jp));
+        });
+
         const badge = document.getElementById('saved-words-count');
         if (badge) {
-          badge.textContent = saved.length;
+          badge.textContent = String(saved.length);
         }
       }
 
+      function applyFuriganaPreference(show) {
+        document.body.classList.toggle('no-furigana', !show);
+        const btn = document.getElementById('furigana-toggle-btn');
+        if (btn) {
+          btn.classList.toggle('active', show);
+          btn.setAttribute('aria-pressed', String(show));
+        }
+      }
+
+      function initFuriganaToggle() {
+        let show = true;
+        try {
+          const stored = localStorage.getItem('show_furigana');
+          if (stored !== null) show = stored !== 'false';
+        } catch (_err) {
+          show = true;
+        }
+        applyFuriganaPreference(show);
+
+        const btn = document.getElementById('furigana-toggle-btn');
+        if (btn) {
+          btn.addEventListener('click', () => {
+            const next = document.body.classList.contains('no-furigana');
+            applyFuriganaPreference(next);
+            try {
+              localStorage.setItem('show_furigana', String(next));
+            } catch (_err) {}
+          });
+        }
+      }
+
+      // ---------- Yomu Yomu-style touch-to-dictionary popup ----------
+
+      let activeWordSpan = null;
+
+      function hideDictPopup() {
+        const popup = document.getElementById('dict-popup');
+        if (activeWordSpan) {
+          activeWordSpan.classList.remove('active');
+          activeWordSpan = null;
+        }
+        if (!popup) return;
+        popup.hidden = true;
+        popup.classList.remove('sheet');
+        popup.style.left = '';
+        popup.style.top = '';
+        popup.replaceChildren();
+      }
+
+      function positionDictPopup(popup, anchor) {
+        if (!popup || popup.hidden) return;
+        if (anchor && anchor.isConnected === false) {
+          hideDictPopup();
+          return;
+        }
+        const vw = document.documentElement.clientWidth;
+        const vh = window.innerHeight;
+        if (!Number.isFinite(vw) || !Number.isFinite(vh) || vw <= 600) {
+          popup.classList.add('sheet');
+          popup.style.left = '';
+          popup.style.top = '';
+          return;
+        }
+        if (!anchor || !anchor.getBoundingClientRect) {
+          hideDictPopup();
+          return;
+        }
+        popup.classList.remove('sheet');
+        const rect = anchor.getBoundingClientRect();
+        const margin = 8;
+        const gap = 8;
+        const pw = popup.offsetWidth;
+        const ph = popup.offsetHeight;
+
+        const maxLeft = Math.max(margin, vw - pw - margin);
+        const centeredLeft = rect.left + rect.width / 2 - pw / 2;
+        const left = Math.min(Math.max(centeredLeft, margin), maxLeft) + window.scrollX;
+
+        const maxTop = Math.max(margin, vh - ph - margin);
+        const spaceBelow = vh - rect.bottom - gap - margin;
+        const spaceAbove = rect.top - gap - margin;
+        const preferBelow = ph <= spaceBelow || spaceBelow >= spaceAbove;
+        const rawTop = preferBelow ? rect.bottom + gap : rect.top - gap - ph;
+        const top = Math.min(Math.max(rawTop, margin), maxTop) + window.scrollY;
+
+        popup.style.left = `${left}px`;
+        popup.style.top = `${top}px`;
+      }
+
+      function appendSafeRubyClone(target, sourceSpan) {
+        for (const node of sourceSpan.childNodes) {
+          if (node.nodeType === Node.TEXT_NODE) {
+            target.append(document.createTextNode(node.textContent || ''));
+          } else if (node.nodeType === Node.ELEMENT_NODE && node.tagName === 'RUBY') {
+            const ruby = document.createElement('ruby');
+            for (const child of node.childNodes) {
+              if (child.nodeType === Node.TEXT_NODE) {
+                ruby.append(document.createTextNode(child.textContent || ''));
+              } else if (child.nodeType === Node.ELEMENT_NODE && child.tagName === 'RT') {
+                const rt = document.createElement('rt');
+                rt.textContent = child.textContent || '';
+                ruby.append(rt);
+              }
+            }
+            target.append(ruby);
+          }
+        }
+      }
+
+      function openDictPopup(span) {
+        const popup = document.getElementById('dict-popup');
+        if (!popup) return;
+        if (!popup.hidden && activeWordSpan === span) {
+          hideDictPopup();
+          return;
+        }
+        if (activeWordSpan) {
+          activeWordSpan.classList.remove('active');
+        }
+        activeWordSpan = span;
+        activeWordSpan.classList.add('active');
+
+        const jp = span.getAttribute('data-jp') || '';
+        const kana = span.getAttribute('data-kana') || '';
+        const ro = span.getAttribute('data-ro') || '';
+        const en = span.getAttribute('data-en') || '';
+        const url = span.getAttribute('data-url') || '';
+        const title = span.getAttribute('data-title') || '';
+
+        popup.replaceChildren();
+
+        const head = document.createElement('div');
+        head.className = 'dict-head';
+        const hw = document.createElement('span');
+        hw.className = 'dict-hw';
+        appendSafeRubyClone(hw, span);
+        head.append(hw);
+        if (kana && kana !== jp) {
+          const kanaEl = document.createElement('span');
+          kanaEl.className = 'dict-kana';
+          kanaEl.textContent = kana;
+          head.append(kanaEl);
+        }
+        popup.append(head);
+
+        if (ro) {
+          const roEl = document.createElement('div');
+          roEl.className = 'dict-ro';
+          roEl.textContent = ro;
+          popup.append(roEl);
+        }
+
+        const enEl = document.createElement('div');
+        enEl.className = 'dict-en';
+        enEl.textContent = en;
+        popup.append(enEl);
+
+        const foot = document.createElement('div');
+        foot.className = 'dict-foot';
+
+        const listenBtn = document.createElement('button');
+        listenBtn.type = 'button';
+        listenBtn.className = 'dict-btn';
+        listenBtn.textContent = '🔊 Listen';
+        listenBtn.addEventListener('click', () => speakJapaneseText(jp, listenBtn));
+        foot.append(listenBtn);
+
+        const saveBtn = document.createElement('button');
+        saveBtn.type = 'button';
+        saveBtn.className = 'dict-btn';
+        const refreshSaveBtn = (saved) => {
+          saveBtn.classList.toggle('saved', saved);
+          saveBtn.textContent = saved ? '★ Saved' : '☆ Save';
+        };
+        refreshSaveBtn(readSavedWords().some(item => item.japanese === jp));
+        saveBtn.addEventListener('click', () => {
+          const isNowSaved = toggleWordInStorage({
+            japanese: jp,
+            kana: kana,
+            romaji: ro,
+            meaning: en,
+            post_url: url,
+            post_title: title
+          });
+          if (isNowSaved !== null) {
+            refreshSaveBtn(isNowSaved);
+          }
+        });
+        foot.append(saveBtn);
+
+        const jisho = document.createElement('a');
+        jisho.className = 'dict-btn';
+        jisho.href = `https://jisho.org/search/${encodeURIComponent(jp)}`;
+        jisho.target = '_blank';
+        jisho.rel = 'noopener noreferrer';
+        jisho.textContent = 'Jisho ↗';
+        foot.append(jisho);
+
+        const closeBtn = document.createElement('button');
+        closeBtn.type = 'button';
+        closeBtn.className = 'dict-btn';
+        closeBtn.textContent = 'Close';
+        closeBtn.addEventListener('click', hideDictPopup);
+        foot.append(closeBtn);
+
+        popup.append(foot);
+        popup.hidden = false;
+        positionDictPopup(popup, span);
+      }
+
+      document.addEventListener('click', (event) => {
+        const popup = document.getElementById('dict-popup');
+        const wordSpan = event.target.closest('.w');
+        if (wordSpan) {
+          event.stopPropagation();
+          openDictPopup(wordSpan);
+          return;
+        }
+        if (popup && !popup.contains(event.target)) {
+          hideDictPopup();
+        }
+      });
+
+      document.addEventListener('keydown', (event) => {
+        if (event.key === 'Escape') {
+          hideDictPopup();
+          return;
+        }
+        if ((event.key === 'Enter' || event.key === ' ') && event.target && event.target.classList && event.target.classList.contains('w')) {
+          event.preventDefault();
+          openDictPopup(event.target);
+        }
+      });
+
+      window.addEventListener('resize', () => {
+        const popup = document.getElementById('dict-popup');
+        if (popup && !popup.hidden) {
+          positionDictPopup(popup, activeWordSpan);
+        }
+      });
+
       document.addEventListener('DOMContentLoaded', () => {
+        initFuriganaToggle();
         const episodesPerPage = 5;
         let currentPage = 1;
         const cards = document.querySelectorAll('.episode-card');
@@ -586,10 +1012,12 @@
 
         if (cards.length === 0) {
           if (controls) controls.style.display = 'none';
+          syncSavedWordButtons();
           return;
         }
 
         function showPage(page) {
+          hideDictPopup();
           if (page < 1) page = 1;
           if (page > totalPages) page = totalPages;
           currentPage = page;
