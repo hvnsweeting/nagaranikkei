@@ -1,5 +1,51 @@
 [
   {
+    "japanese_title": "#1626「僕が若かった頃について！」",
+    "english_translation": "#1626 About the time when I was young!",
+    "published_at": "2026-12-06 18:34:35",
+    "audio_url": "https://nihongoconteppei.com/2026/12/06/1626%e3%80%8c%e5%83%95%e3%81%8c%e8%8b%a5%e3%81%8b%e3%81%a3%e3%81%9f%e9%a0%83%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6%ef%bc%81%e3%80%8d/",
+    "chunks": [
+      {
+        "japanese": "#1626",
+        "romaji": "nanbā sen roppyaku nijūroku",
+        "meaning": "Episode #1626",
+        "kana": "ナンバーせんろっぴゃくにじゅうろく"
+      },
+      {
+        "japanese": "僕",
+        "romaji": "boku",
+        "meaning": "I / me (typically used by males)",
+        "kana": "ぼく"
+      },
+      {
+        "japanese": "が",
+        "romaji": "ga",
+        "meaning": "subject particle",
+        "kana": "が"
+      },
+      {
+        "japanese": "若かった",
+        "romaji": "wakakatta",
+        "meaning": "was young",
+        "kana": "わかかった"
+      },
+      {
+        "japanese": "頃",
+        "romaji": "koro",
+        "meaning": "time / when / period",
+        "kana": "ころ"
+      },
+      {
+        "japanese": "について",
+        "romaji": "ni tsuite",
+        "meaning": "about / regarding",
+        "kana": "について"
+      }
+    ],
+    "is_mock": false,
+    "translation_model": "gemini-3.5-flash"
+  },
+  {
     "japanese_title": "12月5日（土）キオクシア 最大2.2兆円の自社株買い、楽天証券が顧客への被害補償を検討",
     "english_translation": "Dec 5 (Sat): Kioxia's share buyback of up to 2.2 trillion yen; Rakuten Securities considers compensating affected customers",
     "published_at": "2026-12-05 07:50:00",
@@ -7541,106 +7587,6 @@
         "japanese": "「固定客」頼み",
         "romaji": "koteikyaku danomi",
         "meaning": "reliance on \"regular/loyal customers\"",
-        "kana": ""
-      }
-    ],
-    "is_mock": false,
-    "translation_model": "gemini-3.5-flash"
-  },
-  {
-    "japanese_title": "9月10日（木）サカナAIを10万社に 住友商事が支援 、フラット35 中古住宅購入の子育て世帯優遇を拡充",
-    "english_translation": "September 10th (Thursday): Sumitomo Corporation supports introducing Sakana AI to 100,000 companies; Flat 35 expands preferential treatment for child-rearing households purchasing pre-owned homes.",
-    "published_at": "2026-09-10 06:30:00",
-    "audio_url": "https://traffic.megaphone.fm/NRBC2809035975.mp3",
-    "chunks": [
-      {
-        "japanese": "9月10日（木）",
-        "romaji": "kugatsu tōka (mokuyōbi)",
-        "meaning": "September 10th (Thursday)",
-        "kana": ""
-      },
-      {
-        "japanese": "サカナAI",
-        "romaji": "sakana ē-ai",
-        "meaning": "Sakana AI (AI startup)",
-        "kana": ""
-      },
-      {
-        "japanese": "を",
-        "romaji": "o",
-        "meaning": "object marking particle",
-        "kana": ""
-      },
-      {
-        "japanese": "10万社に",
-        "romaji": "jūman-sha ni",
-        "meaning": "to 100,000 companies",
-        "kana": ""
-      },
-      {
-        "japanese": "住友商事",
-        "romaji": "sumitomo shōji",
-        "meaning": "Sumitomo Corporation (major Japanese trading company)",
-        "kana": ""
-      },
-      {
-        "japanese": "が",
-        "romaji": "ga",
-        "meaning": "subject marking particle",
-        "kana": ""
-      },
-      {
-        "japanese": "支援",
-        "romaji": "shien",
-        "meaning": "support / aid",
-        "kana": ""
-      },
-      {
-        "japanese": "フラット35",
-        "romaji": "furatto sanjūgo",
-        "meaning": "Flat 35 (fixed-rate housing loan program in Japan)",
-        "kana": ""
-      },
-      {
-        "japanese": "中古住宅",
-        "romaji": "chūko jūtaku",
-        "meaning": "pre-owned housing / existing homes",
-        "kana": ""
-      },
-      {
-        "japanese": "購入",
-        "romaji": "kōnyū",
-        "meaning": "purchase",
-        "kana": ""
-      },
-      {
-        "japanese": "の",
-        "romaji": "no",
-        "meaning": "particle connecting nouns (of / for)",
-        "kana": ""
-      },
-      {
-        "japanese": "子育て世帯",
-        "romaji": "kosodate setai",
-        "meaning": "child-rearing households",
-        "kana": ""
-      },
-      {
-        "japanese": "優遇",
-        "romaji": "yūgū",
-        "meaning": "preferential treatment / benefits",
-        "kana": ""
-      },
-      {
-        "japanese": "を",
-        "romaji": "o",
-        "meaning": "object marking particle",
-        "kana": ""
-      },
-      {
-        "japanese": "拡充",
-        "romaji": "kakujū",
-        "meaning": "expansion / enhancement",
         "kana": ""
       }
     ],
