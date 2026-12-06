@@ -1,7 +1,7 @@
 import urllib.parse
 import html
-from models import Chunk, Episode
-from utils import sanitize_audio_url
+from models import Chunk, Episode, PODCAST_SOURCES, get_source
+from utils import episode_page_slug, sanitize_audio_url
 from furigana import (
     chunk_reading_kana,
     format_ruby_html,
@@ -22,8 +22,9 @@ def _is_tappable_chunk(surface: str, chunk: Chunk) -> bool:
 
 def format_interactive_title_html(ep: Episode) -> str:
     """Render an episode's Japanese title with kana <ruby> over kanji and tappable word spans."""
-    date_formatted = ep.published_at[:10]
-    escaped_slug = html.escape(date_formatted)
+    slug = episode_page_slug(ep)
+    post_url = f"{slug}.html" if slug else ""
+    escaped_post_url = html.escape(post_url)
     escaped_ep_title = html.escape(ep.japanese_title)
     parts: list[str] = []
 
@@ -42,7 +43,7 @@ def format_interactive_title_html(ep: Episode) -> str:
             f'<span class="w" role="button" tabindex="0"'
             f' data-jp="{escaped_jp}" data-kana="{escaped_kana}"'
             f' data-ro="{escaped_ro}" data-en="{escaped_en}"'
-            f' data-url="{escaped_slug}.html" data-title="{escaped_ep_title}">'
+            f' data-url="{escaped_post_url}" data-title="{escaped_ep_title}">'
             f"{ruby_html}</span>"
         )
 
@@ -63,7 +64,8 @@ def format_chunk_html(c: Chunk, slug: str, ep_title: str) -> str:
     escaped_kana = html.escape(kana)
     escaped_ro = html.escape(ro)
     escaped_en = html.escape(en)
-    escaped_slug = html.escape(slug)
+    post_url = f"{slug}.html" if slug else ""
+    escaped_post_url = html.escape(post_url)
     escaped_ep_title = html.escape(ep_title)
 
     return f"""              <div class="chunk">
@@ -75,7 +77,7 @@ def format_chunk_html(c: Chunk, slug: str, ep_title: str) -> str:
                 </dt>
                 <dd class="chunk-en">{escaped_en}</dd>
                 <div>
-                  <button class="save-word-btn" onclick="toggleSaveWord(this)" data-jp="{escaped_jp}" data-kana="{escaped_kana}" data-ro="{escaped_ro}" data-en="{escaped_en}" data-url="{escaped_slug}.html" data-title="{escaped_ep_title}" title="Save to learning list" aria-label="Save to learning list">
+                  <button class="save-word-btn" onclick="toggleSaveWord(this)" data-jp="{escaped_jp}" data-kana="{escaped_kana}" data-ro="{escaped_ro}" data-en="{escaped_en}" data-url="{escaped_post_url}" data-title="{escaped_ep_title}" title="Save to learning list" aria-label="Save to learning list">
                     ☆
                   </button>
                 </div>
@@ -85,13 +87,16 @@ def format_chunk_html(c: Chunk, slug: str, ep_title: str) -> str:
 def format_episode_card(ep: Episode) -> str:
     """Pure formatter that transforms an Episode card structure to beautiful dynamic HTML."""
     date_formatted = ep.published_at[:10]
+    slug = episode_page_slug(ep)
+    permalink_href = f"{slug}.html" if slug else "index.html"
     ep_title = ep.japanese_title
+    source = get_source(ep.source)
 
     chunks_list = ep.chunks
     chunks_html = ""
     if chunks_list:
         chunks_html = "\n".join(
-            format_chunk_html(c, date_formatted, ep_title) for c in chunks_list
+            format_chunk_html(c, slug, ep_title) for c in chunks_list
         )
         chunks_container = f"""            <dl class="chunks-container collapsed">
 {chunks_html}
@@ -99,7 +104,7 @@ def format_episode_card(ep: Episode) -> str:
     else:
         chunks_container = ""
 
-    audio_url = sanitize_audio_url(ep.audio_url)
+    audio_url = sanitize_audio_url(ep.audio_url, fallback_url=source.site_url)
 
     is_mock = ep.is_mock
     title_class = "english-title translation-pending" if is_mock else "english-title"
@@ -112,14 +117,15 @@ def format_episode_card(ep: Episode) -> str:
               📖 Show Vocabulary Chunks ({num_chunks})
             </button>"""
 
-    return f"""          <div class="episode-card">
+    return f"""          <div class="episode-card" data-source="{html.escape(ep.source.value)}">
             <div class="card-meta">
               <span class="date">{html.escape(date_formatted)}</span>
+              <span class="source-badge source-{html.escape(ep.source.value)}">{html.escape(source.name)}</span>
               <a href="{html.escape(audio_url)}" target="_blank" rel="noopener noreferrer" class="podcast-link">
                 Podcast Link
               </a>
               <span class="meta-divider">•</span>
-              <a href="{html.escape(date_formatted)}.html" class="permalink">
+              <a href="{html.escape(permalink_href)}" class="permalink">
                 Permalink
               </a>
             </div>
@@ -135,13 +141,34 @@ def format_episode_card(ep: Episode) -> str:
           </div>"""
 
 
+def _format_source_filter_bar() -> str:
+    """Build the source filter bar HTML for the main dashboard."""
+    source_buttons = "\n".join(
+        f'        <button type="button" class="source-filter-btn" data-source="{html.escape(source.id.value)}" aria-pressed="false">{html.escape(source.name)}</button>'
+        for source in PODCAST_SOURCES
+    )
+    return f"""      <div id="source-filter-bar" class="source-filter-bar" role="group" aria-label="Filter episodes by podcast source">
+        <button type="button" class="source-filter-btn active" data-source="all" aria-pressed="true">All</button>
+{source_buttons}
+      </div>"""
+
+
 def render_html_content(
     cards_html: str,
-    title: str = "Nihongo con Teppei Podcast Tracker",
-    description: str = "Daily Japanese learning chunks, kana ruby, romaji, and translations from the latest Nihongo con Teppei podcast titles.",
+    title: str = "ながら日経 Podcast Tracker",
+    description: str = "Daily Japanese learning chunks, kana ruby, romaji, and translations from ながら日経 and Nihongo con Teppei podcast titles.",
     og_url: str = "https://hvnsweeting.github.io/nagaranikkei/",
+    show_source_filters: bool = True,
 ) -> str:
     """Pure formatter that produces the full-page static index.html dashboard template."""
+    source_filter_bar_html = (
+        f"\n{_format_source_filter_bar()}\n" if show_source_filters else "\n"
+    )
+    filter_empty_state_html = (
+        '\n        <div id="filter-empty-state" class="empty-state" hidden><p>No episodes for this source yet.</p></div>'
+        if show_source_filters
+        else ""
+    )
     return f"""<!DOCTYPE html>
 <html lang="en">
   <head>
@@ -288,6 +315,7 @@ def render_html_content(
       .card-meta {{
         display: flex;
         align-items: center;
+        flex-wrap: wrap;
         gap: 12px;
         margin-bottom: 10px;
       }}
@@ -297,6 +325,53 @@ def render_html_content(
         text-transform: uppercase;
         letter-spacing: 1px;
         display: inline-block;
+      }}
+      .source-badge {{
+        font-size: 0.75rem;
+        font-weight: 600;
+        padding: 2px 10px;
+        border-radius: 9999px;
+        border: 1px solid transparent;
+        line-height: 1.4;
+      }}
+      .source-nagaranikkei {{
+        color: #38bdf8;
+        background: rgba(56, 189, 248, 0.12);
+        border-color: rgba(56, 189, 248, 0.35);
+      }}
+      .source-teppei {{
+        color: #34d399;
+        background: rgba(52, 211, 153, 0.12);
+        border-color: rgba(52, 211, 153, 0.35);
+      }}
+      .source-filter-bar {{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 10px;
+        flex-wrap: wrap;
+        margin-bottom: 30px;
+      }}
+      .source-filter-btn {{
+        background: var(--card-bg);
+        border: 1px solid var(--border-color);
+        color: var(--text-muted);
+        font-size: 0.9rem;
+        padding: 8px 16px;
+        border-radius: 9999px;
+        cursor: pointer;
+        font-family: inherit;
+        font-weight: 600;
+        transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+      }}
+      .source-filter-btn:hover {{
+        border-color: var(--accent);
+        color: var(--text-main);
+      }}
+      .source-filter-btn.active {{
+        border-color: var(--accent);
+        background: var(--accent-glow);
+        color: var(--accent);
       }}
       .podcast-link {{
         font-size: 0.85rem;
@@ -605,6 +680,9 @@ def render_html_content(
         border: 1px dashed var(--border-color);
         border-radius: 16px;
       }}
+      .empty-state[hidden] {{
+        display: none;
+      }}
       .rss-info {{
         text-align: center;
         margin-top: 40px;
@@ -670,7 +748,7 @@ def render_html_content(
     <div class="container">
       <div class="top-bar">
         <a href="index.html" class="logo-link">
-          Nihongo con Teppei Tracker
+          ながら日経 Tracker
         </a>
         <div class="top-bar-actions">
           <button id="furigana-toggle-btn" class="furigana-toggle-btn active" type="button" aria-pressed="true" title="Toggle kana ruby over kanji">
@@ -685,9 +763,8 @@ def render_html_content(
       <header style="text-align: center; margin-bottom: 50px;">
         <p class="subtitle">Daily Japanese learning through podcast titles — tap any word for dictionary</p>
       </header>
-
-      <main>
-        {cards_html}
+{source_filter_bar_html}      <main>
+        {cards_html}{filter_empty_state_html}
       </main>
 
       <div class="pagination-container" id="pagination-controls">
@@ -1085,9 +1162,28 @@ def render_html_content(
         initFuriganaToggle();
         const episodesPerPage = 5;
         let currentPage = 1;
-        const cards = document.querySelectorAll('.episode-card');
-        const totalPages = Math.ceil(cards.length / episodesPerPage);
+        let activeSource = 'all';
+        const cards = Array.from(document.querySelectorAll('.episode-card'));
         const controls = document.getElementById('pagination-controls');
+        const filterButtons = Array.from(document.querySelectorAll('.source-filter-btn'));
+        const filterEmptyState = document.getElementById('filter-empty-state');
+        const pageInfo = document.getElementById('page-info');
+        const prevBtn = document.getElementById('prev-btn');
+        const nextBtn = document.getElementById('next-btn');
+
+        filterButtons.forEach(btn => {{
+          btn.addEventListener('click', () => {{
+            activeSource = btn.getAttribute('data-source') || 'all';
+            filterButtons.forEach(other => {{
+              const isSelected = other === btn;
+              other.classList.toggle('active', isSelected);
+              other.setAttribute('aria-pressed', String(isSelected));
+            }});
+            if (cards.length > 0) {{
+              showPage(1, false);
+            }}
+          }});
+        }});
 
         if (cards.length === 0) {{
           if (controls) controls.style.display = 'none';
@@ -1095,8 +1191,32 @@ def render_html_content(
           return;
         }}
 
-        function showPage(page) {{
+        function getMatchingCards() {{
+          if (activeSource === 'all') return cards;
+          return cards.filter(card => card.getAttribute('data-source') === activeSource);
+        }}
+
+        function showPage(page, shouldScroll = false) {{
           hideDictPopup();
+          const matchingCards = getMatchingCards();
+          const matchingSet = new Set(matchingCards);
+
+          cards.forEach(card => {{
+            if (!matchingSet.has(card)) {{
+              card.style.display = 'none';
+            }}
+          }});
+
+          if (matchingCards.length === 0) {{
+            if (filterEmptyState) filterEmptyState.hidden = false;
+            if (controls) controls.style.display = 'none';
+            return;
+          }}
+
+          if (filterEmptyState) filterEmptyState.hidden = true;
+          if (controls) controls.style.display = 'flex';
+
+          const totalPages = Math.ceil(matchingCards.length / episodesPerPage);
           if (page < 1) page = 1;
           if (page > totalPages) page = totalPages;
           currentPage = page;
@@ -1104,7 +1224,7 @@ def render_html_content(
           const start = (currentPage - 1) * episodesPerPage;
           const end = start + episodesPerPage;
 
-          cards.forEach((card, index) => {{
+          matchingCards.forEach((card, index) => {{
             if (index >= start && index < end) {{
               card.style.display = 'block';
               card.style.opacity = '0';
@@ -1118,16 +1238,18 @@ def render_html_content(
             }}
           }});
 
-          document.getElementById('page-info').textContent = `Page ${{currentPage}} of ${{totalPages}}`;
-          document.getElementById('prev-btn').disabled = (currentPage === 1);
-          document.getElementById('next-btn').disabled = (currentPage === totalPages);
-          window.scrollTo({{ top: 0, behavior: 'smooth' }});
+          if (pageInfo) pageInfo.textContent = `Page ${{currentPage}} of ${{totalPages}}`;
+          if (prevBtn) prevBtn.disabled = (currentPage === 1);
+          if (nextBtn) nextBtn.disabled = (currentPage === totalPages);
+          if (shouldScroll) {{
+            window.scrollTo({{ top: 0, behavior: 'smooth' }});
+          }}
         }}
 
-        document.getElementById('prev-btn').addEventListener('click', () => showPage(currentPage - 1));
-        document.getElementById('next-btn').addEventListener('click', () => showPage(currentPage + 1));
+        if (prevBtn) prevBtn.addEventListener('click', () => showPage(currentPage - 1, true));
+        if (nextBtn) nextBtn.addEventListener('click', () => showPage(currentPage + 1, true));
 
-        showPage(1);
+        showPage(1, false);
         syncSavedWordButtons();
       }});
     </script>

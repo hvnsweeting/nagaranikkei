@@ -1,5 +1,6 @@
 import json
 import dataclasses
+from typing import Final
 from models import (
     History,
     Episode,
@@ -9,16 +10,42 @@ from models import (
     EnglishText,
     JSTDateTime,
     AudioURL,
+    PodcastSourceId,
+    parse_source_id,
 )
 
+MAX_HISTORY_PER_SOURCE: Final[int] = 100
 
-def load_history() -> History:
-    """Pure loader that returns the current history list from file, parsed as strict dataclass instances."""
+
+def normalize_history(
+    history: History, max_per_source: int = MAX_HISTORY_PER_SOURCE
+) -> History:
+    """Return history sorted descending by published_at, deduplicated by (source, title), and capped per source."""
+    if max_per_source <= 0:
+        return []
+    sorted_history = sorted(history, key=lambda ep: ep.published_at, reverse=True)
+    seen: set[tuple[PodcastSourceId, str]] = set()
+    counts: dict[PodcastSourceId, int] = {}
+    normalized: History = []
+    for ep in sorted_history:
+        key = (ep.source, str(ep.japanese_title))
+        if key in seen:
+            continue
+        seen.add(key)
+        count = counts.get(ep.source, 0)
+        if count < max_per_source:
+            normalized.append(ep)
+            counts[ep.source] = count + 1
+    return normalized
+
+
+def load_history(history_file: str = HISTORY_FILE) -> History:
+    """Loader that returns the current history list from file, parsed as strict dataclass instances."""
     try:
-        with open(HISTORY_FILE, "r", encoding="utf-8") as f:
+        with open(history_file, "r", encoding="utf-8") as f:
             data = json.load(f)
             if isinstance(data, list):
-                episodes = []
+                episodes: History = []
                 for item in data:
                     chunks = [
                         Chunk(
@@ -44,6 +71,7 @@ def load_history() -> History:
                             translation_model=str(
                                 item.get("translation_model", "mock")
                             ),
+                            source=parse_source_id(item.get("source")),
                         )
                     )
                 return episodes
@@ -54,17 +82,14 @@ def load_history() -> History:
     return []
 
 
-def save_history(history: History) -> None:
-    """Side-effect function that persists the history list to file, sorted by date descending."""
+def save_history(history: History, history_file: str = HISTORY_FILE) -> None:
+    """Side-effect function that persists the normalized history list to file."""
     try:
-        # Sort history by published_at descending to keep chronological order
-        sorted_history = sorted(history, key=lambda ep: ep.published_at, reverse=True)
-        # Enforce history limit of latest 100 items
-        truncated_history = sorted_history[:100]
+        normalized_history = normalize_history(history)
 
-        with open(HISTORY_FILE, "w", encoding="utf-8") as f:
+        with open(history_file, "w", encoding="utf-8") as f:
             json.dump(
-                [dataclasses.asdict(ep) for ep in truncated_history],
+                [dataclasses.asdict(ep) for ep in normalized_history],
                 f,
                 indent=2,
                 ensure_ascii=False,

@@ -2,7 +2,7 @@ import os
 import email.utils
 from datetime import datetime, timezone, timedelta
 from typing import Optional
-from models import PODCAST_SITE_URL
+from models import DEFAULT_SOURCE_ID, PODCAST_SITE_URL, Episode
 
 
 def read_from_env_file(key: str) -> Optional[str]:
@@ -46,14 +46,46 @@ def clean_json_text(text: str) -> str:
     return stripped.strip()
 
 
-def sanitize_audio_url(url: Optional[str]) -> str:
-    """Pure function that ensures the URL strictly uses http:// or https:// to prevent XSS."""
+def is_http_url(url: Optional[str]) -> bool:
+    """Return True iff url is non-empty and starts with http:// or https:// (case-insensitive)."""
     if not url:
-        return PODCAST_SITE_URL
-    trimmed = url.strip()
-    if trimmed.startswith("http://") or trimmed.startswith("https://"):
-        return trimmed
-    return PODCAST_SITE_URL
+        return False
+    return url.strip().lower().startswith(("http://", "https://"))
+
+
+def sanitize_audio_url(url: Optional[str], fallback_url: str = PODCAST_SITE_URL) -> str:
+    """Pure function that ensures the URL strictly uses http:// or https:// to prevent XSS."""
+    safe_fallback = (
+        fallback_url.strip() if is_http_url(fallback_url) else PODCAST_SITE_URL
+    )
+    if url and is_http_url(url):
+        return url.strip()
+    return safe_fallback
+
+
+def is_safe_slug(slug: str) -> bool:
+    """Return True iff slug is non-empty and contains only ASCII alphanumeric, '-', or '_'."""
+    return bool(slug) and all(
+        ch.isascii() and (ch.isalnum() or ch in ("-", "_")) for ch in slug
+    )
+
+
+def _is_iso_date(value: str) -> bool:
+    """Return True iff value is an exact YYYY-MM-DD ASCII date string."""
+    if len(value) != 10 or value[4] != "-" or value[7] != "-":
+        return False
+    year, month, day = value[:4], value[5:7], value[8:10]
+    return all(part.isascii() and part.isdigit() for part in (year, month, day))
+
+
+def episode_page_slug(ep: Episode) -> str:
+    """Return the safe HTML page slug (without .html) for an episode, or '' if invalid."""
+    date_formatted = ep.published_at[:10]
+    if not _is_iso_date(date_formatted):
+        return ""
+    if ep.source == DEFAULT_SOURCE_ID:
+        return date_formatted
+    return f"{ep.source.value}-{date_formatted}"
 
 
 def parse_date(pub_date_str: str) -> str:

@@ -1,6 +1,13 @@
 import html
-from models import Chunk, Episode, BASE_URL, PODCAST_SITE_URL
-from utils import sanitize_audio_url
+from models import (
+    Chunk,
+    Episode,
+    BASE_URL,
+    DEFAULT_SOURCE_ID,
+    PODCAST_SITE_URL,
+    get_source,
+)
+from utils import episode_page_slug, sanitize_audio_url
 
 
 def format_rss_table_row(c: Chunk) -> str:
@@ -33,9 +40,10 @@ def format_rss_item(ep: Episode) -> str:
     else:
         breakdown_html = ""
 
-    date_formatted = ep.published_at[:10]
-    site_url = f"{BASE_URL}/{date_formatted}.html" if date_formatted else BASE_URL
-    audio_url = sanitize_audio_url(ep.audio_url)
+    slug = episode_page_slug(ep)
+    site_url = f"{BASE_URL}/{slug}.html" if slug else BASE_URL
+    source = get_source(ep.source)
+    audio_url = sanitize_audio_url(ep.audio_url, fallback_url=source.site_url)
 
     description_html = f"""        <p><strong>English Title:</strong> <em>{html.escape(ep.english_translation)}</em></p>
 {breakdown_html}
@@ -51,16 +59,23 @@ def format_rss_item(ep: Episode) -> str:
     )
 
     title_raw = f"{ep.japanese_title} - {ep.english_translation}"
+    guid_raw = (
+        ep.japanese_title
+        if ep.source == DEFAULT_SOURCE_ID
+        else f"{ep.source.value}:{ep.japanese_title}"
+    )
     escaped_title = html.escape(title_raw)
     escaped_link = html.escape(site_url)
-    escaped_guid = html.escape(ep.japanese_title)
+    escaped_guid = html.escape(guid_raw)
     escaped_pub_date = html.escape(ep.published_at)
+    escaped_category = html.escape(source.name)
 
     return f"""        <item>
           <title>{escaped_title}</title>
           <link>{escaped_link}</link>
           <guid isPermaLink="false">{escaped_guid}</guid>
           <pubDate>{escaped_pub_date} +0000</pubDate>
+          <category>{escaped_category}</category>
           <description>{escaped_description}</description>
         </item>"""
 
@@ -70,9 +85,9 @@ def render_rss_content(items_xml: str) -> str:
     return f"""<?xml version="1.0" encoding="UTF-8" ?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel>
-  <title>Nihongo con Teppei Vocabulary Tracker</title>
+  <title>ながら日経 Vocabulary Tracker</title>
   <link>{html.escape(PODCAST_SITE_URL)}</link>
-  <description>Daily Japanese learning chunks, romaji, and translations from the latest Nihongo con Teppei podcast titles.</description>
+  <description>Daily Japanese learning chunks, romaji, and translations from ながら日経 and Nihongo con Teppei podcast titles.</description>
   <language>en-us</language>
 {items_xml}
 </channel>
