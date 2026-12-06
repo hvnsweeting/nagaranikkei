@@ -43,7 +43,108 @@
       }
     ],
     "is_mock": false,
-    "translation_model": "gemini-3.5-flash"
+    "translation_model": "gemini-3.5-flash",
+    "source": "nagaranikkei"
+  },
+  {
+    "japanese_title": "#1626「僕が若かった頃について！」",
+    "english_translation": "About when I was young!",
+    "published_at": "2026-12-06 18:34:35",
+    "audio_url": "https://nihongoconteppei.com/2026/12/06/1626%e3%80%8c%e5%83%95%e3%81%8c%e8%8b%a5%e3%81%8b%e3%81%a3%e3%81%9f%e9%a0%83%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6%ef%bc%81%e3%80%8d/",
+    "chunks": [
+      {
+        "japanese": "#1626",
+        "romaji": "#1626",
+        "meaning": "Episode 1626",
+        "kana": "#1626"
+      },
+      {
+        "japanese": "僕が",
+        "romaji": "boku ga",
+        "meaning": "I (male, casual)",
+        "kana": "ぼくが"
+      },
+      {
+        "japanese": "若かった",
+        "romaji": "wakakatta",
+        "meaning": "was young",
+        "kana": "わかかった"
+      },
+      {
+        "japanese": "頃に",
+        "romaji": "koro ni",
+        "meaning": "about / at the time",
+        "kana": "ころに"
+      },
+      {
+        "japanese": "ついて",
+        "romaji": "tsuite",
+        "meaning": "about",
+        "kana": "ついて"
+      }
+    ],
+    "is_mock": false,
+    "translation_model": "gemini-2.5-flash",
+    "source": "teppei"
+  },
+  {
+    "japanese_title": "12月6日（日）三菱商事、米国で「ガチャ」100店、企業のサイバー対応業務 残業上限規制の例外に",
+    "english_translation": "Sunday, December 6: Mitsubishi Corporation to open 100 \"Gacha\" stores in the US; Corporate cyber incident response work to be exempt from overtime cap regulations.",
+    "published_at": "2026-12-06 07:50:00",
+    "audio_url": "https://traffic.megaphone.fm/NRBC8471252381.mp3",
+    "chunks": [
+      {
+        "japanese": "12月6日（日）",
+        "romaji": "juunigatsu muika (nichi)",
+        "meaning": "Sunday, December 6th",
+        "kana": "じゅうにがつむいか（にち）"
+      },
+      {
+        "japanese": "三菱商事",
+        "romaji": "mitsubishi shouji",
+        "meaning": "Mitsubishi Corporation",
+        "kana": "みつびししょうじ"
+      },
+      {
+        "japanese": "米国で",
+        "romaji": "beikoku de",
+        "meaning": "in the US",
+        "kana": "べいこくで"
+      },
+      {
+        "japanese": "「ガチャ」100店",
+        "romaji": "\"gacha\" hyakuten",
+        "meaning": "100 \"Gacha\" (capsule toy) stores",
+        "kana": "「ガチャ」ひゃくてん"
+      },
+      {
+        "japanese": "企業の",
+        "romaji": "kigyou no",
+        "meaning": "companies' / corporate",
+        "kana": "きぎょうの"
+      },
+      {
+        "japanese": "サイバー対応業務",
+        "romaji": "saibaa taiou gyoumu",
+        "meaning": "cyber incident response work",
+        "kana": "サイバーたいおうぎょうむ"
+      },
+      {
+        "japanese": "残業上限規制の",
+        "romaji": "zangyou jougen kisei no",
+        "meaning": "of overtime upper limit regulations",
+        "kana": "ざんぎょうじょうげんきせいの"
+      },
+      {
+        "japanese": "例外に",
+        "romaji": "reigai ni",
+        "meaning": "to be an exception / made exempt",
+        "kana": "れいがいに"
+      }
+    ],
+    "is_mock": false,
+    "translation_model": "gemini-3.5-flash",
+    "source": "nagaranikkei"
   },
   {
     "japanese_title": "12月5日（土）キオクシア 最大2.2兆円の自社株買い、楽天証券が顧客への被害補償を検討",
@@ -131,7 +232,8 @@
       }
     ],
     "is_mock": false,
-    "translation_model": "gemini-3.5-flash"
+    "translation_model": "gemini-3.5-flash",
+    "source": "nagaranikkei"
   },
   {
     "japanese_title": "#1625「運動したよ！」",
@@ -165,7 +267,31 @@
       }
     ],
     "is_mock": false,
-    "translation_model": "gemini-3.5-flash"
+    "translation_model": "gemini-3.5-flash",
+    "source": "nagaranikkei"
+  },
+  {
+    "japanese_title": "#1625「運動したよ！」",
+    "english_translation": "#1625 \"I exercised!\"",
+    "published_at": "2026-12-04 08:14:50",
+    "audio_url": "https://nihongoconteppei.com/2026/12/04/1625%e3%80%8c%e9%81%8b%e5%8b%95%e3%81%97%e3%81%9f%e3%82%88%ef%bc%81%e3%80%8d/",
+    "chunks": [
+      {
+        "japanese": "#1625",
+        "romaji": "dai-ichisen-hyaku-nijūgo",
+        "meaning": "Number 1625",
+        "kana": "だいいちせんひゃくにはじゅうご"
+      },
+      {
+        "japanese": "運動したよ！",
+        "romaji": "undō shita yo!",
+        "meaning": "I exercised! / I worked out!",
+        "kana": "うんどうしたよ！"
+      }
+    ],
+    "is_mock": false,
+    "translation_model": "gemini-2.5-flash",
+    "source": "teppei"
   },
   {
     "japanese_title": "12月4日（金）政府投資案件の建設「AI活用」要件 4.8万人分を省力化、株主提案のハードル高く NTTは2.7万倍の1350億円必要",
@@ -241,7 +367,8 @@
       }
     ],
     "is_mock": false,
-    "translation_model": "gemini-3.5-flash"
+    "translation_model": "gemini-3.5-flash",
+    "source": "nagaranikkei"
   },
   {
     "japanese_title": "12月3日（木）トヨタが手元資金5割圧縮 企業「眠る180兆円」を投資や株主還元に、ウォーレン・バフェット氏死去 96歳",
@@ -353,7 +480,8 @@
       }
     ],
     "is_mock": false,
-    "translation_model": "gemini-2.5-flash"
+    "translation_model": "gemini-2.5-flash",
+    "source": "nagaranikkei"
   },
   {
     "japanese_title": "#1624「今日もまたジムをサボったぜ！」",
@@ -411,7 +539,79 @@
       }
     ],
     "is_mock": false,
-    "translation_model": "gemini-3.5-flash"
+    "translation_model": "gemini-3.5-flash",
+    "source": "nagaranikkei"
+  },
+  {
+    "japanese_title": "#1624「今日もまたジムをサボったぜ！」",
+    "english_translation": "Ep. 1624: \"I skipped the gym again today!\"",
+    "published_at": "2026-12-02 08:15:09",
+    "audio_url": "https://nihongoconteppei.com/2026/12/02/1624%e3%80%8c%e4%bb%8a%e6%97%a5%e3%82%82%e3%81%be%e3%81%9f%e3%82%b8%e3%83%a0%e3%82%92%e3%82%b5%e3%83%9c%e3%81%a3%e3%81%9f%e3%81%9c%ef%bc%81%e3%80%8d/",
+    "chunks": [
+      {
+        "japanese": "第",
+        "romaji": "dai",
+        "meaning": "Number (prefix)",
+        "kana": "だい"
+      },
+      {
+        "japanese": "1624",
+        "romaji": "sen roppyaku ni-jū yon",
+        "meaning": "1624",
+        "kana": "せんろくひゃくにじゅうよん"
+      },
+      {
+        "japanese": "回",
+        "romaji": "kai",
+        "meaning": "Episode / times (counter)",
+        "kana": "かい"
+      },
+      {
+        "japanese": "今日",
+        "romaji": "kyō",
+        "meaning": "Today",
+        "kana": "きょう"
+      },
+      {
+        "japanese": "も",
+        "romaji": "mo",
+        "meaning": "Also",
+        "kana": "も"
+      },
+      {
+        "japanese": "また",
+        "romaji": "mata",
+        "meaning": "Again",
+        "kana": "また"
+      },
+      {
+        "japanese": "ジム",
+        "romaji": "jimu",
+        "meaning": "Gym",
+        "kana": "じむ"
+      },
+      {
+        "japanese": "を",
+        "romaji": "o",
+        "meaning": "Object marker",
+        "kana": "を"
+      },
+      {
+        "japanese": "サボった",
+        "romaji": "sabotta",
+        "meaning": "Skipped / slacked off (past tense)",
+        "kana": "さぼった"
+      },
+      {
+        "japanese": "ぜ",
+        "romaji": "ze",
+        "meaning": "Sentence-ending particle (masculine, emphatic)",
+        "kana": "ぜ"
+      }
+    ],
+    "is_mock": false,
+    "translation_model": "gemini-2.5-flash",
+    "source": "teppei"
   },
   {
     "japanese_title": "12月2日（水）「マンジャロ」出荷一部制限へ、26年ヒット商品番付 横綱は｢ちいかわ｣｢ホルムズ値上げ｣",
@@ -511,7 +711,8 @@
       }
     ],
     "is_mock": false,
-    "translation_model": "gemini-2.5-flash"
+    "translation_model": "gemini-2.5-flash",
+    "source": "nagaranikkei"
   },
   {
     "japanese_title": "12月1日（火）JR東日本 インド高速鉄道に新幹線「E5系」譲渡へ、核融合発電 商用化へ日本連合 関電・三菱重など57社が国産供給網",
@@ -587,7 +788,8 @@
       }
     ],
     "is_mock": false,
-    "translation_model": "gemini-3.5-flash"
+    "translation_model": "gemini-3.5-flash",
+    "source": "nagaranikkei"
   },
   {
     "japanese_title": "#1623「美術館、そして博物館について！」",
@@ -627,7 +829,49 @@
       }
     ],
     "is_mock": false,
-    "translation_model": "gemini-3.5-flash"
+    "translation_model": "gemini-3.5-flash",
+    "source": "nagaranikkei"
+  },
+  {
+    "japanese_title": "#1623「美術館、そして博物館について！」",
+    "english_translation": "#1623 \"About Art Museums, and Also Museums!\"",
+    "published_at": "2026-11-30 12:43:12",
+    "audio_url": "https://nihongoconteppei.com/2026/11/30/1623%e3%80%8c%e7%be%8e%e8%a1%93%e9%a4%a8%e3%80%81%e3%81%9d%e3%81%97%e3%81%a6%e5%8d%9a%e7%89%a9%e9%a4%a8%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6%ef%bc%81%e3%80%8d/",
+    "chunks": [
+      {
+        "japanese": "#1623",
+        "romaji": "#1623",
+        "meaning": "Episode #1623",
+        "kana": "#1623"
+      },
+      {
+        "japanese": "美術館",
+        "romaji": "bijutsukan",
+        "meaning": "art museum",
+        "kana": "びじゅつかん"
+      },
+      {
+        "japanese": "そして",
+        "romaji": "soshite",
+        "meaning": "and; and also",
+        "kana": "そして"
+      },
+      {
+        "japanese": "博物館",
+        "romaji": "hakubutsukan",
+        "meaning": "museum",
+        "kana": "はくぶつかん"
+      },
+      {
+        "japanese": "について",
+        "romaji": "ni tsuite",
+        "meaning": "about; regarding",
+        "kana": "について"
+      }
+    ],
+    "is_mock": false,
+    "translation_model": "gemini-3.5-flash",
+    "source": "teppei"
   },
   {
     "japanese_title": "11月30日（月）高市内閣支持2ポイント低下60%、中国からの輸入年30兆円へ拡大",
@@ -679,7 +923,8 @@
       }
     ],
     "is_mock": false,
-    "translation_model": "gemini-2.5-flash"
+    "translation_model": "gemini-2.5-flash",
+    "source": "nagaranikkei"
   },
   {
     "japanese_title": "11月29日（日）資本性のある社債発行 26年は2倍の1.6兆円、三菱商事がウズベクからタングステン調達",
@@ -749,7 +994,8 @@
       }
     ],
     "is_mock": false,
-    "translation_model": "gemini-3.5-flash"
+    "translation_model": "gemini-3.5-flash",
+    "source": "nagaranikkei"
   },
   {
     "japanese_title": "#1622「お風呂について！」",
@@ -777,7 +1023,37 @@
       }
     ],
     "is_mock": false,
-    "translation_model": "gemini-3.5-flash"
+    "translation_model": "gemini-3.5-flash",
+    "source": "nagaranikkei"
+  },
+  {
+    "japanese_title": "#1622「お風呂について！」",
+    "english_translation": "#1622 \"About baths!\"",
+    "published_at": "2026-11-28 12:45:39",
+    "audio_url": "https://nihongoconteppei.com/2026/11/28/1622%e3%80%8c%e3%81%8a%e9%a2%a8%e5%91%82%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6%ef%bc%81%e3%80%8d/",
+    "chunks": [
+      {
+        "japanese": "#1622",
+        "romaji": "nanbā ichi sen ni-hyaku nijū-ni",
+        "meaning": "#1622",
+        "kana": "#1622"
+      },
+      {
+        "japanese": "お風呂",
+        "romaji": "ofuro",
+        "meaning": "bath",
+        "kana": "おふろ"
+      },
+      {
+        "japanese": "について",
+        "romaji": "ni tsuite",
+        "meaning": "about / regarding",
+        "kana": "について"
+      }
+    ],
+    "is_mock": false,
+    "translation_model": "gemini-2.5-flash",
+    "source": "teppei"
   },
   {
     "japanese_title": "11月28日（土）企業年金が初の資産超過、住宅資金の贈与税非課税",
@@ -841,7 +1117,8 @@
       }
     ],
     "is_mock": false,
-    "translation_model": "gemini-3.5-flash"
+    "translation_model": "gemini-3.5-flash",
+    "source": "nagaranikkei"
   },
   {
     "japanese_title": "11月27日（金）東京電力 AIインフラに10兆円、キオクシア AIメモリーで韓国勢の代替狙う",
@@ -947,7 +1224,8 @@
       }
     ],
     "is_mock": false,
-    "translation_model": "gemini-2.5-flash"
+    "translation_model": "gemini-2.5-flash",
+    "source": "nagaranikkei"
   },
   {
     "japanese_title": "#1621「ジムをサボってやったぜぇ〜！」",
@@ -993,7 +1271,8 @@
       }
     ],
     "is_mock": false,
-    "translation_model": "gemini-3.5-flash"
+    "translation_model": "gemini-3.5-flash",
+    "source": "nagaranikkei"
   },
   {
     "japanese_title": "11月26日（木）安保強化へ財政配慮を 財源確保「国民負担も」、 米軍 沖縄に新型戦闘機「F15EX」を常駐",
@@ -1099,7 +1378,8 @@
       }
     ],
     "is_mock": false,
-    "translation_model": "gemini-2.5-flash"
+    "translation_model": "gemini-2.5-flash",
+    "source": "nagaranikkei"
   },
   {
     "japanese_title": "11月25日（水）消費者金融ではない「貸金業」新設へ、都心の中古マンション価格 13年半ぶり前年割れ",
@@ -1175,7 +1455,8 @@
       }
     ],
     "is_mock": false,
-    "translation_model": "gemini-3.5-flash"
+    "translation_model": "gemini-3.5-flash",
+    "source": "nagaranikkei"
   },
   {
     "japanese_title": "11月24日（火）アンソロピックのClaude 日本の導入企業10倍に 、住友商事が中小企業投資の新ファンド 450億円 出資先にAI知見注入",
@@ -1263,7 +1544,8 @@
       }
     ],
     "is_mock": false,
-    "translation_model": "gemini-3.5-flash"
+    "translation_model": "gemini-3.5-flash",
+    "source": "nagaranikkei"
   },
   {
     "japanese_title": "11月23日（月）日立 宇宙から災害予兆を把握へ、GX推進機構 金属リサイクル装置の米新興に投資",
@@ -1327,7 +1609,8 @@
       }
     ],
     "is_mock": false,
-    "translation_model": "gemini-3.5-flash"
+    "translation_model": "gemini-3.5-flash",
+    "source": "nagaranikkei"
   },
   {
     "japanese_title": "11月22日（日）米国株急落で強まるリスク回避、デビット決済急増 Suicaなど電子マネー逆転",
@@ -1403,7 +1686,8 @@
       }
     ],
     "is_mock": false,
-    "translation_model": "gemini-3.5-flash"
+    "translation_model": "gemini-3.5-flash",
+    "source": "nagaranikkei"
   },
   {
     "japanese_title": "11月21日（土）先端AIのサイバー攻撃 仮想空間で再現、「H3」民間移管 JAXAは開発に注力",
@@ -1473,7 +1757,8 @@
       }
     ],
     "is_mock": false,
-    "translation_model": "gemini-3.5-flash"
+    "translation_model": "gemini-3.5-flash",
+    "source": "nagaranikkei"
   },
   {
     "japanese_title": "11月20日（金）JT ロシア事業損失で1兆3860億円下方修正、米中ロ 初の首脳会談で「特別な責任」",
@@ -1537,7 +1822,8 @@
       }
     ],
     "is_mock": false,
-    "translation_model": "gemini-3.5-flash"
+    "translation_model": "gemini-3.5-flash",
+    "source": "nagaranikkei"
   },
   {
     "japanese_title": "11月19日（木）利用目的終えた個人情報 15社が漏洩、ロビー活動の外国代理人 政治家接触に届け出義務",
@@ -1607,7 +1893,8 @@
       }
     ],
     "is_mock": false,
-    "translation_model": "gemini-2.5-flash"
+    "translation_model": "gemini-2.5-flash",
+    "source": "nagaranikkei"
   },
   {
     "japanese_title": "11月18日（水）信金の預金金利 8割が銀行下回る、ハウス食品Gの「ココイチ」売却",
@@ -1695,7 +1982,8 @@
       }
     ],
     "is_mock": false,
-    "translation_model": "gemini-2.5-flash"
+    "translation_model": "gemini-2.5-flash",
+    "source": "nagaranikkei"
   },
   {
     "japanese_title": "11月17日（火）最先端スパコン「富岳」に不正アクセス 企業の機密情報流出に懸念 、Google 最先端AIモデルを日本政府に先行提供",
@@ -1819,7 +2107,8 @@
       }
     ],
     "is_mock": false,
-    "translation_model": "gemini-3.5-flash"
+    "translation_model": "gemini-3.5-flash",
+    "source": "nagaranikkei"
   },
   {
     "japanese_title": "11月16日（月）男性育休「名ばかり取得」にメス、大東建託が国産木材使用倍増へ",
@@ -1883,7 +2172,8 @@
       }
     ],
     "is_mock": false,
-    "translation_model": "gemini-3.5-flash"
+    "translation_model": "gemini-3.5-flash",
+    "source": "nagaranikkei"
   },
   {
     "japanese_title": "11月15日（日） ソニー生命の金銭不正 調査期間中も継続か、トランプ氏 レガシー作りへ中ロと会談",
@@ -1953,7 +2243,8 @@
       }
     ],
     "is_mock": false,
-    "translation_model": "gemini-2.5-flash"
+    "translation_model": "gemini-2.5-flash",
+    "source": "nagaranikkei"
   },
   {
     "japanese_title": "11月14日（土マイクロソフト365大規模障害、三菱UFJなど5大銀行 4〜9月の純利益3.9兆円",
@@ -2023,7 +2314,8 @@
       }
     ],
     "is_mock": false,
-    "translation_model": "gemini-3.5-flash"
+    "translation_model": "gemini-3.5-flash",
+    "source": "nagaranikkei"
   },
   {
     "japanese_title": "11月13日（金）経済安保の重要物資 老朽生産設備の国有化検討、ASEANで石油共同備蓄 日本が主導",
@@ -2093,7 +2385,8 @@
       }
     ],
     "is_mock": false,
-    "translation_model": "gemini-3.5-flash"
+    "translation_model": "gemini-3.5-flash",
+    "source": "nagaranikkei"
   },
   {
     "japanese_title": "11月12日（木）生保が国債買いやすく 価格下落でも減損不要、重要インフラのサイバー脅威 自衛隊が平時から探知",
@@ -2205,7 +2498,8 @@
       }
     ],
     "is_mock": false,
-    "translation_model": "gemini-2.5-flash"
+    "translation_model": "gemini-2.5-flash",
+    "source": "nagaranikkei"
   },
   {
     "japanese_title": "11月11日（水）ソフトバンクG最終赤字7680億円 4〜9月、中小企業のデジタル投資急増 1〜6月最大に",
@@ -2281,7 +2575,8 @@
       }
     ],
     "is_mock": false,
-    "translation_model": "gemini-3.5-flash"
+    "translation_model": "gemini-3.5-flash",
+    "source": "nagaranikkei"
   },
   {
     "japanese_title": "11月10日（火）サカナAIが27年秋にも上場へ スタートアップ国内最大級、政府 大学に防衛専門研究所",
@@ -2405,7 +2700,8 @@
       }
     ],
     "is_mock": false,
-    "translation_model": "gemini-2.5-flash"
+    "translation_model": "gemini-2.5-flash",
+    "source": "nagaranikkei"
   },
   {
     "japanese_title": "11月9日（月）気象災害の経済損失 40年で6倍の1.1兆ドル、ソフトバンクGとABB ロボット企業の中国事業分離検討",
@@ -2481,7 +2777,8 @@
       }
     ],
     "is_mock": false,
-    "translation_model": "gemini-3.5-flash"
+    "translation_model": "gemini-3.5-flash",
+    "source": "nagaranikkei"
   },
   {
     "japanese_title": "11月8日（日） ACミランを所有の世界最大級スポーツファンド 日本進出、イオン 衣料レンタル店を3倍60店に",
@@ -2557,7 +2854,8 @@
       }
     ],
     "is_mock": false,
-    "translation_model": "gemini-3.5-flash"
+    "translation_model": "gemini-3.5-flash",
+    "source": "nagaranikkei"
   },
   {
     "japanese_title": "11月7日（土）世界の時価総額1日で550兆円喪失、三菱重工が自社株買い3000億円",
@@ -2621,7 +2919,8 @@
       }
     ],
     "is_mock": false,
-    "translation_model": "gemini-3.5-flash"
+    "translation_model": "gemini-3.5-flash",
+    "source": "nagaranikkei"
   },
   {
     "japanese_title": "11月6日（金）個人預金「ペイオフ保護なし」 140兆円に、トヨタの27年3月期 営業利益4%増に上方修正",
@@ -2685,7 +2984,8 @@
       }
     ],
     "is_mock": false,
-    "translation_model": "gemini-2.5-flash"
+    "translation_model": "gemini-2.5-flash",
+    "source": "nagaranikkei"
   },
   {
     "japanese_title": "11月5日（木）米中間選挙 民主党が上下両院で多数派奪還、三菱商事4年ぶり最高益 今期最終1.2兆円",
@@ -2755,7 +3055,8 @@
       }
     ],
     "is_mock": false,
-    "translation_model": "gemini-3.5-flash"
+    "translation_model": "gemini-3.5-flash",
+    "source": "nagaranikkei"
   },
   {
     "japanese_title": "11月4日（水）陸自 30年度にも対艦・空・地のシステム統合、米中間選挙投票へ",
@@ -2801,7 +3102,8 @@
       }
     ],
     "is_mock": false,
-    "translation_model": "gemini-2.5-flash"
+    "translation_model": "gemini-2.5-flash",
+    "source": "nagaranikkei"
   },
   {
     "japanese_title": "11月3日（火）GMO熊谷社長 子会社の指摘「生かせず」不正アクセス問題で謝罪、自動運転車「ハンドル無し」一律認定",
@@ -2871,7 +3173,8 @@
       }
     ],
     "is_mock": false,
-    "translation_model": "gemini-3.5-flash"
+    "translation_model": "gemini-3.5-flash",
+    "source": "nagaranikkei"
   },
   {
     "japanese_title": "11月2日（月）AIなど経済安保研究 計画変更しやすく 5000億円超え国費活用、工場跡地に再び工場 土壌汚染の調査不要に",
@@ -2941,7 +3244,8 @@
       }
     ],
     "is_mock": false,
-    "translation_model": "gemini-3.5-flash"
+    "translation_model": "gemini-3.5-flash",
+    "source": "nagaranikkei"
   },
   {
     "japanese_title": "11月1日（日）GMO不正侵入 システム脆弱性を2年前に把握、iDeCoが12月大幅拡充利用拡大へ",
@@ -3023,7 +3327,8 @@
       }
     ],
     "is_mock": false,
-    "translation_model": "gemini-3.5-flash"
+    "translation_model": "gemini-3.5-flash",
+    "source": "nagaranikkei"
   },
   {
     "japanese_title": "10月31日（土）政府 サイバー対策で米AIにモデル提供拡大を要請、「赤坂プリンスホテル」跡地ビル 大和証券G系が3000億円で買収",
@@ -3099,7 +3404,8 @@
       }
     ],
     "is_mock": false,
-    "translation_model": "gemini-2.5-flash"
+    "translation_model": "gemini-2.5-flash",
+    "source": "nagaranikkei"
   },
   {
     "japanese_title": "10月30日（金）急増する不正アクセス、私たちはどう守ればいいか〜with NIKKEI",
@@ -3163,7 +3469,8 @@
       }
     ],
     "is_mock": false,
-    "translation_model": "gemini-2.5-flash"
+    "translation_model": "gemini-2.5-flash",
+    "source": "nagaranikkei"
   },
   {
     "japanese_title": "10月30日（金）日本車の中国生産 ピークの4割弱、中部電力に業務改善命令へ 浜岡原発の不正巡り",
@@ -3209,7 +3516,8 @@
       }
     ],
     "is_mock": false,
-    "translation_model": "gemini-3.5-flash"
+    "translation_model": "gemini-3.5-flash",
+    "source": "nagaranikkei"
   },
   {
     "japanese_title": "10月29日（木）27年産米6%減の見通し 続く官製需給調整、ゆうちょ銀行 松井証券に2割出資へ",
@@ -3285,7 +3593,8 @@
       }
     ],
     "is_mock": false,
-    "translation_model": "gemini-3.5-flash"
+    "translation_model": "gemini-3.5-flash",
+    "source": "nagaranikkei"
   },
   {
     "japanese_title": "10月28日（水）GMO 顧客のものとされる情報「公開確認」、三井住友信託銀行 退職金・年金の年功廃止",
@@ -3349,7 +3658,8 @@
       }
     ],
     "is_mock": false,
-    "translation_model": "gemini-3.5-flash"
+    "translation_model": "gemini-3.5-flash",
+    "source": "nagaranikkei"
   },
   {
     "japanese_title": "10月27日（火）東京都千代田区 三菱地所系マンションに5年転売禁止要請、ペロブスカイト官民で量産へ",
@@ -3401,7 +3711,8 @@
       }
     ],
     "is_mock": false,
-    "translation_model": "gemini-2.5-flash"
+    "translation_model": "gemini-2.5-flash",
+    "source": "nagaranikkei"
   },
   {
     "japanese_title": "10月26日（月）高市内閣支持率 横ばい62%、GMOへの攻撃者、利用者PCの乗っ取りを画策",
@@ -3489,7 +3800,8 @@
       }
     ],
     "is_mock": false,
-    "translation_model": "gemini-3.5-flash"
+    "translation_model": "gemini-3.5-flash",
+    "source": "nagaranikkei"
   },
   {
     "japanese_title": "10月25日（日） GMO「能動的サイバー防御」適用を政府に要請、中国系AIのARTEX悪質改造が横行",
@@ -3601,7 +3913,8 @@
       }
     ],
     "is_mock": false,
-    "translation_model": "gemini-2.5-flash-lite"
+    "translation_model": "gemini-2.5-flash-lite",
+    "source": "nagaranikkei"
   },
   {
     "japanese_title": "10月24日（土）滋賀銀行・池田泉州HD 経営統合へ、防衛費の対象経費を拡大へ",
@@ -3659,7 +3972,8 @@
       }
     ],
     "is_mock": false,
-    "translation_model": "gemini-3.5-flash"
+    "translation_model": "gemini-3.5-flash",
+    "source": "nagaranikkei"
   },
   {
     "japanese_title": "10月23日（金）NISAで人気のオルカンとは〜with NIKKEI",
@@ -3729,7 +4043,8 @@
       }
     ],
     "is_mock": false,
-    "translation_model": "gemini-3.5-flash"
+    "translation_model": "gemini-3.5-flash",
+    "source": "nagaranikkei"
   },
   {
     "japanese_title": "10月23日（金）日銀10月会合 連続利上げ見送りへ、PHP欠陥｢AIなら数分で標的に｣ サイバー攻撃確認",
@@ -3817,7 +4132,8 @@
       }
     ],
     "is_mock": false,
-    "translation_model": "gemini-3.5-flash"
+    "translation_model": "gemini-3.5-flash",
+    "source": "nagaranikkei"
   },
   {
     "japanese_title": "10月22日（木）企業の適時開示 東証がAIでひな型作成、マンション高騰抑制策 自民党が検討",
@@ -3887,7 +4203,8 @@
       }
     ],
     "is_mock": false,
-    "translation_model": "gemini-3.5-flash"
+    "translation_model": "gemini-3.5-flash",
+    "source": "nagaranikkei"
   },
   {
     "japanese_title": "10月21日（水）銀行貸し出しに迫る限界 ファンドが企業融資、不正アクセス 中国系AI「ARTEX」で日本攻撃",
@@ -3969,7 +4286,8 @@
       }
     ],
     "is_mock": false,
-    "translation_model": "gemini-2.5-flash"
+    "translation_model": "gemini-2.5-flash",
+    "source": "nagaranikkei"
   },
   {
     "japanese_title": "10月20日（火）国内初「森林ファンド」1000億円投資、 データセンター・クラウド 国が安全認証へ",
@@ -4027,7 +4345,8 @@
       }
     ],
     "is_mock": false,
-    "translation_model": "gemini-2.5-flash"
+    "translation_model": "gemini-2.5-flash",
+    "source": "nagaranikkei"
   },
   {
     "japanese_title": "10月19日（月）三菱重工 休眠造船ラインを再稼働、マイナ認証の導入 デジタル庁に相談6倍",
@@ -4127,7 +4446,8 @@
       }
     ],
     "is_mock": false,
-    "translation_model": "gemini-2.5-flash"
+    "translation_model": "gemini-2.5-flash",
+    "source": "nagaranikkei"
   },
   {
     "japanese_title": "10月18日（日） MS&AD、政府の国産AI計画に参加、世界債務5京円 借り換えの壁",
@@ -4227,7 +4547,8 @@
       }
     ],
     "is_mock": false,
-    "translation_model": "gemini-3.5-flash"
+    "translation_model": "gemini-3.5-flash",
+    "source": "nagaranikkei"
   },
   {
     "japanese_title": "10月17日（土）トヨタが全50車種をSDVに、新幹線「のぞみ」指定席値上げ",
@@ -4327,7 +4648,8 @@
       }
     ],
     "is_mock": false,
-    "translation_model": "gemini-2.5-flash-lite"
+    "translation_model": "gemini-2.5-flash-lite",
+    "source": "nagaranikkei"
   },
   {
     "japanese_title": "10月16日（金）民泊は迷惑施設？　各地で相次ぐ営業禁止〜with NIKKEI",
@@ -4385,7 +4707,8 @@
       }
     ],
     "is_mock": false,
-    "translation_model": "gemini-3.5-flash"
+    "translation_model": "gemini-3.5-flash",
+    "source": "nagaranikkei"
   },
   {
     "japanese_title": "10月16日（金）日経平均3318円安 「コアウィーブ・ショック」で下げ幅歴代3位、外国船借り受け日本籍に 非常時の輸送を政府指示",
@@ -4485,7 +4808,8 @@
       }
     ],
     "is_mock": false,
-    "translation_model": "gemini-2.5-flash"
+    "translation_model": "gemini-2.5-flash",
+    "source": "nagaranikkei"
   },
   {
     "japanese_title": "10月15日（木）簗和生農相 首相に辞表提出、ワールドとTSIが経営統合へ 27年3月に持ち株会社設立",
@@ -4609,7 +4933,8 @@
       }
     ],
     "is_mock": false,
-    "translation_model": "gemini-2.5-flash"
+    "translation_model": "gemini-2.5-flash",
+    "source": "nagaranikkei"
   },
   {
     "japanese_title": "フィジカルAIで工場自動化 防災も目玉 デジタル見本市CEATEC開幕、NTTがアンソロピック向けデータセンター",
@@ -4703,7 +5028,8 @@
       }
     ],
     "is_mock": false,
-    "translation_model": "gemini-2.5-flash-lite"
+    "translation_model": "gemini-2.5-flash-lite",
+    "source": "nagaranikkei"
   },
   {
     "japanese_title": "10月13日（火）ロキソニンSなどのロキソプロフェン 指定第2類に変更、  プラスチックと融合したサンゴ破片 海岸で発見",
@@ -4785,7 +5111,8 @@
       }
     ],
     "is_mock": false,
-    "translation_model": "gemini-2.5-flash"
+    "translation_model": "gemini-2.5-flash",
+    "source": "nagaranikkei"
   },
   {
     "japanese_title": "10月12日（月）原油「今すぐ確保」の買いに拍車 現物が最高値、外務省、秘密情報の漏洩防止へ専用部屋やシステム改修",
@@ -4861,7 +5188,8 @@
       }
     ],
     "is_mock": false,
-    "translation_model": "gemini-3.5-flash"
+    "translation_model": "gemini-3.5-flash",
+    "source": "nagaranikkei"
   },
   {
     "japanese_title": "10月11日（日） 患者通知なく診療データ提供 大病院に義務づけ、大成建設 ゲリラ豪雨の浸水5分で予測",
@@ -4973,7 +5301,8 @@
       }
     ],
     "is_mock": false,
-    "translation_model": "gemini-2.5-flash"
+    "translation_model": "gemini-2.5-flash",
+    "source": "nagaranikkei"
   },
   {
     "japanese_title": "10月10日（土） 中小の事業承継 悪質なM&A仲介排除へ、金融庁 プルデンシャル生命に業務停止命令",
@@ -5037,7 +5366,8 @@
       }
     ],
     "is_mock": false,
-    "translation_model": "gemini-3.5-flash"
+    "translation_model": "gemini-3.5-flash",
+    "source": "nagaranikkei"
   },
   {
     "japanese_title": "10月9日（金）ノーベル賞の秋、今年も到来〜with NIKKEI",
@@ -5089,7 +5419,8 @@
       }
     ],
     "is_mock": false,
-    "translation_model": "gemini-3.5-flash"
+    "translation_model": "gemini-3.5-flash",
+    "source": "nagaranikkei"
   },
   {
     "japanese_title": "10月9日（金）プルデンシャル生命「全社で統治不全」 報告書公表、ファストリが大幅増配 27年8月期は7年連続で最高益へ",
@@ -5153,7 +5484,8 @@
       }
     ],
     "is_mock": false,
-    "translation_model": "gemini-3.5-flash"
+    "translation_model": "gemini-3.5-flash",
+    "source": "nagaranikkei"
   },
   {
     "japanese_title": "10月8日（木）ノーベル化学賞に東京理科大名誉教授の硤合憲三氏 不斉有機合成、TOPIX刷新 「全入指数」に選別の波",
@@ -5217,7 +5549,8 @@
       }
     ],
     "is_mock": false,
-    "translation_model": "gemini-3.5-flash"
+    "translation_model": "gemini-3.5-flash",
+    "source": "nagaranikkei"
   },
   {
     "japanese_title": "10月7日（水）日経平均終値737円高 3カ月ぶり7万円台回復、川崎重工 ロボット企業へトランスフォーム",
@@ -5287,7 +5620,8 @@
       }
     ],
     "is_mock": false,
-    "translation_model": "gemini-3.5-flash"
+    "translation_model": "gemini-3.5-flash",
+    "source": "nagaranikkei"
   },
   {
     "japanese_title": "10月6日（火）老朽火力発電所の延命資金を市場調達 経産省検討、大和証券 口座番号など顧客情報22万件が漏洩か",
@@ -5363,7 +5697,8 @@
       }
     ],
     "is_mock": false,
-    "translation_model": "gemini-3.5-flash"
+    "translation_model": "gemini-3.5-flash",
+    "source": "nagaranikkei"
   },
   {
     "japanese_title": "10月5日（月）サウジとUAE アジア石油備蓄に協力へ、BYD 軽EV「ラッコ」を海外販売",
@@ -5451,7 +5786,8 @@
       }
     ],
     "is_mock": false,
-    "translation_model": "gemini-3.5-flash"
+    "translation_model": "gemini-3.5-flash",
+    "source": "nagaranikkei"
   },
   {
     "japanese_title": "10月4日（日） ニトリが国内最大級リサイクル施設、学童保育に「小4以上枠」　待機解消へ子ども家庭庁",
@@ -5509,7 +5845,8 @@
       }
     ],
     "is_mock": false,
-    "translation_model": "gemini-3.5-flash"
+    "translation_model": "gemini-3.5-flash",
+    "source": "nagaranikkei"
   },
   {
     "japanese_title": "10月3日（土） プルデンシャル生命 金融庁が処分へ、自衛隊の新型ミサイル 低コスト品量産へ",
@@ -5579,7 +5916,8 @@
       }
     ],
     "is_mock": false,
-    "translation_model": "gemini-3.5-flash"
+    "translation_model": "gemini-3.5-flash",
+    "source": "nagaranikkei"
   },
   {
     "japanese_title": "10月2日（金）変わる、職場の「当たり前」〜with NIKKEI",
@@ -5637,7 +5975,8 @@
       }
     ],
     "is_mock": false,
-    "translation_model": "gemini-2.5-flash-lite"
+    "translation_model": "gemini-2.5-flash-lite",
+    "source": "nagaranikkei"
   },
   {
     "japanese_title": "10月2日（金）ニデック 上場維持へ背水、東北3県の地銀が統合協議 青森みちのく・岩手・秋田",
@@ -5725,7 +6064,8 @@
       }
     ],
     "is_mock": false,
-    "translation_model": "gemini-2.5-flash"
+    "translation_model": "gemini-2.5-flash",
+    "source": "nagaranikkei"
   },
   {
     "japanese_title": "ながら日経 特別版「100年の資産形成」",
@@ -5777,7 +6117,8 @@
       }
     ],
     "is_mock": false,
-    "translation_model": "gemini-2.5-flash-lite"
+    "translation_model": "gemini-2.5-flash-lite",
+    "source": "nagaranikkei"
   },
   {
     "japanese_title": "10月1日（木）ニデック26年3月期有報 監査法人「意見不表明」、トイザらス「皮肉」な日本撤退 出店規制に風穴",
@@ -5859,7 +6200,8 @@
       }
     ],
     "is_mock": false,
-    "translation_model": "gemini-2.5-flash"
+    "translation_model": "gemini-2.5-flash",
+    "source": "nagaranikkei"
   },
   {
     "japanese_title": "9月30日（水）防衛スタートアップに出資 国が新法人、ニデック社長に戒田理夫専務執行役員",
@@ -5899,7 +6241,8 @@
       }
     ],
     "is_mock": false,
-    "translation_model": "gemini-2.5-flash"
+    "translation_model": "gemini-2.5-flash",
+    "source": "nagaranikkei"
   },
   {
     "japanese_title": "9月29日（火）ニデック 数千億円の巨額減損計上、レゾナック 半導体チップ採取量4倍の基板開発",
@@ -6005,7 +6348,8 @@
       }
     ],
     "is_mock": false,
-    "translation_model": "gemini-2.5-flash-lite"
+    "translation_model": "gemini-2.5-flash-lite",
+    "source": "nagaranikkei"
   },
   {
     "japanese_title": "9月28日（月）ロシア外相「日本とドイツは軍国主義の道歩んでいる」国連で演説、国際貿易の「受け渡し証明」電子化",
@@ -6141,7 +6485,8 @@
       }
     ],
     "is_mock": false,
-    "translation_model": "gemini-2.5-flash"
+    "translation_model": "gemini-2.5-flash",
+    "source": "nagaranikkei"
   },
   {
     "japanese_title": "9月27日（日） 中国が石炭年1000万トン輸入、定数削減「具体的な結論へ努力」",
@@ -6241,7 +6586,8 @@
       }
     ],
     "is_mock": false,
-    "translation_model": "gemini-2.5-flash"
+    "translation_model": "gemini-2.5-flash",
+    "source": "nagaranikkei"
   },
   {
     "japanese_title": "9月26日（土） トランプ氏「中国は大戦時の同盟国」、ドコモが携帯料金値上げ　業界5年で3割上昇",
@@ -6335,7 +6681,8 @@
       }
     ],
     "is_mock": false,
-    "translation_model": "gemini-2.5-flash"
+    "translation_model": "gemini-2.5-flash",
+    "source": "nagaranikkei"
   },
   {
     "japanese_title": "9月25日（金）ホンダが米国にHV新工場 オハイオ州で最終調整、サウジアラムコCEO「原油の供給止めず」 日本での共同備蓄拡大",
@@ -6405,7 +6752,8 @@
       }
     ],
     "is_mock": false,
-    "translation_model": "gemini-3.5-flash"
+    "translation_model": "gemini-3.5-flash",
+    "source": "nagaranikkei"
   },
   {
     "japanese_title": "9月24日（木）JERAがハワイでLNG火力発電所 3100億円投資、ソフトバンクGジャンク債に発行額2倍の需要 10%の金利も",
@@ -6487,7 +6835,8 @@
       }
     ],
     "is_mock": false,
-    "translation_model": "gemini-3.5-flash"
+    "translation_model": "gemini-3.5-flash",
+    "source": "nagaranikkei"
   },
   {
     "japanese_title": "9月23日（水）高市首相 トランプ氏と23日未明会談へ、習近平氏 幻の11年ぶり国連演説",
@@ -6563,7 +6912,8 @@
       }
     ],
     "is_mock": false,
-    "translation_model": "gemini-2.5-flash"
+    "translation_model": "gemini-2.5-flash",
+    "source": "nagaranikkei"
   },
   {
     "japanese_title": "9月22日（火）三菱商事 フィリピン財閥アヤラに追加出資、 ソフトバンクG 1.7兆円規模の外債発行へ",
@@ -6615,7 +6965,8 @@
       }
     ],
     "is_mock": false,
-    "translation_model": "gemini-2.5-flash"
+    "translation_model": "gemini-2.5-flash",
+    "source": "nagaranikkei"
   },
   {
     "japanese_title": "9月21日（月）築古物件リノベーションに優遇融資、親子上場に狭まる包囲網 上場子会社139社",
@@ -6703,7 +7054,8 @@
       }
     ],
     "is_mock": false,
-    "translation_model": "gemini-2.5-flash-lite"
+    "translation_model": "gemini-2.5-flash-lite",
+    "source": "nagaranikkei"
   },
   {
     "japanese_title": "9月20日（日） 中国新興リープがスバル・三菱自超え、GoogleのAIも他社システムに侵入",
@@ -6755,7 +7107,8 @@
       }
     ],
     "is_mock": false,
-    "translation_model": "gemini-3.5-flash"
+    "translation_model": "gemini-3.5-flash",
+    "source": "nagaranikkei"
   },
   {
     "japanese_title": "9月19日（土） 日銀の植田総裁 連続・大幅利上げの可能性「排除せず」、コメ店頭価格 2年ぶり5キロ3000円割れ",
@@ -6861,7 +7214,8 @@
       }
     ],
     "is_mock": false,
-    "translation_model": "gemini-3.5-flash"
+    "translation_model": "gemini-3.5-flash",
+    "source": "nagaranikkei"
   },
   {
     "japanese_title": "9月18日（金）ＡＩが人類を滅ぼす？競争と共存のゆくえ〜with NIKKEI",
@@ -6919,7 +7273,8 @@
       }
     ],
     "is_mock": false,
-    "translation_model": "gemini-3.5-flash"
+    "translation_model": "gemini-3.5-flash",
+    "source": "nagaranikkei"
   },
   {
     "japanese_title": "9月18日（金）首相「積極財政を継続」 片山・城内氏留任、対米投資 次は半導体工場で協議",
@@ -6983,7 +7338,8 @@
       }
     ],
     "is_mock": false,
-    "translation_model": "gemini-2.5-flash"
+    "translation_model": "gemini-2.5-flash",
+    "source": "nagaranikkei"
   },
   {
     "japanese_title": "9月17日（木）三菱UFJ銀行が防衛産業に融資 慎重姿勢を転換 、ドコモ 延べ34万人分の顧客情報をAmazon日本法人に無断提供",
@@ -7059,7 +7415,8 @@
       }
     ],
     "is_mock": false,
-    "translation_model": "gemini-3.5-flash"
+    "translation_model": "gemini-3.5-flash",
+    "source": "nagaranikkei"
   },
   {
     "japanese_title": "9月16日（水）食品消費税2年限り1% 中低所得者は先行給付、長期金利が世界で急上昇",
@@ -7135,7 +7492,8 @@
       }
     ],
     "is_mock": false,
-    "translation_model": "gemini-3.5-flash"
+    "translation_model": "gemini-3.5-flash",
+    "source": "nagaranikkei"
   },
   {
     "japanese_title": "9月15日（火）中部電力 林社長と勝野会長が辞任発表、楽天の携帯投資 ドコモの4割どまり",
@@ -7241,7 +7599,8 @@
       }
     ],
     "is_mock": false,
-    "translation_model": "gemini-2.5-flash"
+    "translation_model": "gemini-2.5-flash",
+    "source": "nagaranikkei"
   },
   {
     "japanese_title": "9月14日（月）OpenAI 26年内は上場せず、中部電力 社長に安井取締役",
@@ -7293,7 +7652,8 @@
       }
     ],
     "is_mock": false,
-    "translation_model": "gemini-3.5-flash"
+    "translation_model": "gemini-3.5-flash",
+    "source": "nagaranikkei"
   },
   {
     "japanese_title": "9月13日（日） 富士通がAI半導体を輸出 スパコン技術活用、自治体の国債購入が急増100倍の1.6兆円に",
@@ -7363,7 +7723,8 @@
       }
     ],
     "is_mock": false,
-    "translation_model": "gemini-3.5-flash"
+    "translation_model": "gemini-3.5-flash",
+    "source": "nagaranikkei"
   },
   {
     "japanese_title": "9月12日（土） 日銀 9月政策金利1.25%へ、ドローンや弾薬 有事増産へ設備投資を助成",
@@ -7451,7 +7812,8 @@
       }
     ],
     "is_mock": false,
-    "translation_model": "gemini-3.5-flash"
+    "translation_model": "gemini-3.5-flash",
+    "source": "nagaranikkei"
   },
   {
     "japanese_title": "9月11日（金）レバレッジ型投資とは　損も得も増幅〜with NIKKEI",
@@ -7521,76 +7883,7 @@
       }
     ],
     "is_mock": false,
-    "translation_model": "gemini-3.5-flash"
-  },
-  {
-    "japanese_title": "9月11日（金）ヒューリックなど 東京駅前ビル2300億円で取得、iPhone全機種値上げ 強まる「固定客」頼み",
-    "english_translation": "September 11 (Friday) - Hulic and others acquire Tokyo Station-front building for 230 billion yen; iPhone prices hiked for all models, strengthening reliance on \"loyal customers\"",
-    "published_at": "2026-09-11 06:30:00",
-    "audio_url": "https://traffic.megaphone.fm/NRBC9543351404.mp3",
-    "chunks": [
-      {
-        "japanese": "9月11日",
-        "romaji": "kugatsu jūichinichi",
-        "meaning": "September 11th",
-        "kana": ""
-      },
-      {
-        "japanese": "（金）",
-        "romaji": "kin",
-        "meaning": "Friday (abbreviation)",
-        "kana": ""
-      },
-      {
-        "japanese": "ヒューリックなど",
-        "romaji": "hyūrikku nado",
-        "meaning": "Hulic and others",
-        "kana": ""
-      },
-      {
-        "japanese": "東京駅前ビル",
-        "romaji": "tōkyō ekimae biru",
-        "meaning": "Tokyo Station-front building",
-        "kana": ""
-      },
-      {
-        "japanese": "2300億円で",
-        "romaji": "ni-sen san-byaku oku en de",
-        "meaning": "for 230 billion yen",
-        "kana": ""
-      },
-      {
-        "japanese": "取得",
-        "romaji": "shutoku",
-        "meaning": "acquisition",
-        "kana": ""
-      },
-      {
-        "japanese": "iPhone全機種",
-        "romaji": "aifōn zenkishu",
-        "meaning": "all iPhone models",
-        "kana": ""
-      },
-      {
-        "japanese": "値上げ",
-        "romaji": "neage",
-        "meaning": "price hike",
-        "kana": ""
-      },
-      {
-        "japanese": "強まる",
-        "romaji": "tsuyomaru",
-        "meaning": "to strengthen / grow stronger",
-        "kana": ""
-      },
-      {
-        "japanese": "「固定客」頼み",
-        "romaji": "koteikyaku danomi",
-        "meaning": "reliance on \"regular/loyal customers\"",
-        "kana": ""
-      }
-    ],
-    "is_mock": false,
-    "translation_model": "gemini-3.5-flash"
+    "translation_model": "gemini-3.5-flash",
+    "source": "nagaranikkei"
   }
 ]
