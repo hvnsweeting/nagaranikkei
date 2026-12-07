@@ -1,5 +1,100 @@
 [
   {
+    "japanese_title": "12月7日（月）日銀ETFの分配金が累計10兆円超、 灯油価格 初の1リットル160円台",
+    "english_translation": "December 7th (Monday) Bank of Japan ETF distributions exceed a cumulative 10 trillion yen, Kerosene prices reach the 160-yen-per-liter mark for the first time",
+    "published_at": "2026-12-07 06:30:00",
+    "audio_url": "https://traffic.megaphone.fm/NRBC1140646989.mp3",
+    "chunks": [
+      {
+        "japanese": "12月7日",
+        "romaji": "juunigatsu tsuitachi",
+        "meaning": "December 7th",
+        "kana": "じゅうにがつついたち"
+      },
+      {
+        "japanese": "（月）",
+        "romaji": "getsuyoubi",
+        "meaning": "Monday",
+        "kana": "げつようび"
+      },
+      {
+        "japanese": "日銀",
+        "romaji": "nichigin",
+        "meaning": "Bank of Japan",
+        "kana": "にちぎん"
+      },
+      {
+        "japanese": "ETFの",
+        "romaji": "iitīefu no",
+        "meaning": "ETF's",
+        "kana": "いーてぃーえふの"
+      },
+      {
+        "japanese": "分配金が",
+        "romaji": "bunpaikin ga",
+        "meaning": "distribution (dividend) subject marker",
+        "kana": "ぶんぱいきんが"
+      },
+      {
+        "japanese": "累計",
+        "romaji": "ruikei",
+        "meaning": "cumulative",
+        "kana": "るいけい"
+      },
+      {
+        "japanese": "10兆円",
+        "romaji": "jutchoen",
+        "meaning": "10 trillion yen",
+        "kana": "じゅっちょうえん"
+      },
+      {
+        "japanese": "超、",
+        "romaji": "chou,",
+        "meaning": "exceeding,",
+        "kana": "ちょう、"
+      },
+      {
+        "japanese": "灯油",
+        "romaji": "touyu",
+        "meaning": "kerosene",
+        "kana": "とうゆ"
+      },
+      {
+        "japanese": "価格",
+        "romaji": "kakaku",
+        "meaning": "price",
+        "kana": "かかく"
+      },
+      {
+        "japanese": "初",
+        "romaji": "hatsu",
+        "meaning": "first time",
+        "kana": "はつ"
+      },
+      {
+        "japanese": "の",
+        "romaji": "no",
+        "meaning": "'s",
+        "kana": "の"
+      },
+      {
+        "japanese": "1リットル",
+        "romaji": "ichi rittoru",
+        "meaning": "1 liter",
+        "kana": "いちりっとる"
+      },
+      {
+        "japanese": "160円台",
+        "romaji": "hyakurokujuu endai",
+        "meaning": "160-yen range",
+        "kana": "ひゃくろくじゅうえんだい"
+      }
+    ],
+    "is_mock": false,
+    "translation_model": "gemini-2.5-flash",
+    "source": "nagaranikkei"
+  },
+  {
     "japanese_title": "#1626「僕が若かった頃について！」",
     "english_translation": "#1626 About the time when I was young!",
     "published_at": "2026-12-06 18:34:35",
@@ -7808,77 +7903,6 @@
         "japanese": "助成",
         "romaji": "josei",
         "meaning": "subsidize / support financially",
-        "kana": ""
-      }
-    ],
-    "is_mock": false,
-    "translation_model": "gemini-3.5-flash",
-    "source": "nagaranikkei"
-  },
-  {
-    "japanese_title": "9月11日（金）レバレッジ型投資とは　損も得も増幅〜with NIKKEI",
-    "english_translation": "September 11th (Friday) - What is Leveraged Investment? Amplifying Both Losses and Gains ~ with NIKKEI",
-    "published_at": "2026-09-11 17:45:00",
-    "audio_url": "https://traffic.megaphone.fm/NRBC1591827770.mp3",
-    "chunks": [
-      {
-        "japanese": "9月11日（金）",
-        "romaji": "Kugatsu jūichinichi (kin)",
-        "meaning": "September 11th (Friday)",
-        "kana": ""
-      },
-      {
-        "japanese": "レバレッジ型",
-        "romaji": "rebarejji-gata",
-        "meaning": "leveraged type",
-        "kana": ""
-      },
-      {
-        "japanese": "投資",
-        "romaji": "tōshi",
-        "meaning": "investment",
-        "kana": ""
-      },
-      {
-        "japanese": "とは",
-        "romaji": "to wa",
-        "meaning": "as for / what is...?",
-        "kana": ""
-      },
-      {
-        "japanese": "損",
-        "romaji": "son",
-        "meaning": "loss",
-        "kana": ""
-      },
-      {
-        "japanese": "も",
-        "romaji": "mo",
-        "meaning": "also / both",
-        "kana": ""
-      },
-      {
-        "japanese": "得",
-        "romaji": "toku",
-        "meaning": "gain / profit",
-        "kana": ""
-      },
-      {
-        "japanese": "も",
-        "romaji": "mo",
-        "meaning": "also / and",
-        "kana": ""
-      },
-      {
-        "japanese": "増幅",
-        "romaji": "zōfuku",
-        "meaning": "amplification / amplifying",
-        "kana": ""
-      },
-      {
-        "japanese": "〜with NIKKEI",
-        "romaji": "with Nikkei",
-        "meaning": "with Nikkei",
         "kana": ""
       }
     ],
