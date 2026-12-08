@@ -1,5 +1,129 @@
 [
   {
+    "japanese_title": "#1627「日本語のスタミナについて！」",
+    "english_translation": "#1627 About Japanese Language Stamina!",
+    "published_at": "2026-12-08 08:11:39",
+    "audio_url": "https://nihongoconteppei.com/2026/12/08/1627%e3%80%8c%e6%97%a5%e6%9c%ac%e8%aa%9e%e3%81%ae%e3%82%b9%e3%82%bf%e3%83%9f%e3%83%8a%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6%ef%bc%81%e3%80%8d/",
+    "chunks": [
+      {
+        "japanese": "#1627",
+        "romaji": "#1627",
+        "meaning": "Episode #1627",
+        "kana": "#1627"
+      },
+      {
+        "japanese": "日本語",
+        "romaji": "nihongo",
+        "meaning": "Japanese language",
+        "kana": "にほんご"
+      },
+      {
+        "japanese": "の",
+        "romaji": "no",
+        "meaning": "possessive particle (of)",
+        "kana": "の"
+      },
+      {
+        "japanese": "スタミナ",
+        "romaji": "sutamina",
+        "meaning": "stamina",
+        "kana": "すたみな"
+      },
+      {
+        "japanese": "について",
+        "romaji": "ni tsuite",
+        "meaning": "about / regarding",
+        "kana": "について"
+      }
+    ],
+    "is_mock": false,
+    "translation_model": "gemini-3.5-flash",
+    "source": "teppei"
+  },
+  {
+    "japanese_title": "12月8日（火）所得連動給付「年収上限480万円」対象は3400万人、東京23区の新築戸建て価格 平均1億円超え",
+    "english_translation": "Dec 8 (Tue): Income-linked benefit 'Annual income cap of 4.8 million yen' targets 34 million people; Average price of newly built detached houses in Tokyo's 23 wards exceeds 100 million yen",
+    "published_at": "2026-12-08 06:30:00",
+    "audio_url": "https://traffic.megaphone.fm/NRBC8903452434.mp3",
+    "chunks": [
+      {
+        "japanese": "12月8日（火）",
+        "romaji": "juunigatsu youka (ka)",
+        "meaning": "December 8th (Tuesday)",
+        "kana": "じゅうにがつようか（か）"
+      },
+      {
+        "japanese": "所得連動給付",
+        "romaji": "shotoku rendou kyuufu",
+        "meaning": "income-linked benefit/payout",
+        "kana": "しょとくれんどうきゅうふ"
+      },
+      {
+        "japanese": "年収上限",
+        "romaji": "nenshuu jougen",
+        "meaning": "annual income cap / upper limit",
+        "kana": "ねんしゅうじょうげん"
+      },
+      {
+        "japanese": "480万円",
+        "romaji": "yonhyaku hachijuuman en",
+        "meaning": "4.8 million yen",
+        "kana": "よんひゃくはちじゅうまんえん"
+      },
+      {
+        "japanese": "対象は",
+        "romaji": "taishou wa",
+        "meaning": "target/eligible people are",
+        "kana": "たいしょうは"
+      },
+      {
+        "japanese": "3400万人",
+        "romaji": "sanzen yonhyakuman nin",
+        "meaning": "34 million people",
+        "kana": "さんぜんよんひゃくまんにん"
+      },
+      {
+        "japanese": "東京23区の",
+        "romaji": "toukyou nijuusan ku no",
+        "meaning": "Tokyo's 23 special wards'",
+        "kana": "とうきょうにじゅうさんくの"
+      },
+      {
+        "japanese": "新築",
+        "romaji": "shinchiku",
+        "meaning": "newly built",
+        "kana": "しんちく"
+      },
+      {
+        "japanese": "戸建て",
+        "romaji": "kodate",
+        "meaning": "detached house",
+        "kana": "こだて"
+      },
+      {
+        "japanese": "価格",
+        "romaji": "kakaku",
+        "meaning": "price",
+        "kana": "かかく"
+      },
+      {
+        "japanese": "平均",
+        "romaji": "heikin",
+        "meaning": "average",
+        "kana": "へいきん"
+      },
+      {
+        "japanese": "1億円超え",
+        "romaji": "ichiokuen goe",
+        "meaning": "exceeding 100 million yen",
+        "kana": "いちおくえんごえ"
+      }
+    ],
+    "is_mock": false,
+    "translation_model": "gemini-3.5-flash",
+    "source": "nagaranikkei"
+  },
+  {
     "japanese_title": "12月7日（月）日銀ETFの分配金が累計10兆円超、 灯油価格 初の1リットル160円台",
     "english_translation": "December 7th (Monday) Bank of Japan ETF distributions exceed a cumulative 10 trillion yen, Kerosene prices reach the 160-yen-per-liter mark for the first time",
     "published_at": "2026-12-07 06:30:00",
@@ -7814,95 +7938,6 @@
         "japanese": "1.6兆円に",
         "romaji": "it-ten-roku chō-en ni",
         "meaning": "to 1.6 trillion yen",
-        "kana": ""
-      }
-    ],
-    "is_mock": false,
-    "translation_model": "gemini-3.5-flash",
-    "source": "nagaranikkei"
-  },
-  {
-    "japanese_title": "9月12日（土） 日銀 9月政策金利1.25%へ、ドローンや弾薬 有事増産へ設備投資を助成",
-    "english_translation": "September 12 (Sat) Bank of Japan to raise September policy rate to 1.25%; Subsidies for capital investment to increase production of drones and ammunition in an emergency",
-    "published_at": "2026-09-12 07:50:00",
-    "audio_url": "https://traffic.megaphone.fm/NRBC6909941217.mp3",
-    "chunks": [
-      {
-        "japanese": "9月12日（土）",
-        "romaji": "kugatsu jūni-nichi (doyōbi)",
-        "meaning": "September 12th (Saturday)",
-        "kana": ""
-      },
-      {
-        "japanese": "日銀",
-        "romaji": "nichigin",
-        "meaning": "Bank of Japan (BOJ)",
-        "kana": ""
-      },
-      {
-        "japanese": "9月",
-        "romaji": "kugatsu",
-        "meaning": "September",
-        "kana": ""
-      },
-      {
-        "japanese": "政策金利",
-        "romaji": "seisaku kinri",
-        "meaning": "policy interest rate",
-        "kana": ""
-      },
-      {
-        "japanese": "1.25%へ",
-        "romaji": "ichi-ten-ni-go pāsento e",
-        "meaning": "to 1.25%",
-        "kana": ""
-      },
-      {
-        "japanese": "ドローン",
-        "romaji": "dorōn",
-        "meaning": "drone(s)",
-        "kana": ""
-      },
-      {
-        "japanese": "や",
-        "romaji": "ya",
-        "meaning": "and (for non-exhaustive lists)",
-        "kana": ""
-      },
-      {
-        "japanese": "弾薬",
-        "romaji": "danyaku",
-        "meaning": "ammunition",
-        "kana": ""
-      },
-      {
-        "japanese": "有事",
-        "romaji": "yūji",
-        "meaning": "emergency / contingency",
-        "kana": ""
-      },
-      {
-        "japanese": "増産へ",
-        "romaji": "zōsan e",
-        "meaning": "toward production increase",
-        "kana": ""
-      },
-      {
-        "japanese": "設備投資",
-        "romaji": "setsubi tōshi",
-        "meaning": "capital investment / capital expenditure",
-        "kana": ""
-      },
-      {
-        "japanese": "を",
-        "romaji": "o",
-        "meaning": "object marker particle",
-        "kana": ""
-      },
-      {
-        "japanese": "助成",
-        "romaji": "josei",
-        "meaning": "subsidize / support financially",
         "kana": ""
       }
     ],
