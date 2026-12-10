@@ -1,5 +1,70 @@
 [
   {
+    "japanese_title": "12月10日（木）世界で空港システム障害 サイバー攻撃は否定、日本の水力発電 テック資金で改修",
+    "english_translation": "December 10 (Thu): Worldwide airport system outages, cyberattacks ruled out; Japan's hydroelectric power upgraded with tech funding",
+    "published_at": "2026-12-10 06:30:00",
+    "audio_url": "https://traffic.megaphone.fm/NRBC4000655245.mp3",
+    "chunks": [
+      {
+        "japanese": "12月10日（木）",
+        "romaji": "juunigatsu tooka (moku)",
+        "meaning": "December 10th (Thursday)",
+        "kana": "じゅうにがつとおか（もく）"
+      },
+      {
+        "japanese": "世界で",
+        "romaji": "sekai de",
+        "meaning": "around the world / worldwide",
+        "kana": "せかいで"
+      },
+      {
+        "japanese": "空港システム障害",
+        "romaji": "kuukou shisutemu shougai",
+        "meaning": "airport system failure / outage",
+        "kana": "くうこうしすてむしょうがい"
+      },
+      {
+        "japanese": "サイバー攻撃",
+        "romaji": "saibaa kougeki",
+        "meaning": "cyberattack",
+        "kana": "さいばーこうげき"
+      },
+      {
+        "japanese": "は否定",
+        "romaji": "wa hitei",
+        "meaning": "denied / ruled out",
+        "kana": "はひてい"
+      },
+      {
+        "japanese": "日本の",
+        "romaji": "nihon no",
+        "meaning": "Japan's",
+        "kana": "にほんの"
+      },
+      {
+        "japanese": "水力発電",
+        "romaji": "suiryoku hatsuden",
+        "meaning": "hydroelectric power generation",
+        "kana": "すいりょくはつでん"
+      },
+      {
+        "japanese": "テック資金で",
+        "romaji": "tekku shikin de",
+        "meaning": "with tech funding / capital",
+        "kana": "てっくしきんで"
+      },
+      {
+        "japanese": "改修",
+        "romaji": "kaishuu",
+        "meaning": "renovation / upgrade",
+        "kana": "かいしゅう"
+      }
+    ],
+    "is_mock": false,
+    "translation_model": "gemini-3.5-flash",
+    "source": "nagaranikkei"
+  },
+  {
     "japanese_title": "12月9日（水）みずほ定期預金 事業承継なら金利2倍、NVIDIA 半導体輸出条件を中国企業と事前協議",
     "english_translation": "Wednesday, December 9: Mizuho offers double interest on fixed deposits for business succession; NVIDIA holds prior talks with Chinese companies over semiconductor export conditions.",
     "published_at": "2026-12-09 06:30:00",
@@ -7920,59 +7985,6 @@
     ],
     "is_mock": false,
     "translation_model": "gemini-2.5-flash",
-    "source": "nagaranikkei"
-  },
-  {
-    "japanese_title": "9月14日（月）OpenAI 26年内は上場せず、中部電力 社長に安井取締役",
-    "english_translation": "September 14 (Monday) OpenAI will not go public by the end of 2026; Director Yasui to become President of Chubu Electric Power",
-    "published_at": "2026-09-14 06:30:00",
-    "audio_url": "https://traffic.megaphone.fm/NRBC2545323101.mp3",
-    "chunks": [
-      {
-        "japanese": "9月14日（月）",
-        "romaji": "kugatsu jūyokka (getsu)",
-        "meaning": "September 14th (Monday)",
-        "kana": ""
-      },
-      {
-        "japanese": "OpenAI",
-        "romaji": "OpenAI",
-        "meaning": "OpenAI",
-        "kana": ""
-      },
-      {
-        "japanese": "26年内は",
-        "romaji": "nijūroku nennai wa",
-        "meaning": "within 2026 (as a topic)",
-        "kana": ""
-      },
-      {
-        "japanese": "上場せず",
-        "romaji": "jōjō sezu",
-        "meaning": "not going public / not listing on the stock market",
-        "kana": ""
-      },
-      {
-        "japanese": "中部電力",
-        "romaji": "chūbu denryoku",
-        "meaning": "Chubu Electric Power",
-        "kana": ""
-      },
-      {
-        "japanese": "社長に",
-        "romaji": "shachō ni",
-        "meaning": "to (the position of) president",
-        "kana": ""
-      },
-      {
-        "japanese": "安井取締役",
-        "romaji": "yasui torishimariyaku",
-        "meaning": "Director Yasui",
-        "kana": ""
-      }
-    ],
-    "is_mock": false,
-    "translation_model": "gemini-3.5-flash",
     "source": "nagaranikkei"
   }
 ]
