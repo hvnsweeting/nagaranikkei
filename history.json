@@ -1,5 +1,100 @@
 [
   {
+    "japanese_title": "12月11日（金）日銀12月利上げ1.5%へ 27年も引き上げ継続、就活内定は10月→7月に 政府新指針",
+    "english_translation": "Friday, Dec 11: Bank of Japan targets 1.5% rate hike in December with increases continuing through 2027; Government's new guidelines move job hunting offers from October to July.",
+    "published_at": "2026-12-11 06:30:00",
+    "audio_url": "https://traffic.megaphone.fm/NRBC1220931381.mp3",
+    "chunks": [
+      {
+        "japanese": "12月11日（金）",
+        "romaji": "juunigatsu juuichinichi (kin)",
+        "meaning": "Friday, December 11",
+        "kana": "じゅうにがつじゅういちにち（きん）"
+      },
+      {
+        "japanese": "日銀",
+        "romaji": "nichigin",
+        "meaning": "Bank of Japan (BOJ)",
+        "kana": "にちぎん"
+      },
+      {
+        "japanese": "12月",
+        "romaji": "juunigatsu",
+        "meaning": "December",
+        "kana": "じゅうにがつ"
+      },
+      {
+        "japanese": "利上げ",
+        "romaji": "riage",
+        "meaning": "interest rate hike",
+        "kana": "りあげ"
+      },
+      {
+        "japanese": "1.5%へ",
+        "romaji": "itten go paasento he",
+        "meaning": "towards / to 1.5%",
+        "kana": "いってんごパーセントへ"
+      },
+      {
+        "japanese": "27年も",
+        "romaji": "nijuunananen mo",
+        "meaning": "even in 2027",
+        "kana": "にじゅうななねんも"
+      },
+      {
+        "japanese": "引き上げ",
+        "romaji": "hikiage",
+        "meaning": "rate increase / hike",
+        "kana": "ひきあげ"
+      },
+      {
+        "japanese": "継続",
+        "romaji": "keizoku",
+        "meaning": "continuation",
+        "kana": "けいぞく"
+      },
+      {
+        "japanese": "就活",
+        "romaji": "shuukatsu",
+        "meaning": "job hunting",
+        "kana": "しゅうかつ"
+      },
+      {
+        "japanese": "内定",
+        "romaji": "naitei",
+        "meaning": "job offer / tentative decision",
+        "kana": "ないてい"
+      },
+      {
+        "japanese": "は",
+        "romaji": "wa",
+        "meaning": "topic marker particle",
+        "kana": "は"
+      },
+      {
+        "japanese": "10月→7月に",
+        "romaji": "juugatsu kara shichigatsu ni",
+        "meaning": "from October to July",
+        "kana": "じゅうがつからしちがつに"
+      },
+      {
+        "japanese": "政府",
+        "romaji": "seifu",
+        "meaning": "government",
+        "kana": "せいふ"
+      },
+      {
+        "japanese": "新指針",
+        "romaji": "shinshishin",
+        "meaning": "new guidelines",
+        "kana": "しんししん"
+      }
+    ],
+    "is_mock": false,
+    "translation_model": "gemini-3.5-flash",
+    "source": "nagaranikkei"
+  },
+  {
     "japanese_title": "12月10日（木）世界で空港システム障害 サイバー攻撃は否定、日本の水力発電 テック資金で改修",
     "english_translation": "December 10 (Thu): Worldwide airport system outages, cyberattacks ruled out; Japan's hydroelectric power upgraded with tech funding",
     "published_at": "2026-12-10 06:30:00",
@@ -7878,113 +7973,6 @@
     ],
     "is_mock": false,
     "translation_model": "gemini-3.5-flash",
-    "source": "nagaranikkei"
-  },
-  {
-    "japanese_title": "9月15日（火）中部電力 林社長と勝野会長が辞任発表、楽天の携帯投資 ドコモの4割どまり",
-    "english_translation": "September 15th (Tuesday): Chubu Electric Power's President Hayashi and Chairman Katsuno announce their resignations; Rakuten's mobile investment only reaches 40% of Docomo's.",
-    "published_at": "2026-09-15 06:40:00",
-    "audio_url": "https://traffic.megaphone.fm/NRBC6411990599.mp3",
-    "chunks": [
-      {
-        "japanese": "9月15日",
-        "romaji": "Kugatsu jūgonichi",
-        "meaning": "September 15th",
-        "kana": ""
-      },
-      {
-        "japanese": "（火）",
-        "romaji": "(Ka)",
-        "meaning": "(Tuesday)",
-        "kana": ""
-      },
-      {
-        "japanese": "中部電力",
-        "romaji": "Chūbu Denryoku",
-        "meaning": "Chubu Electric Power",
-        "kana": ""
-      },
-      {
-        "japanese": "林社長",
-        "romaji": "Hayashi shachō",
-        "meaning": "President Hayashi",
-        "kana": ""
-      },
-      {
-        "japanese": "と",
-        "romaji": "to",
-        "meaning": "and",
-        "kana": ""
-      },
-      {
-        "japanese": "勝野会長",
-        "romaji": "Katsuno kaichō",
-        "meaning": "Chairman Katsuno",
-        "kana": ""
-      },
-      {
-        "japanese": "が",
-        "romaji": "ga",
-        "meaning": "(subject particle)",
-        "kana": ""
-      },
-      {
-        "japanese": "辞任発表",
-        "romaji": "Jinin happyō",
-        "meaning": "announce resignation",
-        "kana": ""
-      },
-      {
-        "japanese": "、",
-        "romaji": ",",
-        "meaning": ",",
-        "kana": ""
-      },
-      {
-        "japanese": "楽天",
-        "romaji": "Rakuten",
-        "meaning": "Rakuten (company name)",
-        "kana": ""
-      },
-      {
-        "japanese": "の",
-        "romaji": "no",
-        "meaning": "'s / of",
-        "kana": ""
-      },
-      {
-        "japanese": "携帯投資",
-        "romaji": "Keitai tōshi",
-        "meaning": "mobile investment",
-        "kana": ""
-      },
-      {
-        "japanese": "ドコモ",
-        "romaji": "Dokomo",
-        "meaning": "Docomo (company name)",
-        "kana": ""
-      },
-      {
-        "japanese": "の",
-        "romaji": "no",
-        "meaning": "'s / of",
-        "kana": ""
-      },
-      {
-        "japanese": "4割",
-        "romaji": "Yon-wari",
-        "meaning": "40%",
-        "kana": ""
-      },
-      {
-        "japanese": "どまり",
-        "romaji": "domari",
-        "meaning": "only reaching / limited to",
-        "kana": ""
-      }
-    ],
-    "is_mock": false,
-    "translation_model": "gemini-2.5-flash",
     "source": "nagaranikkei"
   }
 ]
