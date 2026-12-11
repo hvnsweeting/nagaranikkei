@@ -1,5 +1,46 @@
 [
   {
+    "japanese_title": "#1628「ちょっとやる気がない…」",
+    "english_translation": "#1628 \"I'm a little lacking in motivation...\"",
+    "published_at": "2026-12-11 18:09:28",
+    "audio_url": "https://nihongoconteppei.com/2026/12/11/1628%e3%80%8c%e3%81%a1%e3%82%87%e3%81%a3%e3%81%a8%e3%82%84%e3%82%8b%e6%b0%97%e3%81%8c%e3%81%aa%e3%81%84-%e3%80%8d/",
+    "chunks": [
+      {
+        "japanese": "#1628",
+        "romaji": "dai 1628 kai",
+        "meaning": "Number 1628",
+        "kana": "#1628"
+      },
+      {
+        "japanese": "ちょっと",
+        "romaji": "chotto",
+        "meaning": "a little / a bit",
+        "kana": "ちょっと"
+      },
+      {
+        "japanese": "やる気",
+        "romaji": "yaruki",
+        "meaning": "motivation / willingness to do something",
+        "kana": "やるき"
+      },
+      {
+        "japanese": "が",
+        "romaji": "ga",
+        "meaning": "subject marker",
+        "kana": "が"
+      },
+      {
+        "japanese": "ない",
+        "romaji": "nai",
+        "meaning": "there is no / do not have",
+        "kana": "ない"
+      }
+    ],
+    "is_mock": false,
+    "translation_model": "gemini-2.5-flash",
+    "source": "teppei"
+  },
+  {
     "japanese_title": "12月11日（金）日銀12月利上げ1.5%へ 27年も引き上げ継続、就活内定は10月→7月に 政府新指針",
     "english_translation": "Friday, Dec 11: Bank of Japan targets 1.5% rate hike in December with increases continuing through 2027; Government's new guidelines move job hunting offers from October to July.",
     "published_at": "2026-12-11 06:30:00",
