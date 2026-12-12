@@ -1,5 +1,76 @@
 [
   {
+    "japanese_title": "12月12日（土）JTと米たばこ大手 英インペリアルに買収提案、楽天証券 情報漏洩で被害顧客に2000円",
+    "english_translation": "Saturday, December 12: JT and US Tobacco Giant Submit Buyout Proposal to UK's Imperial; Rakuten Securities [Compensates] Affected Customers with 2,000 Yen Over Data Leak",
+    "published_at": "2026-12-12 07:50:00",
+    "audio_url": "https://traffic.megaphone.fm/NRBC1613521812.mp3",
+    "chunks": [
+      {
+        "japanese": "12月12日（土）",
+        "romaji": "juunigatsu juuninichi (do)",
+        "meaning": "Saturday, December 12",
+        "kana": "じゅうにがつじゅうににち（ど）"
+      },
+      {
+        "japanese": "JT",
+        "romaji": "Jeitī",
+        "meaning": "JT (Japan Tobacco)",
+        "kana": "ジェイティー"
+      },
+      {
+        "japanese": "と",
+        "romaji": "to",
+        "meaning": "and",
+        "kana": "と"
+      },
+      {
+        "japanese": "米たばこ大手",
+        "romaji": "bei tabako oote",
+        "meaning": "US tobacco giant",
+        "kana": "べいたばこおおて"
+      },
+      {
+        "japanese": "英インペリアルに",
+        "romaji": "ei inperiaru ni",
+        "meaning": "to UK's Imperial (Tobacco)",
+        "kana": "えいインペリアルに"
+      },
+      {
+        "japanese": "買収提案",
+        "romaji": "baishuu teian",
+        "meaning": "buyout proposal / acquisition offer",
+        "kana": "ばいしゅうていあん"
+      },
+      {
+        "japanese": "楽天証券",
+        "romaji": "rakuten shouken",
+        "meaning": "Rakuten Securities",
+        "kana": "らくてんしょうけん"
+      },
+      {
+        "japanese": "情報漏洩で",
+        "romaji": "jouhou rouei de",
+        "meaning": "due to information leak",
+        "kana": "じょうほうろうえいで"
+      },
+      {
+        "japanese": "被害顧客に",
+        "romaji": "higai kokyaku ni",
+        "meaning": "to affected customers",
+        "kana": "ひがいこきゃくに"
+      },
+      {
+        "japanese": "2000円",
+        "romaji": "nisen-en",
+        "meaning": "2,000 yen",
+        "kana": "にせんえん"
+      }
+    ],
+    "is_mock": false,
+    "translation_model": "gemini-3.5-flash",
+    "source": "nagaranikkei"
+  },
+  {
     "japanese_title": "#1628「ちょっとやる気がない…」",
     "english_translation": "#1628 \"I'm a little lacking in motivation...\"",
     "published_at": "2026-12-11 18:09:28",
@@ -7932,83 +8003,6 @@
         "japanese": "無断提供",
         "romaji": "mudan teikyō",
         "meaning": "unauthorized provision / providing without permission",
-        "kana": ""
-      }
-    ],
-    "is_mock": false,
-    "translation_model": "gemini-3.5-flash",
-    "source": "nagaranikkei"
-  },
-  {
-    "japanese_title": "9月16日（水）食品消費税2年限り1% 中低所得者は先行給付、長期金利が世界で急上昇",
-    "english_translation": "September 16th (Wednesday): Food consumption tax 1% limited to two years, advance payouts for low- and middle-income earners, long-term interest rates surging globally",
-    "published_at": "2026-09-16 06:30:00",
-    "audio_url": "https://traffic.megaphone.fm/NRBC6044578489.mp3",
-    "chunks": [
-      {
-        "japanese": "9月16日（水）",
-        "romaji": "kugatsu jūrokunichi (sui)",
-        "meaning": "September 16th (Wednesday)",
-        "kana": ""
-      },
-      {
-        "japanese": "食品消費税",
-        "romaji": "shokuhin shōhizei",
-        "meaning": "food consumption tax",
-        "kana": ""
-      },
-      {
-        "japanese": "2年限り",
-        "romaji": "ninen kagiri",
-        "meaning": "limited to two years",
-        "kana": ""
-      },
-      {
-        "japanese": "1%",
-        "romaji": "ippāsento",
-        "meaning": "1%",
-        "kana": ""
-      },
-      {
-        "japanese": "中低所得者",
-        "romaji": "chūteishotokusha",
-        "meaning": "low- and middle-income earners",
-        "kana": ""
-      },
-      {
-        "japanese": "は",
-        "romaji": "wa",
-        "meaning": "topic marker",
-        "kana": ""
-      },
-      {
-        "japanese": "先行給付",
-        "romaji": "senkō kyūfu",
-        "meaning": "advance payouts / prior benefits",
-        "kana": ""
-      },
-      {
-        "japanese": "長期金利",
-        "romaji": "chōki kinri",
-        "meaning": "long-term interest rates",
-        "kana": ""
-      },
-      {
-        "japanese": "が",
-        "romaji": "ga",
-        "meaning": "subject marker",
-        "kana": ""
-      },
-      {
-        "japanese": "世界で",
-        "romaji": "sekai de",
-        "meaning": "globally / in the world",
-        "kana": ""
-      },
-      {
-        "japanese": "急上昇",
-        "romaji": "kyūjōshō",
-        "meaning": "rapid rise / surging",
         "kana": ""
       }
     ],
