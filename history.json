@@ -1,5 +1,135 @@
 [
   {
+    "japanese_title": "#1629「好奇心（こうきしん）について！」",
+    "english_translation": "#1629 \"About Curiosity!\"",
+    "published_at": "2026-12-13 10:20:19",
+    "audio_url": "https://nihongoconteppei.com/2026/12/13/1629%e3%80%8c%e5%a5%bd%e5%a5%87%e5%bf%83%ef%bc%88%e3%81%93%e3%81%86%e3%81%8d%e3%81%97%e3%82%93%ef%bc%89%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6%ef%bc%81%e3%80%8d/",
+    "chunks": [
+      {
+        "japanese": "#1629",
+        "romaji": "dai-sen-roppyaku-nijū-kyū",
+        "meaning": "Episode 1629",
+        "kana": "だいいちななひゃくにじゅうきゅう"
+      },
+      {
+        "japanese": "「",
+        "romaji": "",
+        "meaning": "“",
+        "kana": ""
+      },
+      {
+        "japanese": "好奇心",
+        "romaji": "kōkishin",
+        "meaning": "curiosity",
+        "kana": "こうきしん"
+      },
+      {
+        "japanese": "について",
+        "romaji": "ni tsuite",
+        "meaning": "about",
+        "kana": "について"
+      },
+      {
+        "japanese": "！」",
+        "romaji": "",
+        "meaning": "!”",
+        "kana": ""
+      }
+    ],
+    "is_mock": false,
+    "translation_model": "gemini-2.5-flash",
+    "source": "teppei"
+  },
+  {
+    "japanese_title": "12月13日（日）永守重信氏らに4400億円請求、セブン コンビニ初の在留外国人向け食品",
+    "english_translation": "December 13 (Sun): 440 billion yen claimed against Shigenobu Nagamori and others; 7-Eleven introduces first convenience store food aimed at foreign residents",
+    "published_at": "2026-12-13 07:50:00",
+    "audio_url": "https://traffic.megaphone.fm/NRBC6463385009.mp3",
+    "chunks": [
+      {
+        "japanese": "12月13日",
+        "romaji": "jūnigatsu jūsannichi",
+        "meaning": "December 13th",
+        "kana": "じゅうにがつじゅうさんにち"
+      },
+      {
+        "japanese": "（日）",
+        "romaji": "nichi",
+        "meaning": "Sunday",
+        "kana": "にち"
+      },
+      {
+        "japanese": "永守重信",
+        "romaji": "nagamori shigenobu",
+        "meaning": "Shigenobu Nagamori (founder of Nidec)",
+        "kana": "ながもりしげのぶ"
+      },
+      {
+        "japanese": "氏ら",
+        "romaji": "shira",
+        "meaning": "Mr. [Nagamori] and others",
+        "kana": "しら"
+      },
+      {
+        "japanese": "に",
+        "romaji": "ni",
+        "meaning": "to / against",
+        "kana": "に"
+      },
+      {
+        "japanese": "4400億円",
+        "romaji": "yonsen yonhyaku oku en",
+        "meaning": "440 billion yen",
+        "kana": "よんせんよんひゃくおくえん"
+      },
+      {
+        "japanese": "請求",
+        "romaji": "seikyū",
+        "meaning": "claim / demand",
+        "kana": "せいきゅう"
+      },
+      {
+        "japanese": "セブン",
+        "romaji": "sebun",
+        "meaning": "7-Eleven",
+        "kana": "せぶん"
+      },
+      {
+        "japanese": "コンビニ",
+        "romaji": "konbini",
+        "meaning": "convenience store",
+        "kana": "こんびに"
+      },
+      {
+        "japanese": "初の",
+        "romaji": "hatsu no",
+        "meaning": "first",
+        "kana": "はつの"
+      },
+      {
+        "japanese": "在留外国人",
+        "romaji": "zairyū gaikokujin",
+        "meaning": "foreign residents",
+        "kana": "ざいりゅうがいこくじん"
+      },
+      {
+        "japanese": "向け",
+        "romaji": "muke",
+        "meaning": "aimed at / targeted for",
+        "kana": "むけ"
+      },
+      {
+        "japanese": "食品",
+        "romaji": "shokuhin",
+        "meaning": "food products",
+        "kana": "しょくひん"
+      }
+    ],
+    "is_mock": false,
+    "translation_model": "gemini-flash-latest",
+    "source": "nagaranikkei"
+  },
+  {
     "japanese_title": "12月12日（土）JTと米たばこ大手 英インペリアルに買収提案、楽天証券 情報漏洩で被害顧客に2000円",
     "english_translation": "Saturday, December 12: JT and US Tobacco Giant Submit Buyout Proposal to UK's Imperial; Rakuten Securities [Compensates] Affected Customers with 2,000 Yen Over Data Leak",
     "published_at": "2026-12-12 07:50:00",
@@ -7931,83 +8061,6 @@
     ],
     "is_mock": false,
     "translation_model": "gemini-2.5-flash",
-    "source": "nagaranikkei"
-  },
-  {
-    "japanese_title": "9月17日（木）三菱UFJ銀行が防衛産業に融資 慎重姿勢を転換 、ドコモ 延べ34万人分の顧客情報をAmazon日本法人に無断提供",
-    "english_translation": "September 17th (Thursday) MUFG Bank finances the defense industry, shifting its cautious stance; Docomo provides customer information of a total of 340,000 people to Amazon's Japanese subsidiary without permission.",
-    "published_at": "2026-09-17 06:30:00",
-    "audio_url": "https://traffic.megaphone.fm/NRBC9120007612.mp3",
-    "chunks": [
-      {
-        "japanese": "9月17日（木）",
-        "romaji": "kugatsu jūnananichi (mokuyōbi)",
-        "meaning": "September 17th (Thursday)",
-        "kana": ""
-      },
-      {
-        "japanese": "三菱UFJ銀行が",
-        "romaji": "mitsubishi yūefujei ginkō ga",
-        "meaning": "MUFG Bank (Mitsubishi UFJ Bank) [subject marker]",
-        "kana": ""
-      },
-      {
-        "japanese": "防衛産業に",
-        "romaji": "bōei sangyō ni",
-        "meaning": "to the defense industry",
-        "kana": ""
-      },
-      {
-        "japanese": "融資",
-        "romaji": "yūshi",
-        "meaning": "financing / loaning",
-        "kana": ""
-      },
-      {
-        "japanese": "慎重姿勢を",
-        "romaji": "shinchō shisei o",
-        "meaning": "cautious stance [object marker]",
-        "kana": ""
-      },
-      {
-        "japanese": "転換",
-        "romaji": "tenkan",
-        "meaning": "shifting / changing / turnaround",
-        "kana": ""
-      },
-      {
-        "japanese": "ドコモ",
-        "romaji": "dokomo",
-        "meaning": "Docomo (Japanese telecommunications company)",
-        "kana": ""
-      },
-      {
-        "japanese": "延べ34万人分の",
-        "romaji": "nobe sanjūyonman-nin bun no",
-        "meaning": "a total of 340,000 people's worth of",
-        "kana": ""
-      },
-      {
-        "japanese": "顧客情報を",
-        "romaji": "kokyaku jōhō o",
-        "meaning": "customer information [object marker]",
-        "kana": ""
-      },
-      {
-        "japanese": "Amazon日本法人に",
-        "romaji": "amajon nihon hōjin ni",
-        "meaning": "to Amazon's Japanese corporate entity / subsidiary",
-        "kana": ""
-      },
-      {
-        "japanese": "無断提供",
-        "romaji": "mudan teikyō",
-        "meaning": "unauthorized provision / providing without permission",
-        "kana": ""
-      }
-    ],
-    "is_mock": false,
-    "translation_model": "gemini-3.5-flash",
     "source": "nagaranikkei"
   }
 ]
