@@ -1,5 +1,70 @@
 [
   {
+    "japanese_title": "12月14日（月）首相 トランプ氏に安保強化を説明へ、 EV補助金 27年1月登録車から再開で調整",
+    "english_translation": "Monday, December 14: Prime Minister set to explain security strengthening to Mr. Trump; arrangements being made to resume EV subsidies starting with vehicles registered in January 2027.",
+    "published_at": "2026-12-14 06:30:00",
+    "audio_url": "https://traffic.megaphone.fm/NRBC4454632780.mp3",
+    "chunks": [
+      {
+        "japanese": "12月14日（月）",
+        "romaji": "jūnigatsu jūyokka (getsu)",
+        "meaning": "December 14 (Mon)",
+        "kana": "じゅうにがつじゅうよっか（げつ）"
+      },
+      {
+        "japanese": "首相",
+        "romaji": "shushō",
+        "meaning": "Prime Minister",
+        "kana": "しゅしょう"
+      },
+      {
+        "japanese": "トランプ氏に",
+        "romaji": "toranpu-shi ni",
+        "meaning": "to Mr. Trump",
+        "kana": "とらんぷしに"
+      },
+      {
+        "japanese": "安保強化を",
+        "romaji": "anpo kyōka o",
+        "meaning": "strengthening security [direct object]",
+        "kana": "あんぽきょうかを"
+      },
+      {
+        "japanese": "説明へ",
+        "romaji": "setsumei e",
+        "meaning": "heading to explain / set to explain",
+        "kana": "せつめいへ"
+      },
+      {
+        "japanese": "EV補助金",
+        "romaji": "ībī hojokin",
+        "meaning": "EV (Electric Vehicle) subsidy",
+        "kana": "いーびーほじょきん"
+      },
+      {
+        "japanese": "27年1月",
+        "romaji": "nijūnana-nen ichi-gatsu",
+        "meaning": "January 2027 (Year 27)",
+        "kana": "にじゅうななねんいちがつ"
+      },
+      {
+        "japanese": "登録車から",
+        "romaji": "tōrokusha kara",
+        "meaning": "starting from registered vehicles",
+        "kana": "とうろくしゃから"
+      },
+      {
+        "japanese": "再開で調整",
+        "romaji": "saikai de chōsei",
+        "meaning": "coordinating/adjusting towards resumption",
+        "kana": "さいかいでちょうせい"
+      }
+    ],
+    "is_mock": false,
+    "translation_model": "gemini-3.5-flash",
+    "source": "nagaranikkei"
+  },
+  {
     "japanese_title": "#1629「好奇心（こうきしん）について！」",
     "english_translation": "#1629 \"About Curiosity!\"",
     "published_at": "2026-12-13 10:20:19",
@@ -7996,71 +8061,6 @@
     ],
     "is_mock": false,
     "translation_model": "gemini-3.5-flash",
-    "source": "nagaranikkei"
-  },
-  {
-    "japanese_title": "9月18日（金）首相「積極財政を継続」 片山・城内氏留任、対米投資 次は半導体工場で協議",
-    "english_translation": "September 18th (Friday): Prime Minister: 'Continue proactive fiscal policy.' Katayama and Jonai retained. US investment: next discussions will be on semiconductor factories.",
-    "published_at": "2026-09-18 06:30:00",
-    "audio_url": "https://traffic.megaphone.fm/NRBC5966127881.mp3",
-    "chunks": [
-      {
-        "japanese": "9月18日（金）",
-        "romaji": "kugatsu jūhachinichi (kin)",
-        "meaning": "September 18th (Friday)",
-        "kana": ""
-      },
-      {
-        "japanese": "首相",
-        "romaji": "shushō",
-        "meaning": "Prime Minister",
-        "kana": ""
-      },
-      {
-        "japanese": "「積極財政を継続」",
-        "romaji": "“sekkyoku zaisei o keizoku”",
-        "meaning": "“Continue proactive fiscal policy”",
-        "kana": ""
-      },
-      {
-        "japanese": "片山・城内氏",
-        "romaji": "Katayama・Jōnai shi",
-        "meaning": "Mr./Ms. Katayama and Jōnai",
-        "kana": ""
-      },
-      {
-        "japanese": "留任",
-        "romaji": "ryūnin",
-        "meaning": "retained in office / reappointed",
-        "kana": ""
-      },
-      {
-        "japanese": "対米投資",
-        "romaji": "tai-bei tōshi",
-        "meaning": "investment in the US",
-        "kana": ""
-      },
-      {
-        "japanese": "次は",
-        "romaji": "tsugi wa",
-        "meaning": "Next is",
-        "kana": ""
-      },
-      {
-        "japanese": "半導体工場で",
-        "romaji": "handōtai kōjō de",
-        "meaning": "at semiconductor factories",
-        "kana": ""
-      },
-      {
-        "japanese": "協議",
-        "romaji": "kyōgi",
-        "meaning": "discussions / negotiations",
-        "kana": ""
-      }
-    ],
-    "is_mock": false,
-    "translation_model": "gemini-2.5-flash",
     "source": "nagaranikkei"
   }
 ]
