@@ -1,5 +1,141 @@
 [
   {
+    "japanese_title": "#1630「うまいラーメンを食べてきた！」",
+    "english_translation": "#1630 \"I went and ate some delicious ramen!\"",
+    "published_at": "2026-12-15 07:40:20",
+    "audio_url": "https://nihongoconteppei.com/2026/12/15/1630%e3%80%8c%e3%81%86%e3%81%be%e3%81%84%e3%83%a9%e3%83%bc%e3%83%a1%e3%83%b3%e3%82%92%e9%a3%9f%e3%81%b9%e3%81%a6%e3%81%8d%e3%81%9f%ef%bc%81%e3%80%8d/",
+    "chunks": [
+      {
+        "japanese": "#1630",
+        "romaji": "nanbā senroppyakusanjū",
+        "meaning": "Episode 1630",
+        "kana": "ナンバーせんろっぴゃくさんじゅう"
+      },
+      {
+        "japanese": "うまい",
+        "romaji": "umai",
+        "meaning": "delicious / tasty",
+        "kana": "うまい"
+      },
+      {
+        "japanese": "ラーメン",
+        "romaji": "rāmen",
+        "meaning": "ramen",
+        "kana": "ラーメン"
+      },
+      {
+        "japanese": "を",
+        "romaji": "o",
+        "meaning": "direct object marker particle",
+        "kana": "を"
+      },
+      {
+        "japanese": "食べてきた",
+        "romaji": "tabete kita",
+        "meaning": "went and ate / came back after eating",
+        "kana": "たべてきた"
+      }
+    ],
+    "is_mock": false,
+    "translation_model": "gemini-3.5-flash",
+    "source": "teppei"
+  },
+  {
+    "japanese_title": "12月15日（火）消費税減税法が成立 2年限定で食品1%に、 楽天証券の情報漏洩 集団訴訟へ",
+    "english_translation": "Tuesday, December 15: Consumption Tax Reduction Bill Passed, Lowering Food Tax to 1% for 2 Years; Rakuten Securities Data Leak Heads to Class-Action Lawsuit",
+    "published_at": "2026-12-15 06:30:00",
+    "audio_url": "https://traffic.megaphone.fm/NRBC7329906166.mp3",
+    "chunks": [
+      {
+        "japanese": "12月15日",
+        "romaji": "jūnigatsu jūgonichi",
+        "meaning": "December 15th",
+        "kana": "じゅうにがつじゅうごにち"
+      },
+      {
+        "japanese": "（火）",
+        "romaji": "(ka)",
+        "meaning": "(Tuesday)",
+        "kana": "（か）"
+      },
+      {
+        "japanese": "消費税",
+        "romaji": "shōhizei",
+        "meaning": "consumption tax",
+        "kana": "しょうひぜい"
+      },
+      {
+        "japanese": "減税法",
+        "romaji": "genzeihō",
+        "meaning": "tax reduction law / bill",
+        "kana": "げんぜいほう"
+      },
+      {
+        "japanese": "が",
+        "romaji": "ga",
+        "meaning": "subject marker",
+        "kana": "が"
+      },
+      {
+        "japanese": "成立",
+        "romaji": "seiritsu",
+        "meaning": "passed / enacted",
+        "kana": "せいりつ"
+      },
+      {
+        "japanese": "2年限定で",
+        "romaji": "ninen gentei de",
+        "meaning": "limited to a 2-year period",
+        "kana": "にねんげんていで"
+      },
+      {
+        "japanese": "食品",
+        "romaji": "shokuhin",
+        "meaning": "food items / groceries",
+        "kana": "しょくひん"
+      },
+      {
+        "japanese": "1%に",
+        "romaji": "ippāsento ni",
+        "meaning": "to 1%",
+        "kana": "いっぱーせんとに"
+      },
+      {
+        "japanese": "楽天証券",
+        "romaji": "rakuten shōken",
+        "meaning": "Rakuten Securities",
+        "kana": "らくてんしょうけん"
+      },
+      {
+        "japanese": "の",
+        "romaji": "no",
+        "meaning": "possessive particle ('s / of)",
+        "kana": "の"
+      },
+      {
+        "japanese": "情報漏洩",
+        "romaji": "jōhō rōei",
+        "meaning": "information leak / data breach",
+        "kana": "じょうほうろうえい"
+      },
+      {
+        "japanese": "集団訴訟",
+        "romaji": "shūdan soshō",
+        "meaning": "class-action lawsuit / collective litigation",
+        "kana": "しゅうだんそしょう"
+      },
+      {
+        "japanese": "へ",
+        "romaji": "e",
+        "meaning": "heading to / moving toward",
+        "kana": "へ"
+      }
+    ],
+    "is_mock": false,
+    "translation_model": "gemini-3.5-flash",
+    "source": "nagaranikkei"
+  },
+  {
     "japanese_title": "12月14日（月）首相 トランプ氏に安保強化を説明へ、 EV補助金 27年1月登録車から再開で調整",
     "english_translation": "Monday, December 14: Prime Minister set to explain security strengthening to Mr. Trump; arrangements being made to resume EV subsidies starting with vehicles registered in January 2027.",
     "published_at": "2026-12-14 06:30:00",
@@ -7997,65 +8133,6 @@
         "japanese": "3000円割れ",
         "romaji": "sanzen'en ware",
         "meaning": "falling below 3,000 yen",
-        "kana": ""
-      }
-    ],
-    "is_mock": false,
-    "translation_model": "gemini-3.5-flash",
-    "source": "nagaranikkei"
-  },
-  {
-    "japanese_title": "9月18日（金）ＡＩが人類を滅ぼす？競争と共存のゆくえ〜with NIKKEI",
-    "english_translation": "September 18th (Friday) Will AI destroy humanity? The future of competition and coexistence ~ with NIKKEI",
-    "published_at": "2026-09-18 19:00:00",
-    "audio_url": "https://traffic.megaphone.fm/NRBC7431563884.mp3",
-    "chunks": [
-      {
-        "japanese": "9月18日（金）",
-        "romaji": "kugatsu jūhachinichi (kin)",
-        "meaning": "September 18th (Friday)",
-        "kana": ""
-      },
-      {
-        "japanese": "ＡＩが",
-        "romaji": "ēai ga",
-        "meaning": "AI (subject marker)",
-        "kana": ""
-      },
-      {
-        "japanese": "人類を",
-        "romaji": "jinrui o",
-        "meaning": "humanity (object marker)",
-        "kana": ""
-      },
-      {
-        "japanese": "滅ぼす？",
-        "romaji": "horobosu?",
-        "meaning": "destroys? / will destroy?",
-        "kana": ""
-      },
-      {
-        "japanese": "競争と",
-        "romaji": "kyōsō to",
-        "meaning": "competition and",
-        "kana": ""
-      },
-      {
-        "japanese": "共存の",
-        "romaji": "kyōzon no",
-        "meaning": "of coexistence",
-        "kana": ""
-      },
-      {
-        "japanese": "ゆくえ",
-        "romaji": "yukue",
-        "meaning": "the future / outcome / whereabouts",
-        "kana": ""
-      },
-      {
-        "japanese": "〜with NIKKEI",
-        "romaji": "uizu nikkei",
-        "meaning": "~ with NIKKEI",
         "kana": ""
       }
     ],
