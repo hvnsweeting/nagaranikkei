@@ -1,5 +1,130 @@
 [
   {
+    "japanese_title": "12月16日（水）子どもSNS対策 ネットゲームも規制へ、G20サミット AI規制強化へ米に包囲網",
+    "english_translation": "December 16 (Wednesday) Children's SNS measures: Net games also heading toward regulation, G20 Summit heading toward strengthened AI regulations, a net closing in on the US",
+    "published_at": "2026-12-16 06:30:00",
+    "audio_url": "https://traffic.megaphone.fm/NRBC5382113897.mp3",
+    "chunks": [
+      {
+        "japanese": "12月16日",
+        "romaji": "juunigatsu juurokunichi",
+        "meaning": "December 16th",
+        "kana": "じゅうにがつくじゅうろくにち"
+      },
+      {
+        "japanese": "（水）",
+        "romaji": "suiyoubi",
+        "meaning": "(Wednesday)",
+        "kana": "すいようび"
+      },
+      {
+        "japanese": "子ども",
+        "romaji": "kodomo",
+        "meaning": "children",
+        "kana": "こども"
+      },
+      {
+        "japanese": "SNS",
+        "romaji": "esu enu esu",
+        "meaning": "SNS / social media",
+        "kana": "エスエヌエス"
+      },
+      {
+        "japanese": "対策",
+        "romaji": "taisaku",
+        "meaning": "countermeasures / policies",
+        "kana": "たいさく"
+      },
+      {
+        "japanese": "ネットゲーム",
+        "romaji": "netto ge-mu",
+        "meaning": "online games",
+        "kana": "ねっとげーむ"
+      },
+      {
+        "japanese": "も",
+        "romaji": "mo",
+        "meaning": "also",
+        "kana": "も"
+      },
+      {
+        "japanese": "規制",
+        "romaji": "kisei",
+        "meaning": "regulation",
+        "kana": "きせい"
+      },
+      {
+        "japanese": "へ",
+        "romaji": "he",
+        "meaning": "toward",
+        "kana": "へ"
+      },
+      {
+        "japanese": "、",
+        "romaji": "",
+        "meaning": "comma",
+        "kana": ""
+      },
+      {
+        "japanese": "G20",
+        "romaji": "gii touenti",
+        "meaning": "G20",
+        "kana": "ジートゥエンティ"
+      },
+      {
+        "japanese": "サミット",
+        "romaji": "samitto",
+        "meaning": "summit",
+        "kana": "さみっと"
+      },
+      {
+        "japanese": "AI",
+        "romaji": "e-ai",
+        "meaning": "AI",
+        "kana": "エーアイ"
+      },
+      {
+        "japanese": "規制",
+        "romaji": "kisei",
+        "meaning": "regulation",
+        "kana": "きせい"
+      },
+      {
+        "japanese": "強化",
+        "romaji": "kyouka",
+        "meaning": "strengthening",
+        "kana": "きょうか"
+      },
+      {
+        "japanese": "へ",
+        "romaji": "he",
+        "meaning": "toward",
+        "kana": "へ"
+      },
+      {
+        "japanese": "米",
+        "romaji": "bei",
+        "meaning": "US / America",
+        "kana": "べい"
+      },
+      {
+        "japanese": "に",
+        "romaji": "ni",
+        "meaning": "against / toward",
+        "kana": "に"
+      },
+      {
+        "japanese": "包囲網",
+        "romaji": "houimou",
+        "meaning": "encirclement network / net closing in",
+        "kana": "ほういもう"
+      }
+    ],
+    "is_mock": false,
+    "translation_model": "gemini-2.5-flash",
+    "source": "nagaranikkei"
+  },
+  {
     "japanese_title": "#1630「うまいラーメンを食べてきた！」",
     "english_translation": "#1630 \"I went and ate some delicious ramen!\"",
     "published_at": "2026-12-15 07:40:20",
@@ -8026,113 +8151,6 @@
         "japanese": "侵入",
         "romaji": "shinnyū",
         "meaning": "intrusion / infiltration",
-        "kana": ""
-      }
-    ],
-    "is_mock": false,
-    "translation_model": "gemini-3.5-flash",
-    "source": "nagaranikkei"
-  },
-  {
-    "japanese_title": "9月19日（土） 日銀の植田総裁 連続・大幅利上げの可能性「排除せず」、コメ店頭価格 2年ぶり5キロ3000円割れ",
-    "english_translation": "September 19 (Sat): BOJ Governor Ueda 'does not rule out' the possibility of consecutive and large-scale interest rate hikes; Retail rice prices fall below 3,000 yen per 5 kg for the first time in 2 years",
-    "published_at": "2026-09-19 07:50:00",
-    "audio_url": "https://traffic.megaphone.fm/NRBC3598544471.mp3",
-    "chunks": [
-      {
-        "japanese": "9月19日（土）",
-        "romaji": "kugatsu jūkyūnichi (doyōbi)",
-        "meaning": "September 19th (Saturday)",
-        "kana": ""
-      },
-      {
-        "japanese": "日銀",
-        "romaji": "nichigin",
-        "meaning": "Bank of Japan (BOJ)",
-        "kana": ""
-      },
-      {
-        "japanese": "の",
-        "romaji": "no",
-        "meaning": "of / 's (possessive particle)",
-        "kana": ""
-      },
-      {
-        "japanese": "植田総裁",
-        "romaji": "ueda sōsai",
-        "meaning": "Governor Ueda",
-        "kana": ""
-      },
-      {
-        "japanese": "連続",
-        "romaji": "renzoku",
-        "meaning": "consecutive / continuous",
-        "kana": ""
-      },
-      {
-        "japanese": "・",
-        "romaji": "and",
-        "meaning": "and / dot separator",
-        "kana": ""
-      },
-      {
-        "japanese": "大幅",
-        "romaji": "ōhaba",
-        "meaning": "large-scale / drastic",
-        "kana": ""
-      },
-      {
-        "japanese": "利上げ",
-        "romaji": "riage",
-        "meaning": "interest rate hike",
-        "kana": ""
-      },
-      {
-        "japanese": "の",
-        "romaji": "no",
-        "meaning": "of (possessive particle)",
-        "kana": ""
-      },
-      {
-        "japanese": "可能性",
-        "romaji": "kanōsei",
-        "meaning": "possibility",
-        "kana": ""
-      },
-      {
-        "japanese": "「排除せず」",
-        "romaji": "haijo sezu",
-        "meaning": "\"not ruling out\" / \"does not exclude\"",
-        "kana": ""
-      },
-      {
-        "japanese": "コメ",
-        "romaji": "kome",
-        "meaning": "rice",
-        "kana": ""
-      },
-      {
-        "japanese": "店頭価格",
-        "romaji": "tentō kakaku",
-        "meaning": "over-the-counter price / retail price",
-        "kana": ""
-      },
-      {
-        "japanese": "2年ぶり",
-        "romaji": "ninen buri",
-        "meaning": "for the first time in 2 years",
-        "kana": ""
-      },
-      {
-        "japanese": "5キロ",
-        "romaji": "gokiro",
-        "meaning": "5 kg (kilograms)",
-        "kana": ""
-      },
-      {
-        "japanese": "3000円割れ",
-        "romaji": "sanzen'en ware",
-        "meaning": "falling below 3,000 yen",
         "kana": ""
       }
     ],
