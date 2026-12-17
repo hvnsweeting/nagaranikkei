@@ -1,5 +1,142 @@
 [
   {
+    "japanese_title": "12月17日（木）株主提案の要件「議決権1%以上」に一本化 乱用を抑制、トランプ氏「台湾指導者の考え支持せず」 習氏に伝達",
+    "english_translation": "December 17th (Thursday) Shareholder proposal requirements unified to '1% or more voting rights' to curb abuse; Trump tells Xi 'does not support Taiwan leader's thoughts'",
+    "published_at": "2026-12-17 06:30:00",
+    "audio_url": "https://traffic.megaphone.fm/NRBC6393916263.mp3",
+    "chunks": [
+      {
+        "japanese": "12月17日",
+        "romaji": "jūnigatsu jūnananichi",
+        "meaning": "December 17th",
+        "kana": "じゅうにがつつうなぬか"
+      },
+      {
+        "japanese": "（木）",
+        "romaji": "mokuyōbi",
+        "meaning": "Thursday",
+        "kana": "もくようび"
+      },
+      {
+        "japanese": "株主提案",
+        "romaji": "kabunushi teian",
+        "meaning": "shareholder proposal",
+        "kana": "かぶぬしていあん"
+      },
+      {
+        "japanese": "の",
+        "romaji": "no",
+        "meaning": "of",
+        "kana": "の"
+      },
+      {
+        "japanese": "要件",
+        "romaji": "yōken",
+        "meaning": "requirement",
+        "kana": "ようけん"
+      },
+      {
+        "japanese": "「議決権1%以上」",
+        "romaji": "giketsuken ichi pāsento ijō",
+        "meaning": "\"1% or more voting rights\"",
+        "kana": "ぎけつけんいっぱーせんといじょう"
+      },
+      {
+        "japanese": "に",
+        "romaji": "ni",
+        "meaning": "to",
+        "kana": "に"
+      },
+      {
+        "japanese": "一本化",
+        "romaji": "ipponka",
+        "meaning": "unification / streamlining",
+        "kana": "いっぽんか"
+      },
+      {
+        "japanese": "乱用",
+        "romaji": "ranyō",
+        "meaning": "abuse",
+        "kana": "らんよう"
+      },
+      {
+        "japanese": "を",
+        "romaji": "wo",
+        "meaning": "object marker",
+        "kana": "を"
+      },
+      {
+        "japanese": "抑制",
+        "romaji": "yokusei",
+        "meaning": "curb / restraint",
+        "kana": "よくせい"
+      },
+      {
+        "japanese": "、",
+        "romaji": "",
+        "meaning": "comma",
+        "kana": ""
+      },
+      {
+        "japanese": "トランプ氏",
+        "romaji": "Torampu-shi",
+        "meaning": "Mr. Trump",
+        "kana": "とらんぷし"
+      },
+      {
+        "japanese": "「台湾指導者",
+        "romaji": "Taiwan shidōsha",
+        "meaning": "Taiwan leader",
+        "kana": "たいわんしどうしゃ"
+      },
+      {
+        "japanese": "の",
+        "romaji": "no",
+        "meaning": "'s",
+        "kana": "の"
+      },
+      {
+        "japanese": "考え",
+        "romaji": "kangae",
+        "meaning": "thought / idea",
+        "kana": "かんがえ"
+      },
+      {
+        "japanese": "支持",
+        "romaji": "shiji",
+        "meaning": "support",
+        "kana": "しじ"
+      },
+      {
+        "japanese": "せず」",
+        "romaji": "sezu",
+        "meaning": "not doing",
+        "kana": "せず"
+      },
+      {
+        "japanese": "習氏",
+        "romaji": "Shū-shi",
+        "meaning": "Mr. Xi",
+        "kana": "しゅうし"
+      },
+      {
+        "japanese": "に",
+        "romaji": "ni",
+        "meaning": "to",
+        "kana": "に"
+      },
+      {
+        "japanese": "伝達",
+        "romaji": "dentatsu",
+        "meaning": "conveyed / communicated",
+        "kana": "でんたつ"
+      }
+    ],
+    "is_mock": false,
+    "translation_model": "gemini-2.5-flash",
+    "source": "nagaranikkei"
+  },
+  {
     "japanese_title": "12月16日（水）子どもSNS対策 ネットゲームも規制へ、G20サミット AI規制強化へ米に包囲網",
     "english_translation": "December 16 (Wednesday) Children's SNS measures: Net games also heading toward regulation, G20 Summit heading toward strengthened AI regulations, a net closing in on the US",
     "published_at": "2026-12-16 06:30:00",
@@ -8103,59 +8240,6 @@
     ],
     "is_mock": false,
     "translation_model": "gemini-2.5-flash-lite",
-    "source": "nagaranikkei"
-  },
-  {
-    "japanese_title": "9月20日（日） 中国新興リープがスバル・三菱自超え、GoogleのAIも他社システムに侵入",
-    "english_translation": "September 20 (Sunday) - Emerging Chinese EV maker Leapmotor surpasses Subaru and Mitsubishi Motors; Google's AI also infiltrates other companies' systems",
-    "published_at": "2026-09-20 07:50:00",
-    "audio_url": "https://traffic.megaphone.fm/NRBC5549625088.mp3",
-    "chunks": [
-      {
-        "japanese": "9月20日（日）",
-        "romaji": "kugatsu hatsuka (nichiyōbi)",
-        "meaning": "September 20th (Sunday)",
-        "kana": ""
-      },
-      {
-        "japanese": "中国新興リープ",
-        "romaji": "chūgoku shinkō rīpu",
-        "meaning": "emerging Chinese EV maker Leapmotor",
-        "kana": ""
-      },
-      {
-        "japanese": "が",
-        "romaji": "ga",
-        "meaning": "subject marker particle",
-        "kana": ""
-      },
-      {
-        "japanese": "スバル・三菱自超え",
-        "romaji": "subaru mitsubishiji koe",
-        "meaning": "surpassing Subaru and Mitsubishi Motors (short for Mitsubishi Jidōsha)",
-        "kana": ""
-      },
-      {
-        "japanese": "GoogleのAIも",
-        "romaji": "gūguru no ēai mo",
-        "meaning": "Google's AI also",
-        "kana": ""
-      },
-      {
-        "japanese": "他社システムに",
-        "romaji": "tasha shisutemu ni",
-        "meaning": "into other companies' systems",
-        "kana": ""
-      },
-      {
-        "japanese": "侵入",
-        "romaji": "shinnyū",
-        "meaning": "intrusion / infiltration",
-        "kana": ""
-      }
-    ],
-    "is_mock": false,
-    "translation_model": "gemini-3.5-flash",
     "source": "nagaranikkei"
   }
 ]
