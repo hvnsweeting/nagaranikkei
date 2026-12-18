@@ -1,5 +1,159 @@
 [
   {
+    "japanese_title": "#1631「お腹がいっぱいだ〜！」",
+    "english_translation": "#1631 \"I'm full!\"",
+    "published_at": "2026-12-18 08:02:06",
+    "audio_url": "https://nihongoconteppei.com/2026/12/18/1631%e3%80%8c%e3%81%8a%e8%85%b9%e3%81%8c%e3%81%84%e3%81%a3%e3%81%b1%e3%81%84%e3%81%a0%e3%80%9c%ef%bc%81%e3%80%8d/",
+    "chunks": [
+      {
+        "japanese": "#1631",
+        "romaji": "nanabain ichi",
+        "meaning": "#1631",
+        "kana": "#1631"
+      },
+      {
+        "japanese": "お腹が",
+        "romaji": "onaka ga",
+        "meaning": "stomach (subject marker)",
+        "kana": "おなかがい"
+      },
+      {
+        "japanese": "いっぱいだ",
+        "romaji": "ippai da",
+        "meaning": "is full",
+        "kana": "いっぱいだ"
+      },
+      {
+        "japanese": "〜！",
+        "romaji": "~!",
+        "meaning": "!",
+        "kana": "〜！"
+      }
+    ],
+    "is_mock": false,
+    "translation_model": "gemini-2.5-flash",
+    "source": "teppei"
+  },
+  {
+    "japanese_title": "12月18日（金）特許権者の住所 28年から非開示に、東京都の法人事業税 地方に再配分30%→52%",
+    "english_translation": "December 18th (Friday) Patent holders' addresses to be non-disclosed starting from year 28 (Heisei 28), Tokyo's corporate enterprise tax local redistribution 30% -> 52%",
+    "published_at": "2026-12-18 06:30:00",
+    "audio_url": "https://traffic.megaphone.fm/NRBC8533725772.mp3",
+    "chunks": [
+      {
+        "japanese": "12月18日",
+        "romaji": "jūnigatsu jūhachinichi",
+        "meaning": "December 18th",
+        "kana": "じゅうにがつじゅうはちにち"
+      },
+      {
+        "japanese": "（金）",
+        "romaji": "kinyōbi",
+        "meaning": "(Friday)",
+        "kana": "きんようび"
+      },
+      {
+        "japanese": "特許権者",
+        "romaji": "tokkyokensha",
+        "meaning": "patent holder",
+        "kana": "とっきょけんしゃ"
+      },
+      {
+        "japanese": "の",
+        "romaji": "no",
+        "meaning": "of (possessive particle)",
+        "kana": "の"
+      },
+      {
+        "japanese": "住所",
+        "romaji": "jūsho",
+        "meaning": "address",
+        "kana": "じゅうしょ"
+      },
+      {
+        "japanese": "28年",
+        "romaji": "nijūhachinen",
+        "meaning": "year 28 (Heisei 28)",
+        "kana": "にじゅうはちねん"
+      },
+      {
+        "japanese": "から",
+        "romaji": "kara",
+        "meaning": "from",
+        "kana": "から"
+      },
+      {
+        "japanese": "非開示",
+        "romaji": "hikaiji",
+        "meaning": "non-disclosure",
+        "kana": "ひかいじ"
+      },
+      {
+        "japanese": "に",
+        "romaji": "ni",
+        "meaning": "to / becoming",
+        "kana": "に"
+      },
+      {
+        "japanese": "東京都",
+        "romaji": "Tōkyō-to",
+        "meaning": "Tokyo Metropolis",
+        "kana": "とうきょうと"
+      },
+      {
+        "japanese": "の",
+        "romaji": "no",
+        "meaning": "of (possessive particle)",
+        "kana": "の"
+      },
+      {
+        "japanese": "法人事業税",
+        "romaji": "hōjin jigyōzei",
+        "meaning": "corporate enterprise tax",
+        "kana": "ほうじんじぎょうぜい"
+      },
+      {
+        "japanese": "地方",
+        "romaji": "chihō",
+        "meaning": "regions / local areas",
+        "kana": "ちほう"
+      },
+      {
+        "japanese": "に",
+        "romaji": "ni",
+        "meaning": "to",
+        "kana": "に"
+      },
+      {
+        "japanese": "再配分",
+        "romaji": "saihaibun",
+        "meaning": "redistribution",
+        "kana": "さいはいぶん"
+      },
+      {
+        "japanese": "30%",
+        "romaji": "sanjū pāsento",
+        "meaning": "30%",
+        "kana": "さんじゅうぱーせんと"
+      },
+      {
+        "japanese": "→",
+        "romaji": "kara",
+        "meaning": "to",
+        "kana": "から"
+      },
+      {
+        "japanese": "52%",
+        "romaji": "gojūni pāsento",
+        "meaning": "52%",
+        "kana": "ごじゅうにぱーせんと"
+      }
+    ],
+    "is_mock": false,
+    "translation_model": "gemini-2.5-flash",
+    "source": "nagaranikkei"
+  },
+  {
     "japanese_title": "12月17日（木）株主提案の要件「議決権1%以上」に一本化 乱用を抑制、トランプ氏「台湾指導者の考え支持せず」 習氏に伝達",
     "english_translation": "December 17th (Thursday) Shareholder proposal requirements unified to '1% or more voting rights' to curb abuse; Trump tells Xi 'does not support Taiwan leader's thoughts'",
     "published_at": "2026-12-17 06:30:00",
@@ -8151,95 +8305,6 @@
     ],
     "is_mock": false,
     "translation_model": "gemini-2.5-flash",
-    "source": "nagaranikkei"
-  },
-  {
-    "japanese_title": "9月21日（月）築古物件リノベーションに優遇融資、親子上場に狭まる包囲網 上場子会社139社",
-    "english_translation": "September 21 (Mon) Preferential financing for renovated old properties, tightening net on parent-subsidiary listings: 139 listed subsidiary companies",
-    "published_at": "2026-09-21 06:30:00",
-    "audio_url": "https://traffic.megaphone.fm/NRBC4972857602.mp3",
-    "chunks": [
-      {
-        "japanese": "9月21日",
-        "romaji": " Kugatsu nijūichi nichi",
-        "meaning": "September 21st",
-        "kana": ""
-      },
-      {
-        "japanese": "（月）",
-        "romaji": " (Getsu)",
-        "meaning": "(Monday)",
-        "kana": ""
-      },
-      {
-        "japanese": "築古物件",
-        "romaji": " chiku furu bukken",
-        "meaning": "Old properties (buildings)",
-        "kana": ""
-      },
-      {
-        "japanese": "リノベーション",
-        "romaji": " rinobēshon",
-        "meaning": "Renovation",
-        "kana": ""
-      },
-      {
-        "japanese": "に",
-        "romaji": " ni",
-        "meaning": "for/on/to (particle)",
-        "kana": ""
-      },
-      {
-        "japanese": "優遇融資",
-        "romaji": " yūgū yūshi",
-        "meaning": "Preferential financing/loan",
-        "kana": ""
-      },
-      {
-        "japanese": "、",
-        "romaji": ",",
-        "meaning": ",",
-        "kana": ""
-      },
-      {
-        "japanese": "親子上場",
-        "romaji": " oyako jōjō",
-        "meaning": "Parent-subsidiary listing",
-        "kana": ""
-      },
-      {
-        "japanese": "に",
-        "romaji": " ni",
-        "meaning": "on/for (particle)",
-        "kana": ""
-      },
-      {
-        "japanese": "狭まる",
-        "romaji": " semaru",
-        "meaning": "to narrow/tighten",
-        "kana": ""
-      },
-      {
-        "japanese": "包囲網",
-        "romaji": " hōimō",
-        "meaning": "Encirclement net/blockade",
-        "kana": ""
-      },
-      {
-        "japanese": "上場子会社",
-        "romaji": " jōjō kogaisha",
-        "meaning": "Listed subsidiary companies",
-        "kana": ""
-      },
-      {
-        "japanese": "139社",
-        "romaji": " hyaku sanjū kyū sha",
-        "meaning": "139 companies",
-        "kana": ""
-      }
-    ],
-    "is_mock": false,
-    "translation_model": "gemini-2.5-flash-lite",
     "source": "nagaranikkei"
   }
 ]
