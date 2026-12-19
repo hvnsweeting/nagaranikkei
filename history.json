@@ -1,5 +1,82 @@
 [
   {
+    "japanese_title": "12月19日（土）日銀 政策金利1.5%に引き上げ決定、安保3文書改定",
+    "english_translation": "December 19th (Sat) Bank of Japan decides to raise policy interest rate to 1.5%, revision of three security documents",
+    "published_at": "2026-12-19 07:50:00",
+    "audio_url": "https://traffic.megaphone.fm/NRBC8301079767.mp3",
+    "chunks": [
+      {
+        "japanese": "12月19日",
+        "romaji": "jūni gatsu jūku nichi",
+        "meaning": "December 19th",
+        "kana": "じゅうにがつくにち"
+      },
+      {
+        "japanese": "（土）",
+        "romaji": "doyōbi",
+        "meaning": "(Saturday)",
+        "kana": "どようび"
+      },
+      {
+        "japanese": "日銀",
+        "romaji": "nichigin",
+        "meaning": "Bank of Japan",
+        "kana": "にちぎん"
+      },
+      {
+        "japanese": "政策金利",
+        "romaji": "seisaku kinri",
+        "meaning": "policy interest rate",
+        "kana": "せいさくきんり"
+      },
+      {
+        "japanese": "1.5%に",
+        "romaji": "itten go pāsento ni",
+        "meaning": "to 1.5%",
+        "kana": "いってんごぱーせんとにと"
+      },
+      {
+        "japanese": "引き上げ",
+        "romaji": "hikiage",
+        "meaning": "raising / increase",
+        "kana": "ひきあげ"
+      },
+      {
+        "japanese": "決定",
+        "romaji": "kettei",
+        "meaning": "decision",
+        "kana": "けってい"
+      },
+      {
+        "japanese": "、",
+        "romaji": "",
+        "meaning": ",",
+        "kana": ""
+      },
+      {
+        "japanese": "安保",
+        "romaji": "anpo",
+        "meaning": "national security",
+        "kana": "あんぽ"
+      },
+      {
+        "japanese": "3文書",
+        "romaji": "san bunsho",
+        "meaning": "three documents",
+        "kana": "さんぶんしょ"
+      },
+      {
+        "japanese": "改定",
+        "romaji": "kaitei",
+        "meaning": "revision",
+        "kana": "かいてい"
+      }
+    ],
+    "is_mock": false,
+    "translation_model": "gemini-2.5-flash",
+    "source": "nagaranikkei"
+  },
+  {
     "japanese_title": "#1631「お腹がいっぱいだ〜！」",
     "english_translation": "#1631 \"I'm full!\"",
     "published_at": "2026-12-18 08:02:06",
@@ -8247,59 +8324,6 @@
         "japanese": "国連演説",
         "romaji": "Kokuren enzetsu",
         "meaning": "UN speech",
-        "kana": ""
-      }
-    ],
-    "is_mock": false,
-    "translation_model": "gemini-2.5-flash",
-    "source": "nagaranikkei"
-  },
-  {
-    "japanese_title": "9月22日（火）三菱商事 フィリピン財閥アヤラに追加出資、 ソフトバンクG 1.7兆円規模の外債発行へ",
-    "english_translation": "September 22nd (Tuesday): Mitsubishi Corporation Makes Additional Investment in Philippine Conglomerate Ayala; SoftBank Group to Issue Foreign Bonds Worth 1.7 Trillion Yen.",
-    "published_at": "2026-09-22 06:30:00",
-    "audio_url": "https://traffic.megaphone.fm/NRBC3852512918.mp3",
-    "chunks": [
-      {
-        "japanese": "9月22日（火）",
-        "romaji": "Kugatsu nijūninichi (ka)",
-        "meaning": "September 22nd (Tuesday)",
-        "kana": ""
-      },
-      {
-        "japanese": "三菱商事",
-        "romaji": "Mitsubishi Shōji",
-        "meaning": "Mitsubishi Corporation",
-        "kana": ""
-      },
-      {
-        "japanese": "フィリピン財閥アヤラ",
-        "romaji": "Firipin zaibatsu Ayara",
-        "meaning": "Philippine conglomerate Ayala",
-        "kana": ""
-      },
-      {
-        "japanese": "に追加出資",
-        "romaji": "ni tsuika shusshi",
-        "meaning": "makes additional investment in",
-        "kana": ""
-      },
-      {
-        "japanese": "ソフトバンクG",
-        "romaji": "Sofutobanku Jī",
-        "meaning": "SoftBank Group",
-        "kana": ""
-      },
-      {
-        "japanese": "1.7兆円規模の",
-        "romaji": "Itten nana chōen kibo no",
-        "meaning": "of 1.7 trillion yen scale / worth 1.7 trillion yen",
-        "kana": ""
-      },
-      {
-        "japanese": "外債発行へ",
-        "romaji": "Gaisai hakkō e",
-        "meaning": "towards issuing foreign bonds / to issue foreign bonds",
         "kana": ""
       }
     ],
