@@ -1,5 +1,34 @@
 [
   {
+    "japanese_title": "#1632「習い事について！」",
+    "english_translation": "About lessons/extracurricular activities! (#1632)",
+    "published_at": "2026-12-19 14:01:59",
+    "audio_url": "https://nihongoconteppei.com/2026/12/19/1632%e3%80%8c%e7%bf%92%e3%81%84%e4%ba%8b%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6%ef%bc%81%e3%80%8d/",
+    "chunks": [
+      {
+        "japanese": "#1632",
+        "romaji": "dai-ichi-roppyaku-san-jū-ni",
+        "meaning": "Episode 1632",
+        "kana": "だいいちろくひゃくさんじゅうに"
+      },
+      {
+        "japanese": "習い事",
+        "romaji": "naraigoto",
+        "meaning": "lesson, extracurricular activity, pursuit",
+        "kana": "ならいごと"
+      },
+      {
+        "japanese": "について",
+        "romaji": "ni tsuite",
+        "meaning": "about, regarding",
+        "kana": "について"
+      }
+    ],
+    "is_mock": false,
+    "translation_model": "gemini-2.5-flash",
+    "source": "teppei"
+  },
+  {
     "japanese_title": "12月19日（土）日銀 政策金利1.5%に引き上げ決定、安保3文書改定",
     "english_translation": "December 19th (Sat) Bank of Japan decides to raise policy interest rate to 1.5%, revision of three security documents",
     "published_at": "2026-12-19 07:50:00",
