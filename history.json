@@ -1,5 +1,166 @@
 [
   {
+    "japanese_title": "12月20日（日）企業の成長マネー海外頼み 外債が国内債の1.5倍に、アンソロピック 他社のAI研究での「クロード」利用制限",
+    "english_translation": "December 20th (Sun) Corporate growth money relies on overseas; foreign bonds 1.5 times domestic bonds, Anthropic restricts use of 'Claude' for other companies' AI research",
+    "published_at": "2026-12-20 07:50:00",
+    "audio_url": "https://traffic.megaphone.fm/NRBC7809354891.mp3",
+    "chunks": [
+      {
+        "japanese": "12月20日",
+        "romaji": "juunigatsu hatsuka",
+        "meaning": "December 20th",
+        "kana": "じゅうにがつはつか"
+      },
+      {
+        "japanese": "（日）",
+        "romaji": "nichiyoubi",
+        "meaning": "(Sunday)",
+        "kana": "にちようび"
+      },
+      {
+        "japanese": "企業",
+        "romaji": "kigyou",
+        "meaning": "corporation / company",
+        "kana": "きぎょう"
+      },
+      {
+        "japanese": "の",
+        "romaji": "no",
+        "meaning": "'s (possessive)",
+        "kana": "の"
+      },
+      {
+        "japanese": "成長",
+        "romaji": "seichou",
+        "meaning": "growth",
+        "kana": "せいちょう"
+      },
+      {
+        "japanese": "マネー",
+        "romaji": "manee",
+        "meaning": "money",
+        "kana": "まねー"
+      },
+      {
+        "japanese": "海外",
+        "romaji": "kaigai",
+        "meaning": "overseas",
+        "kana": "かいがい"
+      },
+      {
+        "japanese": "頼み",
+        "romaji": "tanomi",
+        "meaning": "reliance / depending on",
+        "kana": "たのみ"
+      },
+      {
+        "japanese": "外債",
+        "romaji": "gaisai",
+        "meaning": "foreign bonds",
+        "kana": "がいさい"
+      },
+      {
+        "japanese": "が",
+        "romaji": "ga",
+        "meaning": "subject marker",
+        "kana": "が"
+      },
+      {
+        "japanese": "国内債",
+        "romaji": "kokunaisai",
+        "meaning": "domestic bonds",
+        "kana": "こくないさい"
+      },
+      {
+        "japanese": "の",
+        "romaji": "no",
+        "meaning": "'s (possessive)",
+        "kana": "の"
+      },
+      {
+        "japanese": "1.5倍",
+        "romaji": "itten gobai",
+        "meaning": "1.5 times",
+        "kana": "いってんごばい"
+      },
+      {
+        "japanese": "に",
+        "romaji": "ni",
+        "meaning": "to / become",
+        "kana": "に"
+      },
+      {
+        "japanese": "、",
+        "romaji": "",
+        "meaning": "comma",
+        "kana": ""
+      },
+      {
+        "japanese": "アンソロピック",
+        "romaji": "Ansoropikku",
+        "meaning": "Anthropic",
+        "kana": "あんそろぴっく"
+      },
+      {
+        "japanese": "他社",
+        "romaji": "tasha",
+        "meaning": "other companies",
+        "kana": "たしゃ"
+      },
+      {
+        "japanese": "の",
+        "romaji": "no",
+        "meaning": "'s (possessive)",
+        "kana": "の"
+      },
+      {
+        "japanese": "AI",
+        "romaji": "EI",
+        "meaning": "AI",
+        "kana": "えーあい"
+      },
+      {
+        "japanese": "研究",
+        "romaji": "kenkyuu",
+        "meaning": "research",
+        "kana": "けんきゅう"
+      },
+      {
+        "japanese": "で",
+        "romaji": "de",
+        "meaning": "in / at",
+        "kana": "で"
+      },
+      {
+        "japanese": "の",
+        "romaji": "no",
+        "meaning": "modifier particle",
+        "kana": "の"
+      },
+      {
+        "japanese": "「クロード」",
+        "romaji": "Kuroudo",
+        "meaning": "\"Claude\"",
+        "kana": "くろーど"
+      },
+      {
+        "japanese": "利用",
+        "romaji": "riyou",
+        "meaning": "use",
+        "kana": "りよう"
+      },
+      {
+        "japanese": "制限",
+        "romaji": "seigen",
+        "meaning": "restriction / limit",
+        "kana": "せいげん"
+      }
+    ],
+    "is_mock": false,
+    "translation_model": "gemini-2.5-flash",
+    "source": "nagaranikkei"
+  },
+  {
     "japanese_title": "#1632「習い事について！」",
     "english_translation": "About lessons/extracurricular activities! (#1632)",
     "published_at": "2026-12-19 14:01:59",
@@ -8281,83 +8442,6 @@
     ],
     "is_mock": false,
     "translation_model": "gemini-3.5-flash",
-    "source": "nagaranikkei"
-  },
-  {
-    "japanese_title": "9月23日（水）高市首相 トランプ氏と23日未明会談へ、習近平氏 幻の11年ぶり国連演説",
-    "english_translation": "September 23 (Wednesday): Prime Minister Takaichi to meet with Mr. Trump in the early morning of the 23rd; Mr. Xi Jinping's phantom UN speech after 11 years.",
-    "published_at": "2026-09-23 06:30:00",
-    "audio_url": "https://traffic.megaphone.fm/NRBC2416769927.mp3",
-    "chunks": [
-      {
-        "japanese": "9月23日",
-        "romaji": "Kugatsu nijū-san-nichi",
-        "meaning": "September 23rd",
-        "kana": ""
-      },
-      {
-        "japanese": "（水）",
-        "romaji": "(Sui)",
-        "meaning": "(Wednesday)",
-        "kana": ""
-      },
-      {
-        "japanese": "高市首相",
-        "romaji": "Takaichi Shushō",
-        "meaning": "Prime Minister Takaichi",
-        "kana": ""
-      },
-      {
-        "japanese": "トランプ氏",
-        "romaji": "Toranpu-shi",
-        "meaning": "Mr. Trump",
-        "kana": ""
-      },
-      {
-        "japanese": "と",
-        "romaji": "to",
-        "meaning": "with",
-        "kana": ""
-      },
-      {
-        "japanese": "23日未明",
-        "romaji": "Nijū-san-nichi mimei",
-        "meaning": "early morning of the 23rd",
-        "kana": ""
-      },
-      {
-        "japanese": "会談へ",
-        "romaji": "Kaidan e",
-        "meaning": "to meet / towards a meeting",
-        "kana": ""
-      },
-      {
-        "japanese": "習近平氏",
-        "romaji": "Shū Kinpei-shi",
-        "meaning": "Mr. Xi Jinping",
-        "kana": ""
-      },
-      {
-        "japanese": "幻の",
-        "romaji": "Maboroshi no",
-        "meaning": "phantom / illusory / dreamt-of",
-        "kana": ""
-      },
-      {
-        "japanese": "11年ぶり",
-        "romaji": "jū-ichi-nen-buri",
-        "meaning": "after 11 years / for the first time in 11 years",
-        "kana": ""
-      },
-      {
-        "japanese": "国連演説",
-        "romaji": "Kokuren enzetsu",
-        "meaning": "UN speech",
-        "kana": ""
-      }
-    ],
-    "is_mock": false,
-    "translation_model": "gemini-2.5-flash",
     "source": "nagaranikkei"
   }
 ]
