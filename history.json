@@ -1,5 +1,135 @@
 [
   {
+    "japanese_title": "#1633「けっこういいカフェを見つけた話！」",
+    "english_translation": "#1633 \"The story of finding a really nice cafe!\"",
+    "published_at": "2026-12-21 07:21:23",
+    "audio_url": "https://nihongoconteppei.com/2026/12/21/1633%e3%80%8c%e3%81%91%e3%81%a3%e3%81%93%e3%81%86%e3%81%84%e3%81%84%e3%82%ab%e3%83%95%e3%82%a7%e3%82%92%e8%a6%8b%e3%81%a4%e3%81%91%e3%81%9f%e8%a9%b1%ef%bc%81%e3%80%8d/",
+    "chunks": [
+      {
+        "japanese": "#1633",
+        "romaji": "#1633",
+        "meaning": "Episode 1633",
+        "kana": "#1633"
+      },
+      {
+        "japanese": "けっこう",
+        "romaji": "kekkou",
+        "meaning": "quite / pretty",
+        "kana": "けっこう"
+      },
+      {
+        "japanese": "いい",
+        "romaji": "ii",
+        "meaning": "good / nice",
+        "kana": "いい"
+      },
+      {
+        "japanese": "カフェ",
+        "romaji": "kafe",
+        "meaning": "cafe",
+        "kana": "かふぇ"
+      },
+      {
+        "japanese": "を",
+        "romaji": "o",
+        "meaning": "object marker particle",
+        "kana": "を"
+      },
+      {
+        "japanese": "見つけた",
+        "romaji": "mitsuketa",
+        "meaning": "found",
+        "kana": "みつけた"
+      },
+      {
+        "japanese": "話",
+        "romaji": "hanashi",
+        "meaning": "story / talk",
+        "kana": "はなし"
+      }
+    ],
+    "is_mock": false,
+    "translation_model": "gemini-3.5-flash",
+    "source": "teppei"
+  },
+  {
+    "japanese_title": "12月21日（月）高市内閣支持率 2ポイント低下の58%、新築マンション計画の半数超が東京23区",
+    "english_translation": "December 21 (Monday): Takaichi Cabinet approval rating drops 2 points to 58%, over half of new condominium planned projects are in Tokyo's 23 wards",
+    "published_at": "2026-12-21 06:30:00",
+    "audio_url": "https://traffic.megaphone.fm/NRBC4848411930.mp3",
+    "chunks": [
+      {
+        "japanese": "12月21日",
+        "romaji": "juunigatsu nijuuichinichi",
+        "meaning": "December 21",
+        "kana": "じゅうにがつにじゅういちにち"
+      },
+      {
+        "japanese": "（月）",
+        "romaji": "getsuyoubi",
+        "meaning": "Monday",
+        "kana": "げつようび"
+      },
+      {
+        "japanese": "高市内閣",
+        "romaji": "Takaichi naikaku",
+        "meaning": "Takaichi Cabinet",
+        "kana": "たかいちないかく"
+      },
+      {
+        "japanese": "支持率",
+        "romaji": "shijiritsu",
+        "meaning": "approval rating",
+        "kana": "しじりつ"
+      },
+      {
+        "japanese": "2ポイント",
+        "romaji": "ni pointo",
+        "meaning": "2 points",
+        "kana": "にぽいんと"
+      },
+      {
+        "japanese": "低下の",
+        "romaji": "teika no",
+        "meaning": "drop of",
+        "kana": "ていかの"
+      },
+      {
+        "japanese": "58%",
+        "romaji": "gojuuhachi pāsento",
+        "meaning": "58%",
+        "kana": "ごじゅうはちぱーせんと"
+      },
+      {
+        "japanese": "新築マンション",
+        "romaji": "shinchiku manshon",
+        "meaning": "new condominium",
+        "kana": "しんちくまんしょん"
+      },
+      {
+        "japanese": "計画の",
+        "romaji": "keikaku no",
+        "meaning": "of planned",
+        "kana": "けいかくの"
+      },
+      {
+        "japanese": "半数超が",
+        "romaji": "hansuu chou ga",
+        "meaning": "over half are",
+        "kana": "はんすうちょうが"
+      },
+      {
+        "japanese": "東京23区",
+        "romaji": "Tōkyō nijuu-san-ku",
+        "meaning": "Tokyo's 23 wards",
+        "kana": "とうきょうにじゅうさんく"
+      }
+    ],
+    "is_mock": false,
+    "translation_model": "gemini-2.5-flash",
+    "source": "nagaranikkei"
+  },
+  {
     "japanese_title": "12月20日（日）企業の成長マネー海外頼み 外債が国内債の1.5倍に、アンソロピック 他社のAI研究での「クロード」利用制限",
     "english_translation": "December 20th (Sun) Corporate growth money relies on overseas; foreign bonds 1.5 times domestic bonds, Anthropic restricts use of 'Claude' for other companies' AI research",
     "published_at": "2026-12-20 07:50:00",
@@ -8354,89 +8484,6 @@
         "japanese": "共同備蓄拡大",
         "romaji": "kyōdō bichiku kakudai",
         "meaning": "expansion of joint stockpiling",
-        "kana": ""
-      }
-    ],
-    "is_mock": false,
-    "translation_model": "gemini-3.5-flash",
-    "source": "nagaranikkei"
-  },
-  {
-    "japanese_title": "9月24日（木）JERAがハワイでLNG火力発電所 3100億円投資、ソフトバンクGジャンク債に発行額2倍の需要 10%の金利も",
-    "english_translation": "September 24 (Thursday): JERA invests 310 billion yen in an LNG thermal power plant in Hawaii; Demand for SoftBank Group's junk bonds reaches twice the issuance amount, with interest rates up to 10%.",
-    "published_at": "2026-09-24 06:30:00",
-    "audio_url": "https://traffic.megaphone.fm/NRBC9601836996.mp3",
-    "chunks": [
-      {
-        "japanese": "9月24日（木）",
-        "romaji": "kugatsu nijūyokka (mokuyōbi)",
-        "meaning": "September 24th (Thursday)",
-        "kana": ""
-      },
-      {
-        "japanese": "JERAが",
-        "romaji": "jera ga",
-        "meaning": "JERA (energy company) [subject marker]",
-        "kana": ""
-      },
-      {
-        "japanese": "ハワイで",
-        "romaji": "hawai de",
-        "meaning": "in Hawaii",
-        "kana": ""
-      },
-      {
-        "japanese": "LNG火力発電所",
-        "romaji": "eru enu jī karyoku hatsudensho",
-        "meaning": "LNG (Liquefied Natural Gas) thermal power plant",
-        "kana": ""
-      },
-      {
-        "japanese": "3100億円",
-        "romaji": "sanzen hyakuoku en",
-        "meaning": "310 billion yen",
-        "kana": ""
-      },
-      {
-        "japanese": "投資",
-        "romaji": "tōshi",
-        "meaning": "investment / investing",
-        "kana": ""
-      },
-      {
-        "japanese": "ソフトバンクG",
-        "romaji": "sofutobanku jī",
-        "meaning": "SoftBank Group",
-        "kana": ""
-      },
-      {
-        "japanese": "ジャンク債に",
-        "romaji": "janku sai ni",
-        "meaning": "for/in junk bonds",
-        "kana": ""
-      },
-      {
-        "japanese": "発行額",
-        "romaji": "hakkō gaku",
-        "meaning": "issuance amount",
-        "kana": ""
-      },
-      {
-        "japanese": "2倍の",
-        "romaji": "nibai no",
-        "meaning": "twice / double of",
-        "kana": ""
-      },
-      {
-        "japanese": "需要",
-        "romaji": "juyō",
-        "meaning": "demand",
-        "kana": ""
-      },
-      {
-        "japanese": "10%の金利も",
-        "romaji": "juppāsento no kinri mo",
-        "meaning": "with interest rates of 10% as well",
         "kana": ""
       }
     ],
