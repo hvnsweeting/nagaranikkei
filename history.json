@@ -1,5 +1,195 @@
 [
   {
+    "japanese_title": "#1634「月曜日の雨について！」",
+    "english_translation": "#1634 \"About Monday's Rain!\"",
+    "published_at": "2026-12-22 07:47:49",
+    "audio_url": "https://nihongoconteppei.com/2026/12/22/1634%e3%80%8c%e6%9c%88%e6%9b%9c%e6%97%a5%e3%81%ae%e9%9b%a8%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6%ef%bc%81%e3%80%8d/",
+    "chunks": [
+      {
+        "japanese": "#1634",
+        "romaji": "dai-ichiroku-san-yon",
+        "meaning": "Number 1634",
+        "kana": "だいいちろくさんよん"
+      },
+      {
+        "japanese": "「",
+        "romaji": "",
+        "meaning": "Opening quote",
+        "kana": ""
+      },
+      {
+        "japanese": "月曜日",
+        "romaji": "getsuyoubi",
+        "meaning": "Monday",
+        "kana": "げつようび"
+      },
+      {
+        "japanese": "の",
+        "romaji": "no",
+        "meaning": "'s (possessive)",
+        "kana": "の"
+      },
+      {
+        "japanese": "雨",
+        "romaji": "ame",
+        "meaning": "rain",
+        "kana": "あめ"
+      },
+      {
+        "japanese": "について",
+        "romaji": "ni tsuite",
+        "meaning": "about / regarding",
+        "kana": "について"
+      },
+      {
+        "japanese": "！",
+        "romaji": "",
+        "meaning": "Exclamation mark",
+        "kana": ""
+      },
+      {
+        "japanese": "」",
+        "romaji": "",
+        "meaning": "Closing quote",
+        "kana": ""
+      }
+    ],
+    "is_mock": false,
+    "translation_model": "gemini-2.5-flash",
+    "source": "teppei"
+  },
+  {
+    "japanese_title": "12月22日（火）冬ボーナス「3社に1社」100万円超、三井住友銀行 古いOSなら銀行アプリ停止",
+    "english_translation": "December 22nd (Tuesday) Winter bonus '1 in 3 companies' exceeds 1 million yen, Sumitomo Mitsui Banking Corporation to stop banking apps for outdated operating systems",
+    "published_at": "2026-12-22 06:30:00",
+    "audio_url": "https://traffic.megaphone.fm/NRBC9381274668.mp3",
+    "chunks": [
+      {
+        "japanese": "12月22日",
+        "romaji": "juunigatsu nijuu'nichi",
+        "meaning": "December 22nd",
+        "kana": "じゅうにがつにじゅうににち"
+      },
+      {
+        "japanese": "（火）",
+        "romaji": "kayoubi",
+        "meaning": "(Tuesday)",
+        "kana": "かようび"
+      },
+      {
+        "japanese": "冬",
+        "romaji": "fuyu",
+        "meaning": "winter",
+        "kana": "ふゆ"
+      },
+      {
+        "japanese": "ボーナス",
+        "romaji": "boonasu",
+        "meaning": "bonus",
+        "kana": "ボーナス"
+      },
+      {
+        "japanese": "「",
+        "romaji": "",
+        "meaning": "\"",
+        "kana": ""
+      },
+      {
+        "japanese": "3社",
+        "romaji": "sansha",
+        "meaning": "3 companies",
+        "kana": "さんしゃ"
+      },
+      {
+        "japanese": "に",
+        "romaji": "ni",
+        "meaning": "in / per",
+        "kana": "に"
+      },
+      {
+        "japanese": "1社",
+        "romaji": "issha",
+        "meaning": "1 company",
+        "kana": "いっしゃ"
+      },
+      {
+        "japanese": "」",
+        "romaji": "",
+        "meaning": "\"",
+        "kana": ""
+      },
+      {
+        "japanese": "100万円",
+        "romaji": "hyakuman'en",
+        "meaning": "1 million yen",
+        "kana": "ひゃくまんえん"
+      },
+      {
+        "japanese": "超",
+        "romaji": "goe",
+        "meaning": "exceeding / over",
+        "kana": "ごえ"
+      },
+      {
+        "japanese": "、",
+        "romaji": "",
+        "meaning": ",",
+        "kana": ""
+      },
+      {
+        "japanese": "三井住友銀行",
+        "romaji": "Mitsui Sumitomo Ginkou",
+        "meaning": "Sumitomo Mitsui Banking Corporation",
+        "kana": "みついすみともしんこうぎんこう"
+      },
+      {
+        "japanese": "古",
+        "romaji": "furu",
+        "meaning": "old",
+        "kana": "ふる"
+      },
+      {
+        "japanese": "い",
+        "romaji": "i",
+        "meaning": "[adjective ending]",
+        "kana": "い"
+      },
+      {
+        "japanese": "OS",
+        "romaji": "ooesu",
+        "meaning": "OS (Operating System)",
+        "kana": "オーエス"
+      },
+      {
+        "japanese": "なら",
+        "romaji": "nara",
+        "meaning": "if it is",
+        "kana": "なら"
+      },
+      {
+        "japanese": "銀行",
+        "romaji": "ginkou",
+        "meaning": "bank",
+        "kana": "ぎんこう"
+      },
+      {
+        "japanese": "アプリ",
+        "romaji": "apuri",
+        "meaning": "app",
+        "kana": "アプリ"
+      },
+      {
+        "japanese": "停止",
+        "romaji": "teishi",
+        "meaning": "suspension / stopping",
+        "kana": "ていし"
+      }
+    ],
+    "is_mock": false,
+    "translation_model": "gemini-2.5-flash",
+    "source": "nagaranikkei"
+  },
+  {
     "japanese_title": "#1633「けっこういいカフェを見つけた話！」",
     "english_translation": "#1633 \"The story of finding a really nice cafe!\"",
     "published_at": "2026-12-21 07:21:23",
@@ -8418,77 +8608,6 @@
     ],
     "is_mock": false,
     "translation_model": "gemini-2.5-flash",
-    "source": "nagaranikkei"
-  },
-  {
-    "japanese_title": "9月25日（金）ホンダが米国にHV新工場 オハイオ州で最終調整、サウジアラムコCEO「原油の供給止めず」 日本での共同備蓄拡大",
-    "english_translation": "September 25 (Friday): Honda in final adjustments for a new HV plant in Ohio, USA; Saudi Aramco CEO says 'We will not stop the supply of crude oil' as joint stockpiling in Japan expands",
-    "published_at": "2026-09-25 06:30:00",
-    "audio_url": "https://traffic.megaphone.fm/NRBC7658329858.mp3",
-    "chunks": [
-      {
-        "japanese": "9月25日（金）",
-        "romaji": "kugatsu nijūgo-nichi (kin'yōbi)",
-        "meaning": "September 25th (Friday)",
-        "kana": ""
-      },
-      {
-        "japanese": "ホンダが",
-        "romaji": "honda ga",
-        "meaning": "Honda (subject)",
-        "kana": ""
-      },
-      {
-        "japanese": "米国に",
-        "romaji": "beikoku ni",
-        "meaning": "in/to the United States",
-        "kana": ""
-      },
-      {
-        "japanese": "HV新工場",
-        "romaji": "eichi-bui shin-kōjō",
-        "meaning": "new HV (hybrid vehicle) factory",
-        "kana": ""
-      },
-      {
-        "japanese": "オハイオ州で",
-        "romaji": "ohaio-shū de",
-        "meaning": "in Ohio State",
-        "kana": ""
-      },
-      {
-        "japanese": "最終調整",
-        "romaji": "saishū chōsei",
-        "meaning": "final adjustments",
-        "kana": ""
-      },
-      {
-        "japanese": "サウジアラムコCEO",
-        "romaji": "sauji aramuko shī-ī-ō",
-        "meaning": "Saudi Aramco CEO",
-        "kana": ""
-      },
-      {
-        "japanese": "「原油の供給止めず」",
-        "romaji": "\"gen'yu no kyōkyū tomezu\"",
-        "meaning": "\"will not stop crude oil supply\"",
-        "kana": ""
-      },
-      {
-        "japanese": "日本での",
-        "romaji": "nihon de no",
-        "meaning": "in Japan",
-        "kana": ""
-      },
-      {
-        "japanese": "共同備蓄拡大",
-        "romaji": "kyōdō bichiku kakudai",
-        "meaning": "expansion of joint stockpiling",
-        "kana": ""
-      }
-    ],
-    "is_mock": false,
-    "translation_model": "gemini-3.5-flash",
     "source": "nagaranikkei"
   }
 ]
