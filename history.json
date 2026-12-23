@@ -1,5 +1,124 @@
 [
   {
+    "japanese_title": "【12/12（土）】NIKKEI MIMIYORI FES.〜楽しみながら学び解き明かすビジネストレンド最前線！【ながらステージ】",
+    "english_translation": "[12/12 (Sat)] NIKKEI MIMIYORI FES. ~Business Trend Forefront, Explored and Learned While Having Fun!~ [Nagara Stage]",
+    "published_at": "2026-12-23 17:00:00",
+    "audio_url": "https://traffic.megaphone.fm/NRBC5437857837.mp3",
+    "chunks": [
+      {
+        "japanese": "【",
+        "romaji": "[",
+        "meaning": "[",
+        "kana": "【"
+      },
+      {
+        "japanese": "12/12",
+        "romaji": "jūnigatsu jūninichi",
+        "meaning": "December 12th",
+        "kana": "じゅうにがつじゅうににち"
+      },
+      {
+        "japanese": "（",
+        "romaji": "(",
+        "meaning": "(",
+        "kana": "（"
+      },
+      {
+        "japanese": "土",
+        "romaji": "do",
+        "meaning": "Saturday",
+        "kana": "ど"
+      },
+      {
+        "japanese": "）",
+        "romaji": ")",
+        "meaning": ")",
+        "kana": "）"
+      },
+      {
+        "japanese": "】",
+        "romaji": "]",
+        "meaning": "]",
+        "kana": "】"
+      },
+      {
+        "japanese": "NIKKEI MIMIYORI FES.",
+        "romaji": "Nikkei Mimiyori Fesu",
+        "meaning": "NIKKEI Mimiyori Festival",
+        "kana": "にっけいみみよりふぇす"
+      },
+      {
+        "japanese": "〜",
+        "romaji": "~",
+        "meaning": "~",
+        "kana": "〜"
+      },
+      {
+        "japanese": "楽しみながら",
+        "romaji": "tanoshiminagara",
+        "meaning": "while enjoying / while having fun",
+        "kana": "たのしみながら"
+      },
+      {
+        "japanese": "学び",
+        "romaji": "manabi",
+        "meaning": "learning",
+        "kana": "まなび"
+      },
+      {
+        "japanese": "解き明かす",
+        "romaji": "tokiakasu",
+        "meaning": "to unravel / to explain",
+        "kana": "ときあかす"
+      },
+      {
+        "japanese": "ビジネス",
+        "romaji": "bijinesu",
+        "meaning": "business",
+        "kana": "びじねす"
+      },
+      {
+        "japanese": "トレンド",
+        "romaji": "torendo",
+        "meaning": "trend",
+        "kana": "とれんど"
+      },
+      {
+        "japanese": "最前線",
+        "romaji": "saizensen",
+        "meaning": "forefront / front line",
+        "kana": "さいぜんせん"
+      },
+      {
+        "japanese": "！",
+        "romaji": "!",
+        "meaning": "!",
+        "kana": "！"
+      },
+      {
+        "japanese": "【",
+        "romaji": "[",
+        "meaning": "[",
+        "kana": "【"
+      },
+      {
+        "japanese": "ながらステージ",
+        "romaji": "nagara sutēji",
+        "meaning": "Nagara Stage (Multitasking Stage)",
+        "kana": "ながらすてーじ"
+      },
+      {
+        "japanese": "】",
+        "romaji": "]",
+        "meaning": "]",
+        "kana": "】"
+      }
+    ],
+    "is_mock": false,
+    "translation_model": "gemini-2.5-flash",
+    "source": "nagaranikkei"
+  },
+  {
     "japanese_title": "12月23日（水）ホンダ GMとの協業に区切り、銀行・証券の一体営業を解禁へ",
     "english_translation": "December 23 (Wednesday) Honda ends collaboration with GM; integration of banking and securities operations to be lifted",
     "published_at": "2026-12-23 06:30:00",
@@ -8514,107 +8633,6 @@
         "japanese": "電子化",
         "romaji": "Denshika",
         "meaning": "digitization / electronic conversion",
-        "kana": ""
-      }
-    ],
-    "is_mock": false,
-    "translation_model": "gemini-2.5-flash",
-    "source": "nagaranikkei"
-  },
-  {
-    "japanese_title": "9月27日（日） 中国が石炭年1000万トン輸入、定数削減「具体的な結論へ努力」",
-    "english_translation": "September 27th (Sunday): China imports 10 million tons of coal annually; regarding fixed number reduction, [there is an] \"effort towards concrete conclusions.\"",
-    "published_at": "2026-09-27 07:50:00",
-    "audio_url": "https://traffic.megaphone.fm/NRBC7479938159.mp3",
-    "chunks": [
-      {
-        "japanese": "9月27日（日）",
-        "romaji": "kugatsu nijūnananichi (nichi)",
-        "meaning": "September 27th (Sunday)",
-        "kana": ""
-      },
-      {
-        "japanese": "中国が",
-        "romaji": "Chūgoku ga",
-        "meaning": "China (subject particle)",
-        "kana": ""
-      },
-      {
-        "japanese": "石炭",
-        "romaji": "sekitan",
-        "meaning": "coal",
-        "kana": ""
-      },
-      {
-        "japanese": "年",
-        "romaji": "nen",
-        "meaning": "annually / per year",
-        "kana": ""
-      },
-      {
-        "japanese": "1000万トン",
-        "romaji": "issenman ton",
-        "meaning": "10 million tons",
-        "kana": ""
-      },
-      {
-        "japanese": "輸入",
-        "romaji": "yunyū",
-        "meaning": "import",
-        "kana": ""
-      },
-      {
-        "japanese": "、",
-        "romaji": ",",
-        "meaning": "comma (separator)",
-        "kana": ""
-      },
-      {
-        "japanese": "定数",
-        "romaji": "teisū",
-        "meaning": "fixed number / quota / capacity",
-        "kana": ""
-      },
-      {
-        "japanese": "削減",
-        "romaji": "sakugen",
-        "meaning": "reduction / cut",
-        "kana": ""
-      },
-      {
-        "japanese": "「",
-        "romaji": "hirakikagi",
-        "meaning": "opening quotation mark",
-        "kana": ""
-      },
-      {
-        "japanese": "具体的な",
-        "romaji": "gutaiteki na",
-        "meaning": "concrete / specific",
-        "kana": ""
-      },
-      {
-        "japanese": "結論",
-        "romaji": "ketsuron",
-        "meaning": "conclusion",
-        "kana": ""
-      },
-      {
-        "japanese": "へ",
-        "romaji": "e",
-        "meaning": "towards / to",
-        "kana": ""
-      },
-      {
-        "japanese": "努力",
-        "romaji": "doryoku",
-        "meaning": "effort / strive",
-        "kana": ""
-      },
-      {
-        "japanese": "」",
-        "romaji": "tojikagi",
-        "meaning": "closing quotation mark",
         "kana": ""
       }
     ],
