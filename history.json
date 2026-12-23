@@ -1,5 +1,117 @@
 [
   {
+    "japanese_title": "#1635「青春について！」",
+    "english_translation": "#1635 \"About Youth!\"",
+    "published_at": "2026-12-24 08:23:30",
+    "audio_url": "https://nihongoconteppei.com/2026/12/24/1635%e3%80%8c%e9%9d%92%e6%98%a5%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6%ef%bc%81%e3%80%8d/",
+    "chunks": [
+      {
+        "japanese": "#1635",
+        "romaji": "nambā senroppyakusanjūgo",
+        "meaning": "Number 1635",
+        "kana": "ナンバーせんろっぴゃくさんじゅうご"
+      },
+      {
+        "japanese": "青春",
+        "romaji": "seishun",
+        "meaning": "youth, adolescence",
+        "kana": "せいしゅん"
+      },
+      {
+        "japanese": "について",
+        "romaji": "ni tsuite",
+        "meaning": "about, regarding",
+        "kana": "について"
+      }
+    ],
+    "is_mock": false,
+    "translation_model": "gemini-3.5-flash",
+    "source": "teppei"
+  },
+  {
+    "japanese_title": "12月24日（木）個人向け国債買いやすく 購入1000円からOK、日産がトヨタとエンジン提携交渉 資本受け入れ視野",
+    "english_translation": "Dec 24 (Thu): Government bonds for individuals made easier to buy, OK from 1,000 yen; Nissan in engine alliance negotiations with Toyota, capital investment under consideration.",
+    "published_at": "2026-12-24 06:30:00",
+    "audio_url": "https://traffic.megaphone.fm/NRBC3202513152.mp3",
+    "chunks": [
+      {
+        "japanese": "12月24日（木）",
+        "romaji": "jūnigatsu nijūyokka (moku)",
+        "meaning": "December 24th (Thursday)",
+        "kana": "じゅうにがつにじゅうよっか（もく）"
+      },
+      {
+        "japanese": "個人向け",
+        "romaji": "kojin muke",
+        "meaning": "for individuals / targeted at individuals",
+        "kana": "こじんむけ"
+      },
+      {
+        "japanese": "国債",
+        "romaji": "kokusai",
+        "meaning": "government bonds",
+        "kana": "こくさい"
+      },
+      {
+        "japanese": "買いやすく",
+        "romaji": "kaiyasuku",
+        "meaning": "easier to buy",
+        "kana": "かいやすく"
+      },
+      {
+        "japanese": "購入",
+        "romaji": "kōnyū",
+        "meaning": "purchase",
+        "kana": "こうにゅう"
+      },
+      {
+        "japanese": "1000円から",
+        "romaji": "sen-en kara",
+        "meaning": "from 1,000 yen",
+        "kana": "せんえんから"
+      },
+      {
+        "japanese": "OK",
+        "romaji": "ōkē",
+        "meaning": "OK / acceptable",
+        "kana": "オーケー"
+      },
+      {
+        "japanese": "日産が",
+        "romaji": "Nissan ga",
+        "meaning": "Nissan (subject marker)",
+        "kana": "にっさんが"
+      },
+      {
+        "japanese": "トヨタと",
+        "romaji": "Toyota to",
+        "meaning": "with Toyota",
+        "kana": "とよたと"
+      },
+      {
+        "japanese": "エンジン提携交渉",
+        "romaji": "enjin teikei kōshō",
+        "meaning": "engine partnership negotiations",
+        "kana": "えんじんていけいこうしょう"
+      },
+      {
+        "japanese": "資本受け入れ",
+        "romaji": "shihon ukeire",
+        "meaning": "accepting capital / capital investment",
+        "kana": "しほんうけいれ"
+      },
+      {
+        "japanese": "視野",
+        "romaji": "shiya",
+        "meaning": "in view / under consideration",
+        "kana": "しや"
+      }
+    ],
+    "is_mock": false,
+    "translation_model": "gemini-3.5-flash",
+    "source": "nagaranikkei"
+  },
+  {
     "japanese_title": "【12/12（土）】NIKKEI MIMIYORI FES.〜楽しみながら学び解き明かすビジネストレンド最前線！【ながらステージ】",
     "english_translation": "[12/12 (Sat)] NIKKEI MIMIYORI FES. ~Business Trend Forefront, Explored and Learned While Having Fun!~ [Nagara Stage]",
     "published_at": "2026-12-23 17:00:00",
@@ -8501,143 +8613,6 @@
     ],
     "is_mock": false,
     "translation_model": "gemini-2.5-flash-lite",
-    "source": "nagaranikkei"
-  },
-  {
-    "japanese_title": "9月28日（月）ロシア外相「日本とドイツは軍国主義の道歩んでいる」国連で演説、国際貿易の「受け渡し証明」電子化",
-    "english_translation": "September 28th (Monday): Russian Foreign Minister 'Japan and Germany are Walking the Path of Militarism,' Delivers Speech at UN, Digitization of 'Delivery Certificates' for International Trade",
-    "published_at": "2026-09-28 06:30:00",
-    "audio_url": "https://traffic.megaphone.fm/NRBC2266765109.mp3",
-    "chunks": [
-      {
-        "japanese": "9月28日",
-        "romaji": "Kugatsu nijūhachinichi",
-        "meaning": "September 28th",
-        "kana": ""
-      },
-      {
-        "japanese": "（月）",
-        "romaji": "(Getsu)",
-        "meaning": "(Monday)",
-        "kana": ""
-      },
-      {
-        "japanese": "ロシア外相",
-        "romaji": "Roshia Gaishō",
-        "meaning": "Russian Foreign Minister",
-        "kana": ""
-      },
-      {
-        "japanese": "「",
-        "romaji": "「",
-        "meaning": "(opening quotation mark)",
-        "kana": ""
-      },
-      {
-        "japanese": "日本",
-        "romaji": "Nihon",
-        "meaning": "Japan",
-        "kana": ""
-      },
-      {
-        "japanese": "と",
-        "romaji": "to",
-        "meaning": "and",
-        "kana": ""
-      },
-      {
-        "japanese": "ドイツ",
-        "romaji": "Doitsu",
-        "meaning": "Germany",
-        "kana": ""
-      },
-      {
-        "japanese": "は",
-        "romaji": "wa",
-        "meaning": "(topic particle)",
-        "kana": ""
-      },
-      {
-        "japanese": "軍国主義",
-        "romaji": "Gunkokushugi",
-        "meaning": "militarism",
-        "kana": ""
-      },
-      {
-        "japanese": "の",
-        "romaji": "no",
-        "meaning": "'s / of",
-        "kana": ""
-      },
-      {
-        "japanese": "道",
-        "romaji": "michi",
-        "meaning": "path / way",
-        "kana": ""
-      },
-      {
-        "japanese": "歩んでいる",
-        "romaji": "ayunde iru",
-        "meaning": "are walking / treading",
-        "kana": ""
-      },
-      {
-        "japanese": "」",
-        "romaji": "」",
-        "meaning": "(closing quotation mark)",
-        "kana": ""
-      },
-      {
-        "japanese": "国連",
-        "romaji": "Kokuren",
-        "meaning": "United Nations (UN)",
-        "kana": ""
-      },
-      {
-        "japanese": "で",
-        "romaji": "de",
-        "meaning": "at",
-        "kana": ""
-      },
-      {
-        "japanese": "演説",
-        "romaji": "Enzetsu",
-        "meaning": "speech / address",
-        "kana": ""
-      },
-      {
-        "japanese": "、",
-        "romaji": "、",
-        "meaning": ",",
-        "kana": ""
-      },
-      {
-        "japanese": "国際貿易",
-        "romaji": "Kokusai Bōeki",
-        "meaning": "international trade",
-        "kana": ""
-      },
-      {
-        "japanese": "の",
-        "romaji": "no",
-        "meaning": "'s / of",
-        "kana": ""
-      },
-      {
-        "japanese": "「受け渡し証明」",
-        "romaji": "ukewatashi shōmei",
-        "meaning": "\"delivery certificate\"",
-        "kana": ""
-      },
-      {
-        "japanese": "電子化",
-        "romaji": "Denshika",
-        "meaning": "digitization / electronic conversion",
-        "kana": ""
-      }
-    ],
-    "is_mock": false,
-    "translation_model": "gemini-2.5-flash",
     "source": "nagaranikkei"
   }
 ]
