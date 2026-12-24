@@ -1,5 +1,94 @@
 [
   {
+    "japanese_title": "12月25日（金）NTT 遅延少ない光ファイバー29年にも施工、車部品の輸入5年で7割増 中国製流入",
+    "english_translation": "December 25 (Fri): NTT to deploy low-latency optical fiber as early as 2029; Imports of auto parts up 70% in 5 years due to influx of Chinese-made products.",
+    "published_at": "2026-12-25 06:30:00",
+    "audio_url": "https://traffic.megaphone.fm/NRBC7976043067.mp3",
+    "chunks": [
+      {
+        "japanese": "12月25日（金）",
+        "romaji": "juunigatsu nijuugonichi (kin)",
+        "meaning": "December 25th (Friday)",
+        "kana": "じゅうにがつにじゅうごにち（きん）"
+      },
+      {
+        "japanese": "NTT",
+        "romaji": "enu tii tii",
+        "meaning": "NTT (Nippon Telegraph and Telephone)",
+        "kana": "エヌ・ティー・ティー"
+      },
+      {
+        "japanese": "遅延少ない",
+        "romaji": "chien sukunai",
+        "meaning": "low-latency / low-delay",
+        "kana": "ちえんすくない"
+      },
+      {
+        "japanese": "光ファイバー",
+        "romaji": "hikari faibaa",
+        "meaning": "optical fiber",
+        "kana": "ひかりファイバー"
+      },
+      {
+        "japanese": "29年にも",
+        "romaji": "nijuukyuunen ni mo",
+        "meaning": "as early as 2029",
+        "kana": "にじゅうきゅうねんにも"
+      },
+      {
+        "japanese": "施工",
+        "romaji": "sekou",
+        "meaning": "construction / deployment",
+        "kana": "せこう"
+      },
+      {
+        "japanese": "車部品",
+        "romaji": "kurumabuhin",
+        "meaning": "auto parts",
+        "kana": "くるまぶひん"
+      },
+      {
+        "japanese": "の",
+        "romaji": "no",
+        "meaning": "of / possessive particle",
+        "kana": "の"
+      },
+      {
+        "japanese": "輸入",
+        "romaji": "yunyuu",
+        "meaning": "imports",
+        "kana": "ゆにゅう"
+      },
+      {
+        "japanese": "5年で",
+        "romaji": "gonen de",
+        "meaning": "in 5 years",
+        "kana": "ごねんで"
+      },
+      {
+        "japanese": "7割増",
+        "romaji": "nanawarimashi",
+        "meaning": "70% increase",
+        "kana": "ななわりまし"
+      },
+      {
+        "japanese": "中国製",
+        "romaji": "chuugokusei",
+        "meaning": "Chinese-made",
+        "kana": "ちゅうごくせい"
+      },
+      {
+        "japanese": "流入",
+        "romaji": "ryuunyuu",
+        "meaning": "influx / inflow",
+        "kana": "りゅうにゅう"
+      }
+    ],
+    "is_mock": false,
+    "translation_model": "gemini-3.5-flash",
+    "source": "nagaranikkei"
+  },
+  {
     "japanese_title": "#1635「青春について！」",
     "english_translation": "#1635 \"About Youth!\"",
     "published_at": "2026-12-24 08:23:30",
@@ -8506,113 +8595,6 @@
     ],
     "is_mock": false,
     "translation_model": "gemini-2.5-flash",
-    "source": "nagaranikkei"
-  },
-  {
-    "japanese_title": "9月29日（火）ニデック 数千億円の巨額減損計上、レゾナック 半導体チップ採取量4倍の基板開発",
-    "english_translation": "September 29 (Tue) Nidec Records Massive Impairment Loss of Hundreds of Billions of Yen, Resonac Develops Substrate to Quadruple Semiconductor Chip Yield",
-    "published_at": "2026-09-29 06:30:00",
-    "audio_url": "https://traffic.megaphone.fm/NRBC8472711704.mp3",
-    "chunks": [
-      {
-        "japanese": "9月29日",
-        "romaji": "9-gatsu 29-nichi",
-        "meaning": "September 29th",
-        "kana": ""
-      },
-      {
-        "japanese": "（火）",
-        "romaji": "(Ka)",
-        "meaning": "(Tuesday)",
-        "kana": ""
-      },
-      {
-        "japanese": "ニデック",
-        "romaji": "Nidekku",
-        "meaning": "Nidec",
-        "kana": ""
-      },
-      {
-        "japanese": "数千億円",
-        "romaji": "sūsen oku en",
-        "meaning": "hundreds of billions of yen",
-        "kana": ""
-      },
-      {
-        "japanese": "の",
-        "romaji": "no",
-        "meaning": "of (possessive particle)",
-        "kana": ""
-      },
-      {
-        "japanese": "巨額",
-        "romaji": "kyogaku",
-        "meaning": "massive/enormous",
-        "kana": ""
-      },
-      {
-        "japanese": "減損計上",
-        "romaji": "genson keijō",
-        "meaning": "recording impairment loss",
-        "kana": ""
-      },
-      {
-        "japanese": "、",
-        "romaji": ",",
-        "meaning": ",",
-        "kana": ""
-      },
-      {
-        "japanese": "レゾナック",
-        "romaji": "Rezonakku",
-        "meaning": "Resonac",
-        "kana": ""
-      },
-      {
-        "japanese": "半導体",
-        "romaji": "handōtai",
-        "meaning": "semiconductor",
-        "kana": ""
-      },
-      {
-        "japanese": "チップ",
-        "romaji": "chippu",
-        "meaning": "chip",
-        "kana": ""
-      },
-      {
-        "japanese": "採取量",
-        "romaji": "saishuryō",
-        "meaning": "yield/collection amount",
-        "kana": ""
-      },
-      {
-        "japanese": "4倍",
-        "romaji": "yon-bai",
-        "meaning": "4 times",
-        "kana": ""
-      },
-      {
-        "japanese": "の",
-        "romaji": "no",
-        "meaning": "of (possessive particle)",
-        "kana": ""
-      },
-      {
-        "japanese": "基板",
-        "romaji": "kiban",
-        "meaning": "substrate",
-        "kana": ""
-      },
-      {
-        "japanese": "開発",
-        "romaji": "kaihatsu",
-        "meaning": "development",
-        "kana": ""
-      }
-    ],
-    "is_mock": false,
-    "translation_model": "gemini-2.5-flash-lite",
     "source": "nagaranikkei"
   }
 ]
