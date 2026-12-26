@@ -1,5 +1,141 @@
 [
   {
+    "japanese_title": "#1636「健康診断（けんこうしんだん）に行ってきた！」",
+    "english_translation": "#1636 'I went for a health checkup!'",
+    "published_at": "2026-12-26 09:14:51",
+    "audio_url": "https://nihongoconteppei.com/2026/12/26/1636%e3%80%8c%e5%81%a5%e5%ba%b7%e8%a8%ba%e6%96%ad%ef%bc%88%e3%81%91%e3%82%93%e3%81%93%e3%81%86%e3%81%97%e3%82%93%e3%81%a0%e3%82%93%ef%bc%89%e3%81%ab%e8%a1%8c%e3%81%a3%e3%81%a6%e3%81%8d%e3%81%9f/",
+    "chunks": [
+      {
+        "japanese": "#1636",
+        "romaji": "nanabainrokusanroku",
+        "meaning": "Number 1636",
+        "kana": "#1636"
+      },
+      {
+        "japanese": "「",
+        "romaji": "",
+        "meaning": "opening quote",
+        "kana": "「"
+      },
+      {
+        "japanese": "健康診断",
+        "romaji": "kenkō shindan",
+        "meaning": "health checkup",
+        "kana": "けんこうしんだん"
+      },
+      {
+        "japanese": "に",
+        "romaji": "ni",
+        "meaning": "to / for (destination/purpose particle)",
+        "kana": "に"
+      },
+      {
+        "japanese": "行ってきた",
+        "romaji": "itte kita",
+        "meaning": "went and came back",
+        "kana": "いってきた"
+      },
+      {
+        "japanese": "！」",
+        "romaji": "",
+        "meaning": "closing quote and exclamation mark",
+        "kana": "！」"
+      }
+    ],
+    "is_mock": false,
+    "translation_model": "gemini-2.5-flash",
+    "source": "teppei"
+  },
+  {
+    "japanese_title": "12月26日（土）ホンダなど日本勢 中国投資の下げ幅過去最大、マイナンバー含む30万人分情報漏洩か",
+    "english_translation": "Dec 26 (Sat) Japanese firms including Honda see record drop in China investments; Information of 300,000 people including 'My Number' possibly leaked?",
+    "published_at": "2026-12-26 07:50:00",
+    "audio_url": "https://traffic.megaphone.fm/NRBC7886673440.mp3",
+    "chunks": [
+      {
+        "japanese": "12月26日（土）",
+        "romaji": "juunigatsu nijuurokunichi (doyoubi)",
+        "meaning": "December 26th (Saturday)",
+        "kana": "じゅうにがつにじゅうろくにち（どようび）"
+      },
+      {
+        "japanese": "ホンダ",
+        "romaji": "honda",
+        "meaning": "Honda",
+        "kana": "ほんだ"
+      },
+      {
+        "japanese": "など",
+        "romaji": "nado",
+        "meaning": "and others / such as",
+        "kana": "など"
+      },
+      {
+        "japanese": "日本勢",
+        "romaji": "nihonzei",
+        "meaning": "Japanese companies / Japanese group",
+        "kana": "にほんぜい"
+      },
+      {
+        "japanese": "中国投資",
+        "romaji": "chuugokutoushi",
+        "meaning": "investment in China",
+        "kana": "ちゅうごくとうし"
+      },
+      {
+        "japanese": "の",
+        "romaji": "no",
+        "meaning": "possessive particle (of / 's)",
+        "kana": "の"
+      },
+      {
+        "japanese": "下げ幅",
+        "romaji": "sagehaba",
+        "meaning": "margin of decline / drop size",
+        "kana": "さげはば"
+      },
+      {
+        "japanese": "過去最大",
+        "romaji": "kakosaidai",
+        "meaning": "largest ever / record high",
+        "kana": "かこさいだい"
+      },
+      {
+        "japanese": "マイナンバー",
+        "romaji": "mainambaa",
+        "meaning": "My Number (Japan's personal ID number system)",
+        "kana": "まいなんばー"
+      },
+      {
+        "japanese": "含む",
+        "romaji": "fukumu",
+        "meaning": "to include",
+        "kana": "ふくむ"
+      },
+      {
+        "japanese": "30万人分",
+        "romaji": "sanjuumanninbun",
+        "meaning": "amount for 300,000 people",
+        "kana": "さんじゅうまんにんぶん"
+      },
+      {
+        "japanese": "情報漏洩",
+        "romaji": "jouhourouei",
+        "meaning": "information leak / data breach",
+        "kana": "じょうほうろうえい"
+      },
+      {
+        "japanese": "か",
+        "romaji": "ka",
+        "meaning": "question particle (indicating uncertain news / 'possibly?')",
+        "kana": "か"
+      }
+    ],
+    "is_mock": false,
+    "translation_model": "gemini-3.5-flash",
+    "source": "nagaranikkei"
+  },
+  {
     "japanese_title": "12月25日（金）NTT 遅延少ない光ファイバー29年にも施工、車部品の輸入5年で7割増 中国製流入",
     "english_translation": "December 25 (Fri): NTT to deploy low-latency optical fiber as early as 2029; Imports of auto parts up 70% in 5 years due to influx of Chinese-made products.",
     "published_at": "2026-12-25 06:30:00",
@@ -8549,47 +8685,6 @@
         "japanese": "風穴",
         "romaji": "kazaana",
         "meaning": "Breakthrough / Opening",
-        "kana": ""
-      }
-    ],
-    "is_mock": false,
-    "translation_model": "gemini-2.5-flash",
-    "source": "nagaranikkei"
-  },
-  {
-    "japanese_title": "9月30日（水）防衛スタートアップに出資 国が新法人、ニデック社長に戒田理夫専務執行役員",
-    "english_translation": "September 30th (Wednesday): Investment in defense startups, new corporation established by the state; Yoshio Kaita, Senior Managing Executive Officer, appointed as Nidec President.",
-    "published_at": "2026-09-30 06:30:00",
-    "audio_url": "https://traffic.megaphone.fm/NRBC5070888193.mp3",
-    "chunks": [
-      {
-        "japanese": "9月30日（水）",
-        "romaji": "Kugatsu Sanjūnichi (Sui)",
-        "meaning": "September 30th (Wednesday)",
-        "kana": ""
-      },
-      {
-        "japanese": "防衛スタートアップに出資",
-        "romaji": "Bōei sutātoappu ni shusshi",
-        "meaning": "Investment in defense startups",
-        "kana": ""
-      },
-      {
-        "japanese": "国が新法人",
-        "romaji": "Kuni ga shin hōjin",
-        "meaning": "The state establishes a new corporation",
-        "kana": ""
-      },
-      {
-        "japanese": "ニデック社長に",
-        "romaji": "Nidekku shachō ni",
-        "meaning": "As Nidec President",
-        "kana": ""
-      },
-      {
-        "japanese": "戒田理夫専務執行役員",
-        "romaji": "Kaita Yoshio Senmu shikkō yakuin",
-        "meaning": "Yoshio Kaita, Senior Managing Executive Officer",
         "kana": ""
       }
     ],
