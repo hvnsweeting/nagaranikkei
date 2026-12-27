@@ -1,5 +1,94 @@
 [
   {
+    "japanese_title": "12月27日（日） NATO 日本に防衛装備調達の新条約提案、ドンキからポイント4500万円不正取得か",
+    "english_translation": "December 27th (Sunday): NATO proposes new defense equipment procurement treaty to Japan, Don Quijote points illegally acquired worth 45 million yen suspected",
+    "published_at": "2026-12-27 07:50:00",
+    "audio_url": "https://traffic.megaphone.fm/NRBC3286787144.mp3",
+    "chunks": [
+      {
+        "japanese": "12月27日",
+        "romaji": "juunigatsu nijuunananichi",
+        "meaning": "December 27th",
+        "kana": "じゅうにがつにじゅうななにち"
+      },
+      {
+        "japanese": "（日）",
+        "romaji": "nichiyoubi",
+        "meaning": "(Sunday)",
+        "kana": "にちようび"
+      },
+      {
+        "japanese": "NATO",
+        "romaji": "natoー",
+        "meaning": "NATO",
+        "kana": "なとー"
+      },
+      {
+        "japanese": "日本に",
+        "romaji": "nihon ni",
+        "meaning": "to Japan",
+        "kana": "にほんに"
+      },
+      {
+        "japanese": "防衛装備",
+        "romaji": "bouei soubi",
+        "meaning": "defense equipment",
+        "kana": "ぼうえいそうび"
+      },
+      {
+        "japanese": "調達の",
+        "romaji": "choutatsu no",
+        "meaning": "of procurement",
+        "kana": "ちょうたつの"
+      },
+      {
+        "japanese": "新条約",
+        "romaji": "shin jouyaku",
+        "meaning": "new treaty",
+        "kana": "しんじょうやく"
+      },
+      {
+        "japanese": "提案",
+        "romaji": "teian",
+        "meaning": "proposal",
+        "kana": "ていあん"
+      },
+      {
+        "japanese": "ドンキから",
+        "romaji": "donki kara",
+        "meaning": "from Don Quijote",
+        "kana": "どんきから"
+      },
+      {
+        "japanese": "ポイント",
+        "romaji": "pointo",
+        "meaning": "points",
+        "kana": "ぽいんと"
+      },
+      {
+        "japanese": "4500万円",
+        "romaji": "yonsen gohyaku man en",
+        "meaning": "45 million yen",
+        "kana": "よんせんごひゃくまんえん"
+      },
+      {
+        "japanese": "不正",
+        "romaji": "fusei",
+        "meaning": "fraudulent / illegal",
+        "kana": "ふせい"
+      },
+      {
+        "japanese": "取得か",
+        "romaji": "shutoku ka",
+        "meaning": "acquisition suspected / questioned",
+        "kana": "しゅとくか"
+      }
+    ],
+    "is_mock": false,
+    "translation_model": "gemini-2.5-flash",
+    "source": "nagaranikkei"
+  },
+  {
     "japanese_title": "#1636「健康診断（けんこうしんだん）に行ってきた！」",
     "english_translation": "#1636 'I went for a health checkup!'",
     "published_at": "2026-12-26 09:14:51",
@@ -8607,89 +8696,6 @@
     ],
     "is_mock": false,
     "translation_model": "gemini-2.5-flash-lite",
-    "source": "nagaranikkei"
-  },
-  {
-    "japanese_title": "10月1日（木）ニデック26年3月期有報 監査法人「意見不表明」、トイザらス「皮肉」な日本撤退 出店規制に風穴",
-    "english_translation": "October 1st (Thursday): Nidec's March 2026 Fiscal Year Securities Report - Audit Firm Issues \"Disclaimer of Opinion\"; Toys \"R\" Us' \"Ironic\" Withdrawal from Japan Creates a Breakthrough in Store Opening Regulations.",
-    "published_at": "2026-10-01 06:30:00",
-    "audio_url": "https://traffic.megaphone.fm/NRBC2907703604.mp3",
-    "chunks": [
-      {
-        "japanese": "10月1日（木）",
-        "romaji": "jūgatsu tsuitachi (moku)",
-        "meaning": "October 1st (Thursday)",
-        "kana": ""
-      },
-      {
-        "japanese": "ニデック",
-        "romaji": "Nidekku",
-        "meaning": "Nidec (company name)",
-        "kana": ""
-      },
-      {
-        "japanese": "26年3月期",
-        "romaji": "26-nen sangatsuki",
-        "meaning": "Fiscal year ending March 2026",
-        "kana": ""
-      },
-      {
-        "japanese": "有報",
-        "romaji": "yūhō",
-        "meaning": "Annual Securities Report",
-        "kana": ""
-      },
-      {
-        "japanese": "監査法人",
-        "romaji": "kansa hōjin",
-        "meaning": "Audit firm",
-        "kana": ""
-      },
-      {
-        "japanese": "「意見不表明」",
-        "romaji": "\"iken fuhyōmei\"",
-        "meaning": "\"Disclaimer of opinion\"",
-        "kana": ""
-      },
-      {
-        "japanese": "トイザらス",
-        "romaji": "Toizarasu",
-        "meaning": "Toys \"R\" Us",
-        "kana": ""
-      },
-      {
-        "japanese": "「皮肉」な",
-        "romaji": "\"hiniku\" na",
-        "meaning": "\"Ironic\"",
-        "kana": ""
-      },
-      {
-        "japanese": "日本撤退",
-        "romaji": "Nihon tettai",
-        "meaning": "Withdrawal from Japan",
-        "kana": ""
-      },
-      {
-        "japanese": "出店規制",
-        "romaji": "shutten kisei",
-        "meaning": "Store opening regulations",
-        "kana": ""
-      },
-      {
-        "japanese": "に",
-        "romaji": "ni",
-        "meaning": "(particle indicating 'in', 'to')",
-        "kana": ""
-      },
-      {
-        "japanese": "風穴",
-        "romaji": "kazaana",
-        "meaning": "Breakthrough / Opening",
-        "kana": ""
-      }
-    ],
-    "is_mock": false,
-    "translation_model": "gemini-2.5-flash",
     "source": "nagaranikkei"
   }
 ]
