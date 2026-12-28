@@ -1,5 +1,130 @@
 [
   {
+    "japanese_title": "12月28日（月）三井住友FGがインド大手イエス銀を買収、世界の株・債券発行 過去最大の15兆ドル",
+    "english_translation": "December 28 (Monday): Sumitomo Mitsui FG acquires India's major Yes Bank; global stock and bond issuance hits a record high of 15 trillion dollars",
+    "published_at": "2026-12-28 06:30:00",
+    "audio_url": "https://traffic.megaphone.fm/NRBC5822491538.mp3",
+    "chunks": [
+      {
+        "japanese": "12月28日",
+        "romaji": "jūnigatsu nijūhachinichi",
+        "meaning": "December 28",
+        "kana": "じゅうにがつにじゅうはちにち"
+      },
+      {
+        "japanese": "（月）",
+        "romaji": "getsuyōbi",
+        "meaning": "(Monday)",
+        "kana": "げつようび"
+      },
+      {
+        "japanese": "三井住友FG",
+        "romaji": "Mitsui Sumitomo EFU JĪ",
+        "meaning": "Sumitomo Mitsui Financial Group",
+        "kana": "み井すみともエフジー"
+      },
+      {
+        "japanese": "が",
+        "romaji": "ga",
+        "meaning": "subject marker",
+        "kana": "が"
+      },
+      {
+        "japanese": "インド",
+        "romaji": "indo",
+        "meaning": "India",
+        "kana": "いんど"
+      },
+      {
+        "japanese": "大手",
+        "romaji": "ōte",
+        "meaning": "major/leading company",
+        "kana": "おおて"
+      },
+      {
+        "japanese": "イエス銀",
+        "romaji": "Iesu gin",
+        "meaning": "Yes Bank",
+        "kana": "いえすぐぎん"
+      },
+      {
+        "japanese": "を",
+        "romaji": "wo",
+        "meaning": "object marker",
+        "kana": "を"
+      },
+      {
+        "japanese": "買収",
+        "romaji": "baishū",
+        "meaning": "acquisition",
+        "kana": "ばいしゅう"
+      },
+      {
+        "japanese": "、",
+        "romaji": "",
+        "meaning": "comma",
+        "kana": ""
+      },
+      {
+        "japanese": "世界",
+        "romaji": "sekai",
+        "meaning": "world",
+        "kana": "せかい"
+      },
+      {
+        "japanese": "の",
+        "romaji": "no",
+        "meaning": "possessive particle",
+        "kana": "の"
+      },
+      {
+        "japanese": "株",
+        "romaji": "kabu",
+        "meaning": "stocks",
+        "kana": "かぶ"
+      },
+      {
+        "japanese": "・",
+        "romaji": "ten",
+        "meaning": "and / dot",
+        "kana": "てん"
+      },
+      {
+        "japanese": "債券",
+        "romaji": "saiken",
+        "meaning": "bonds",
+        "kana": "さいけん"
+      },
+      {
+        "japanese": "発行",
+        "romaji": "hakkō",
+        "meaning": "issuance",
+        "kana": "はっこう"
+      },
+      {
+        "japanese": "過去最大",
+        "romaji": "kako saidai",
+        "meaning": "largest in history",
+        "kana": "かこさいだい"
+      },
+      {
+        "japanese": "の",
+        "romaji": "no",
+        "meaning": "modifier particle",
+        "kana": "の"
+      },
+      {
+        "japanese": "15兆ドル",
+        "romaji": "jugōchō doru",
+        "meaning": "15 trillion dollars",
+        "kana": "じゅごちょうどる"
+      }
+    ],
+    "is_mock": false,
+    "translation_model": "gemini-2.5-flash",
+    "source": "nagaranikkei"
+  },
+  {
     "japanese_title": "12月27日（日） NATO 日本に防衛装備調達の新条約提案、ドンキからポイント4500万円不正取得か",
     "english_translation": "December 27th (Sunday): NATO proposes new defense equipment procurement treaty to Japan, Don Quijote points illegally acquired worth 45 million yen suspected",
     "published_at": "2026-12-27 07:50:00",
@@ -8643,59 +8768,6 @@
     ],
     "is_mock": false,
     "translation_model": "gemini-2.5-flash",
-    "source": "nagaranikkei"
-  },
-  {
-    "japanese_title": "ながら日経 特別版「100年の資産形成」",
-    "english_translation": "Naganai Nikkei Special Edition \"100 Years of Asset Building\"",
-    "published_at": "2026-10-01 10:00:00",
-    "audio_url": "https://traffic.megaphone.fm/NRBC5410737593.mp3",
-    "chunks": [
-      {
-        "japanese": "ながら日経",
-        "romaji": "nagarani nikkei",
-        "meaning": "Naganai Nikkei (a news program)",
-        "kana": ""
-      },
-      {
-        "japanese": "特別版",
-        "romaji": "tokubetsuban",
-        "meaning": "special edition",
-        "kana": ""
-      },
-      {
-        "japanese": "「",
-        "romaji": "(",
-        "meaning": "opening quotation mark",
-        "kana": ""
-      },
-      {
-        "japanese": "100年",
-        "romaji": "hyaku nen",
-        "meaning": "100 years",
-        "kana": ""
-      },
-      {
-        "japanese": "の",
-        "romaji": "no",
-        "meaning": "possessive particle",
-        "kana": ""
-      },
-      {
-        "japanese": "資産形成",
-        "romaji": "shisan keisei",
-        "meaning": "asset building",
-        "kana": ""
-      },
-      {
-        "japanese": "」",
-        "romaji": ")",
-        "meaning": "closing quotation mark",
-        "kana": ""
-      }
-    ],
-    "is_mock": false,
-    "translation_model": "gemini-2.5-flash-lite",
     "source": "nagaranikkei"
   }
 ]
