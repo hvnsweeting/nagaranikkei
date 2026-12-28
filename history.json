@@ -1,5 +1,52 @@
 [
   {
+    "japanese_title": "#1637「自分をほめることについて！」",
+    "english_translation": "#1637 \"About praising yourself!\"",
+    "published_at": "2026-12-28 22:53:02",
+    "audio_url": "https://nihongoconteppei.com/2026/12/28/1637%e3%80%8c%e8%87%aa%e5%88%86%e3%82%92%e3%81%bb%e3%82%81%e3%82%8b%e3%81%93%e3%81%a8%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6%ef%bc%81%e3%80%8d/",
+    "chunks": [
+      {
+        "japanese": "#1637",
+        "romaji": "nanabā-roku-san-nana",
+        "meaning": "Number 1637",
+        "kana": "#1637"
+      },
+      {
+        "japanese": "自分",
+        "romaji": "jibun",
+        "meaning": "oneself",
+        "kana": "じぶん"
+      },
+      {
+        "japanese": "を",
+        "romaji": "wo",
+        "meaning": "object marker",
+        "kana": "を"
+      },
+      {
+        "japanese": "ほめる",
+        "romaji": "homeru",
+        "meaning": "to praise",
+        "kana": "ほめる"
+      },
+      {
+        "japanese": "こと",
+        "romaji": "koto",
+        "meaning": "thing / act of",
+        "kana": "こと"
+      },
+      {
+        "japanese": "について",
+        "romaji": "ni tsuite",
+        "meaning": "about",
+        "kana": "について"
+      }
+    ],
+    "is_mock": false,
+    "translation_model": "gemini-2.5-flash",
+    "source": "teppei"
+  },
+  {
     "japanese_title": "12月28日（月）三井住友FGがインド大手イエス銀を買収、世界の株・債券発行 過去最大の15兆ドル",
     "english_translation": "December 28 (Monday): Sumitomo Mitsui FG acquires India's major Yes Bank; global stock and bond issuance hits a record high of 15 trillion dollars",
     "published_at": "2026-12-28 06:30:00",
