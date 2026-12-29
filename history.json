@@ -1,5 +1,136 @@
 [
   {
+    "japanese_title": "12月29日（火）トランプ米大統領「キューバを攻撃」、関芳弘文科相が辞任「政治とカネ」問題で引責",
+    "english_translation": "December 29 (Tue) US President Trump 'attacks Cuba', Education Minister Yoshihiro Seki resigns to take responsibility for 'politics and money' scandal",
+    "published_at": "2026-12-29 06:30:00",
+    "audio_url": "https://traffic.megaphone.fm/NRBC8410112956.mp3",
+    "chunks": [
+      {
+        "japanese": "12月29日",
+        "romaji": "juunigatsu nijuuku nichi",
+        "meaning": "December 29th",
+        "kana": "じゅうにがつにじゅうきゅうにち"
+      },
+      {
+        "japanese": "（火）",
+        "romaji": "kayoubi",
+        "meaning": "(Tuesday)",
+        "kana": "かようび"
+      },
+      {
+        "japanese": "トランプ",
+        "romaji": "torampu",
+        "meaning": "Trump",
+        "kana": "とらんぷ"
+      },
+      {
+        "japanese": "米大統領",
+        "romaji": "bei daitouryou",
+        "meaning": "US President",
+        "kana": "べいだいとうりょう"
+      },
+      {
+        "japanese": "「",
+        "romaji": "",
+        "meaning": "\"",
+        "kana": ""
+      },
+      {
+        "japanese": "キューバ",
+        "romaji": "kyuuba",
+        "meaning": "Cuba",
+        "kana": "きゅーば"
+      },
+      {
+        "japanese": "を",
+        "romaji": "wo",
+        "meaning": "[object marker]",
+        "kana": "を"
+      },
+      {
+        "japanese": "攻撃",
+        "romaji": "kougeki",
+        "meaning": "attacks / attack",
+        "kana": "こうげき"
+      },
+      {
+        "japanese": "」",
+        "romaji": "",
+        "meaning": "\"",
+        "kana": ""
+      },
+      {
+        "japanese": "、",
+        "romaji": "",
+        "meaning": ",",
+        "kana": ""
+      },
+      {
+        "japanese": "関芳弘",
+        "romaji": "Seki Yoshihiro",
+        "meaning": "Yoshihiro Seki",
+        "kana": "せきよしひろ"
+      },
+      {
+        "japanese": "文科相",
+        "romaji": "monkashou",
+        "meaning": "Minister of Education, Culture, Sports, Science and Technology",
+        "kana": "もんかしょう"
+      },
+      {
+        "japanese": "が",
+        "romaji": "ga",
+        "meaning": "[subject marker]",
+        "kana": "が"
+      },
+      {
+        "japanese": "辞任",
+        "romaji": "jinin",
+        "meaning": "resigns",
+        "kana": "じにん"
+      },
+      {
+        "japanese": "「",
+        "romaji": "",
+        "meaning": "\"",
+        "kana": ""
+      },
+      {
+        "japanese": "政治とカネ",
+        "romaji": "seiji to kane",
+        "meaning": "politics and money",
+        "kana": "せいじとかね"
+      },
+      {
+        "japanese": "」",
+        "romaji": "",
+        "meaning": "\"",
+        "kana": ""
+      },
+      {
+        "japanese": "問題",
+        "romaji": "mondai",
+        "meaning": "scandal / issue",
+        "kana": "もんだい"
+      },
+      {
+        "japanese": "で",
+        "romaji": "de",
+        "meaning": "due to / for",
+        "kana": "で"
+      },
+      {
+        "japanese": "引責",
+        "romaji": "inseki",
+        "meaning": "taking responsibility",
+        "kana": "いんせき"
+      }
+    ],
+    "is_mock": false,
+    "translation_model": "gemini-2.5-flash",
+    "source": "nagaranikkei"
+  },
+  {
     "japanese_title": "#1637「自分をほめることについて！」",
     "english_translation": "#1637 \"About praising yourself!\"",
     "published_at": "2026-12-28 22:53:02",
@@ -8726,95 +8857,6 @@
     ],
     "is_mock": false,
     "translation_model": "gemini-2.5-flash-lite",
-    "source": "nagaranikkei"
-  },
-  {
-    "japanese_title": "10月2日（金）ニデック 上場維持へ背水、東北3県の地銀が統合協議 青森みちのく・岩手・秋田",
-    "english_translation": "October 2nd (Friday): Nidec's Last Stand to Maintain Listing, Regional Banks in Three Tohoku Prefectures Discuss Integration: Aomori Michinoku, Iwate, Akita",
-    "published_at": "2026-10-02 06:30:00",
-    "audio_url": "https://traffic.megaphone.fm/NRBC5153090874.mp3",
-    "chunks": [
-      {
-        "japanese": "10月2日（金）",
-        "romaji": "jūgatsu futsuka (kin)",
-        "meaning": "October 2nd (Friday)",
-        "kana": ""
-      },
-      {
-        "japanese": "ニデック",
-        "romaji": "Nidekku",
-        "meaning": "Nidec (Company name)",
-        "kana": ""
-      },
-      {
-        "japanese": "上場維持へ",
-        "romaji": "jōjō iji e",
-        "meaning": "towards maintaining its listing",
-        "kana": ""
-      },
-      {
-        "japanese": "背水",
-        "romaji": "haisui",
-        "meaning": "last stand / make a last-ditch effort",
-        "kana": ""
-      },
-      {
-        "japanese": "、",
-        "romaji": ",",
-        "meaning": ",",
-        "kana": ""
-      },
-      {
-        "japanese": "東北3県の",
-        "romaji": "Tōhoku san ken no",
-        "meaning": "of the three Tohoku prefectures",
-        "kana": ""
-      },
-      {
-        "japanese": "地銀が",
-        "romaji": "chigin ga",
-        "meaning": "regional banks (subject)",
-        "kana": ""
-      },
-      {
-        "japanese": "統合協議",
-        "romaji": "tōgō kyōgi",
-        "meaning": "integration discussions / merger talks",
-        "kana": ""
-      },
-      {
-        "japanese": "青森みちのく",
-        "romaji": "Aomori Michinoku",
-        "meaning": "Aomori Michinoku (Bank, e.g., Michinoku Bank in Aomori)",
-        "kana": ""
-      },
-      {
-        "japanese": "・",
-        "romaji": "・",
-        "meaning": "・ (separator)",
-        "kana": ""
-      },
-      {
-        "japanese": "岩手",
-        "romaji": "Iwate",
-        "meaning": "Iwate (Bank, e.g., Iwate Bank)",
-        "kana": ""
-      },
-      {
-        "japanese": "・",
-        "romaji": "・",
-        "meaning": "・ (separator)",
-        "kana": ""
-      },
-      {
-        "japanese": "秋田",
-        "romaji": "Akita",
-        "meaning": "Akita (Bank, e.g., Akita Bank)",
-        "kana": ""
-      }
-    ],
-    "is_mock": false,
-    "translation_model": "gemini-2.5-flash",
     "source": "nagaranikkei"
   }
 ]
