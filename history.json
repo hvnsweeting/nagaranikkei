@@ -1,5 +1,70 @@
 [
   {
+    "japanese_title": "12月30日（水）主要企業3割がAIで｢社員減らす」、ヨーカ堂が中国事業売却",
+    "english_translation": "December 30th (Wednesday): 30% of major companies 'reduce employees' due to AI, York-Benimaru (York-Hokuto) sells China business",
+    "published_at": "2026-12-30 06:30:00",
+    "audio_url": "https://traffic.megaphone.fm/NRBC4132870320.mp3",
+    "chunks": [
+      {
+        "japanese": "12月30日",
+        "romaji": "juunigatsu sanjuunichi",
+        "meaning": "December 30th",
+        "kana": "じゅうにがつさんじゅうにち"
+      },
+      {
+        "japanese": "（水）",
+        "romaji": "suiyoubi",
+        "meaning": "(Wednesday)",
+        "kana": "すいようび"
+      },
+      {
+        "japanese": "主要企業",
+        "romaji": "shuyou kigyou",
+        "meaning": "major companies",
+        "kana": "しゅようきぎょう"
+      },
+      {
+        "japanese": "3割が",
+        "romaji": "sanwari ga",
+        "meaning": "30% (subject marker)",
+        "kana": "さんわりが"
+      },
+      {
+        "japanese": "AIで",
+        "romaji": "EI de",
+        "meaning": "by/with AI",
+        "kana": "エーアイで"
+      },
+      {
+        "japanese": "｢社員減らす」、",
+        "romaji": "shain herasu",
+        "meaning": "\"reduce employees\",",
+        "kana": "しゃいんへらす"
+      },
+      {
+        "japanese": "ヨーカ堂が",
+        "romaji": "Yookadou ga",
+        "meaning": "York-Kabuto (Ito-Yokado) (subject marker)",
+        "kana": "ヨーカどうが"
+      },
+      {
+        "japanese": "中国事業",
+        "romaji": "Chuugoku jigyou",
+        "meaning": "China business",
+        "kana": "ちゅうごくじぎょう"
+      },
+      {
+        "japanese": "売却",
+        "romaji": "baikyaku",
+        "meaning": "sale / selling off",
+        "kana": "ばいきゃく"
+      }
+    ],
+    "is_mock": false,
+    "translation_model": "gemini-2.5-flash",
+    "source": "nagaranikkei"
+  },
+  {
     "japanese_title": "12月29日（火）トランプ米大統領「キューバを攻撃」、関芳弘文科相が辞任「政治とカネ」問題で引責",
     "english_translation": "December 29 (Tue) US President Trump 'attacks Cuba', Education Minister Yoshihiro Seki resigns to take responsibility for 'politics and money' scandal",
     "published_at": "2026-12-29 06:30:00",
@@ -8798,65 +8863,6 @@
     ],
     "is_mock": false,
     "translation_model": "gemini-3.5-flash",
-    "source": "nagaranikkei"
-  },
-  {
-    "japanese_title": "10月2日（金）変わる、職場の「当たり前」〜with NIKKEI",
-    "english_translation": "Friday, October 2nd: The 'Norms' of the Workplace Are Changing ~with NIKKEI",
-    "published_at": "2026-10-02 17:00:00",
-    "audio_url": "https://traffic.megaphone.fm/NRBC6454372546.mp3",
-    "chunks": [
-      {
-        "japanese": "10月2日",
-        "romaji": "jūgatsu futsukа",
-        "meaning": "October 2nd",
-        "kana": ""
-      },
-      {
-        "japanese": "（金）",
-        "romaji": "（kin）",
-        "meaning": "(Friday)",
-        "kana": ""
-      },
-      {
-        "japanese": "変わる",
-        "romaji": "kawaru",
-        "meaning": "to change",
-        "kana": ""
-      },
-      {
-        "japanese": "、",
-        "romaji": "、",
-        "meaning": ",",
-        "kana": ""
-      },
-      {
-        "japanese": "職場の",
-        "romaji": "shokuba no",
-        "meaning": "of the workplace",
-        "kana": ""
-      },
-      {
-        "japanese": "「当たり前」",
-        "romaji": "「atarimae」",
-        "meaning": "'common sense' / 'normal'",
-        "kana": ""
-      },
-      {
-        "japanese": "〜",
-        "romaji": "〜",
-        "meaning": "~",
-        "kana": ""
-      },
-      {
-        "japanese": "with NIKKEI",
-        "romaji": "with NIKKEI",
-        "meaning": "with NIKKEI",
-        "kana": ""
-      }
-    ],
-    "is_mock": false,
-    "translation_model": "gemini-2.5-flash-lite",
     "source": "nagaranikkei"
   }
 ]
