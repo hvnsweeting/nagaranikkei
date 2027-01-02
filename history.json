@@ -1,5 +1,40 @@
 [
   {
+    "japanese_title": "#1640「みなさん、あけましておめでとうございます！」",
+    "english_translation": "#1640 \"Happy New Year, everyone!\"",
+    "published_at": "2027-01-02 10:46:43",
+    "audio_url": "https://nihongoconteppei.com/2027/01/02/1640%e3%80%8c%e3%81%bf%e3%81%aa%e3%81%95%e3%82%93%e3%80%81%e3%81%82%e3%81%91%e3%81%be%e3%81%97%e3%81%a6%e3%81%8a%e3%82%81%e3%81%a7%e3%81%a8%e3%81%86%e3%81%94%e3%81%96%e3%81%84%e3%81%be%e3%81%99/",
+    "chunks": [
+      {
+        "japanese": "#1640",
+        "romaji": "nanbā sen roppyaku yonjū",
+        "meaning": "#1640",
+        "kana": "ナンバーせんろっぴゃくよんじゅう"
+      },
+      {
+        "japanese": "みなさん",
+        "romaji": "minasan",
+        "meaning": "everyone / everybody",
+        "kana": "みなさん"
+      },
+      {
+        "japanese": "あけまして",
+        "romaji": "akemashite",
+        "meaning": "the New Year has dawned",
+        "kana": "あけまして"
+      },
+      {
+        "japanese": "おめでとうございます",
+        "romaji": "omedetou gozaimasu",
+        "meaning": "congratulations (polite)",
+        "kana": "おめでとうございます"
+      }
+    ],
+    "is_mock": false,
+    "translation_model": "gemini-3.5-flash",
+    "source": "teppei"
+  },
+  {
     "japanese_title": "#1639「皆さん、２０２６年、ありがとうございました！！」",
     "english_translation": "Ep. 1639: Everyone, thank you very much for the year 2026!!",
     "published_at": "2026-12-31 17:45:46",
